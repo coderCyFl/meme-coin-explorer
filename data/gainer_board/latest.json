@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T06:22:28+08:00",
+ "updated_at": "2026-11-29T06:36:47+08:00",
  "batch": "gb-20261129-0541",
  "picked_at": "2026-11-29T05:41:41+08:00",
  "btc_24h_pct": -1.06,
@@ -517,48 +517,6 @@
      "max_gain_pct": 2.19,
      "max_drawdown_pct": -17.24,
      "close_pct": -8.15,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-11-29T01:46:40+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "ACE",
-   "pair": "ACEUSDT",
-   "tier": "pump",
-   "picked_at": "2026-11-28T18:30:00+08:00",
-   "entry_price_usd": 0.1023,
-   "price_at_snapshot": 0.0964,
-   "trigger_via": "1h+vol",
-   "change_15m_at_pick": 6.34,
-   "change_24h_at_pick": 39.95,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261128-2203",
-   "score": 84.6,
-   "change_1h_at_pick": 20.64,
-   "change_4h_at_pick": 34.61,
-   "vol_x_avg": 3.54,
-   "vol_x_prev_hour": 1.62,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -11.04,
-   "quote_volume_24h": 10844551,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 2.54,
-     "max_drawdown_pct": -10.07,
-     "close_pct": -7.72,
      "hit20": false,
      "hit50": false,
      "bars_1m": 240,
