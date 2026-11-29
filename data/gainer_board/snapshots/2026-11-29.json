@@ -61,6 +61,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2026-11-29T05:41:19+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 16.23,
+       "max_drawdown_pct": -6.28,
+       "close_pct": 7.85,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
       }
      },
      "exit_plan": {
@@ -103,6 +112,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2026-11-29T05:41:19+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 30.95,
+       "max_drawdown_pct": -8.84,
+       "close_pct": 15.99,
+       "hit20": true,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
       }
      },
      "exit_plan": {
@@ -145,6 +163,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2026-11-29T05:41:19+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 6.48,
+       "max_drawdown_pct": -12.42,
+       "close_pct": -7.47,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
       }
      },
      "exit_plan": {
@@ -187,6 +214,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2026-11-29T05:41:19+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 5.05,
+       "max_drawdown_pct": -10.29,
+       "close_pct": -7.28,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
       }
      },
      "exit_plan": {
@@ -229,6 +265,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2026-11-29T06:59:16+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 2.67,
+       "max_drawdown_pct": -11.5,
+       "close_pct": -1.87,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
       }
      },
      "exit_plan": {
@@ -271,6 +316,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2026-11-29T05:41:19+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 9.77,
+       "max_drawdown_pct": -10.16,
+       "close_pct": -2.85,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
       }
      },
      "exit_plan": {
@@ -313,6 +367,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2026-11-29T05:41:19+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 23.12,
+       "max_drawdown_pct": -8.11,
+       "close_pct": 22.82,
+       "hit20": true,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
       }
      },
      "exit_plan": {
@@ -355,6 +418,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2026-11-29T06:59:16+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 12.04,
+       "max_drawdown_pct": -1.24,
+       "close_pct": 4.38,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
       }
      },
      "exit_plan": {
@@ -471,6 +543,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2026-11-29T06:59:16+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 13.85,
+       "max_drawdown_pct": -4.87,
+       "close_pct": 1.54,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
       }
      },
      "exit_plan": {
@@ -555,6 +636,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2026-11-29T06:59:16+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 10.93,
+       "max_drawdown_pct": -8.85,
+       "close_pct": 5.13,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
       }
      },
      "exit_plan": {
@@ -1430,7 +1520,17 @@
      "from_24h_high_pct": -1.6,
      "quote_volume_24h": 7116949,
      "watch_only": false,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 4.62,
+       "max_drawdown_pct": -12.77,
+       "close_pct": -6.25,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1504,7 +1604,17 @@
      "from_24h_high_pct": -14.75,
      "quote_volume_24h": 2515940,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 0.84,
+       "max_drawdown_pct": -9.7,
+       "close_pct": -8.44,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1536,7 +1646,17 @@
      "from_24h_high_pct": -24.49,
      "quote_volume_24h": 3103764,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 3.45,
+       "max_drawdown_pct": -1.54,
+       "close_pct": -0.19,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1568,7 +1688,17 @@
      "from_24h_high_pct": -9.23,
      "quote_volume_24h": 9948992,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 6.47,
+       "max_drawdown_pct": -1.99,
+       "close_pct": 4.48,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1600,7 +1730,17 @@
      "from_24h_high_pct": -12.48,
      "quote_volume_24h": 3936956,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 10.03,
+       "max_drawdown_pct": -2.43,
+       "close_pct": 8.66,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1664,7 +1804,17 @@
      "from_24h_high_pct": -0.44,
      "quote_volume_24h": 7910005,
      "watch_only": false,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 2.3,
+       "max_drawdown_pct": -12.35,
+       "close_pct": -5.83,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1696,7 +1846,17 @@
      "from_24h_high_pct": -0.4,
      "quote_volume_24h": 3608164,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 1.42,
+       "max_drawdown_pct": -5.35,
+       "close_pct": -4.74,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1728,7 +1888,17 @@
      "from_24h_high_pct": -2.31,
      "quote_volume_24h": 15474131,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 4.73,
+       "max_drawdown_pct": -0.59,
+       "close_pct": 3.25,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1760,7 +1930,17 @@
      "from_24h_high_pct": -2.64,
      "quote_volume_24h": 84134333,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 4.67,
+       "max_drawdown_pct": -0.49,
+       "close_pct": 3.93,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1792,7 +1972,17 @@
      "from_24h_high_pct": -1.15,
      "quote_volume_24h": 22472325,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 3.62,
+       "max_drawdown_pct": -0.59,
+       "close_pct": 3.39,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1824,7 +2014,17 @@
      "from_24h_high_pct": -3.29,
      "quote_volume_24h": 4922015,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 2.48,
+       "max_drawdown_pct": -0.19,
+       "close_pct": 1.91,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1856,7 +2056,17 @@
      "from_24h_high_pct": -1.01,
      "quote_volume_24h": 102149205,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 2.57,
+       "max_drawdown_pct": -0.47,
+       "close_pct": 2.24,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1888,7 +2098,17 @@
      "from_24h_high_pct": -1.41,
      "quote_volume_24h": 281657062,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 2.09,
+       "max_drawdown_pct": -0.55,
+       "close_pct": 1.7,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1920,7 +2140,17 @@
      "from_24h_high_pct": -2.61,
      "quote_volume_24h": 9355901,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 3.29,
+       "max_drawdown_pct": -0.11,
+       "close_pct": 2.9,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1952,7 +2182,17 @@
      "from_24h_high_pct": -3.24,
      "quote_volume_24h": 11586638,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 3.18,
+       "max_drawdown_pct": -0.09,
+       "close_pct": 2.44,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -1984,7 +2224,17 @@
      "from_24h_high_pct": -4.59,
      "quote_volume_24h": 5504570,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 4.73,
+       "max_drawdown_pct": 0.0,
+       "close_pct": 2.19,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-11-30T03:08:27+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
