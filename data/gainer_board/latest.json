@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T06:27:20+08:00",
+ "updated_at": "2026-11-30T06:53:18+08:00",
  "batch": "gb-20261130-0458",
  "picked_at": "2026-11-30T04:58:30+08:00",
  "btc_24h_pct": 1.56,
@@ -919,90 +919,6 @@
      "max_gain_pct": 4.73,
      "max_drawdown_pct": 0.0,
      "close_pct": 2.19,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-11-30T03:08:27+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "JUV",
-   "pair": "JUVUSDT",
-   "tier": "early2",
-   "picked_at": "2026-11-29T18:45:00+08:00",
-   "entry_price_usd": 0.237,
-   "price_at_snapshot": 0.223,
-   "trigger_via": "thin",
-   "change_15m_at_pick": -10.9,
-   "change_24h_at_pick": 4.87,
-   "rank_24h_at_pick": 45,
-   "batch": "gb-20261129-1900",
-   "score": 58.5,
-   "change_1h_at_pick": 11.27,
-   "change_4h_at_pick": 10.75,
-   "vol_x_avg": 44.32,
-   "vol_x_prev_hour": 0.0,
-   "range_24h_pct": 34.3,
-   "from_24h_high_pct": -14.75,
-   "quote_volume_24h": 2515940,
-   "watch_only": true,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 0.84,
-     "max_drawdown_pct": -9.7,
-     "close_pct": -8.44,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-11-30T03:08:27+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "BLUR",
-   "pair": "BLURUSDT",
-   "tier": "early2",
-   "picked_at": "2026-11-29T18:45:00+08:00",
-   "entry_price_usd": 0.00521,
-   "price_at_snapshot": 0.00529,
-   "trigger_via": "prec",
-   "change_15m_at_pick": -0.57,
-   "change_24h_at_pick": -24.05,
-   "rank_24h_at_pick": 394,
-   "batch": "gb-20261129-1900",
-   "score": -2.5,
-   "change_1h_at_pick": 1.36,
-   "change_4h_at_pick": -6.96,
-   "vol_x_avg": 1.75,
-   "vol_x_prev_hour": 2.9,
-   "range_24h_pct": 36.6,
-   "from_24h_high_pct": -24.49,
-   "quote_volume_24h": 3103764,
-   "watch_only": true,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 3.45,
-     "max_drawdown_pct": -1.54,
-     "close_pct": -0.19,
      "hit20": false,
      "hit50": false,
      "bars_1m": 240,
