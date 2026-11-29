@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T04:59:47+08:00",
+ "updated_at": "2026-11-30T06:24:41+08:00",
  "batch": "gb-20261130-0458",
  "picked_at": "2026-11-30T04:58:30+08:00",
  "btc_24h_pct": 1.56,
@@ -1003,48 +1003,6 @@
      "max_gain_pct": 3.45,
      "max_drawdown_pct": -1.54,
      "close_pct": -0.19,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-11-30T03:08:27+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "THE",
-   "pair": "THEUSDT",
-   "tier": "pump",
-   "picked_at": "2026-11-29T17:30:00+08:00",
-   "entry_price_usd": 0.0368,
-   "price_at_snapshot": 0.0335,
-   "trigger_via": "15m",
-   "change_15m_at_pick": 13.23,
-   "change_24h_at_pick": 37.31,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261129-1900",
-   "score": 81.2,
-   "change_1h_at_pick": 16.83,
-   "change_4h_at_pick": 21.45,
-   "vol_x_avg": 2.22,
-   "vol_x_prev_hour": 3.84,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -1.6,
-   "quote_volume_24h": 7116949,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 4.62,
-     "max_drawdown_pct": -12.77,
-     "close_pct": -6.25,
      "hit20": false,
      "hit50": false,
      "bars_1m": 240,
