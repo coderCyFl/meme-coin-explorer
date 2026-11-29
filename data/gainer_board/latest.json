@@ -1,10 +1,42 @@
 {
- "updated_at": "2026-11-30T03:11:30+08:00",
- "batch": "gb-20261130-0308",
- "picked_at": "2026-11-30T03:08:57+08:00",
- "btc_24h_pct": 2.09,
- "universe": 56,
+ "updated_at": "2026-11-30T04:59:47+08:00",
+ "batch": "gb-20261130-0458",
+ "picked_at": "2026-11-30T04:58:30+08:00",
+ "btc_24h_pct": 1.56,
+ "universe": 55,
  "active": [
+  {
+   "symbol": "THE",
+   "pair": "THEUSDT",
+   "tier": "early2",
+   "picked_at": "2026-11-30T04:15:00+08:00",
+   "entry_price_usd": 0.0308,
+   "price_at_snapshot": 0.03,
+   "trigger_via": "start",
+   "change_15m_at_pick": 2.67,
+   "change_24h_at_pick": 11.59,
+   "rank_24h_at_pick": null,
+   "batch": "gb-20261130-0458",
+   "score": 4.3,
+   "change_1h_at_pick": 4.76,
+   "change_4h_at_pick": -3.45,
+   "vol_x_avg": 0.58,
+   "vol_x_prev_hour": 0.7,
+   "range_24h_pct": 41.0,
+   "from_24h_high_pct": -20.0,
+   "quote_volume_24h": 6270827,
+   "watch_only": true,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
   {
    "symbol": "ZEC",
    "pair": "ZECUSDT",
@@ -329,6 +361,38 @@
    "symbol": "ROBO",
    "pair": "ROBOUSDT",
    "tier": "pump",
+   "picked_at": "2026-11-30T01:00:00+08:00",
+   "entry_price_usd": 0.00409,
+   "price_at_snapshot": 0.00418,
+   "trigger_via": "1h+vol",
+   "change_15m_at_pick": 4.87,
+   "change_24h_at_pick": 22.82,
+   "rank_24h_at_pick": null,
+   "batch": "gb-20261130-0458",
+   "score": 83.5,
+   "change_1h_at_pick": 16.52,
+   "change_4h_at_pick": 17.53,
+   "vol_x_avg": 6.68,
+   "vol_x_prev_hour": 13.62,
+   "range_24h_pct": null,
+   "from_24h_high_pct": -0.24,
+   "quote_volume_24h": 9649563,
+   "watch_only": false,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
+  {
+   "symbol": "ROBO",
+   "pair": "ROBOUSDT",
+   "tier": "pump",
    "picked_at": "2026-11-30T00:45:00+08:00",
    "entry_price_usd": 0.0039,
    "price_at_snapshot": 0.00423,
@@ -346,7 +410,17 @@
    "from_24h_high_pct": -1.27,
    "quote_volume_24h": 7250629,
    "watch_only": false,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 34.87,
+     "max_drawdown_pct": -0.51,
+     "close_pct": 10.51,
+     "hit20": true,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-11-30T04:58:25+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -378,7 +452,17 @@
    "from_24h_high_pct": -4.43,
    "quote_volume_24h": 10128324,
    "watch_only": false,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 3.99,
+     "max_drawdown_pct": -11.58,
+     "close_pct": -10.16,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-11-30T04:58:25+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -965,48 +1049,6 @@
      "hit50": false,
      "bars_1m": 240,
      "sealed_at": "2026-11-30T03:08:27+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "ACE",
-   "pair": "ACEUSDT",
-   "tier": "pump",
-   "picked_at": "2026-11-29T15:15:00+08:00",
-   "entry_price_usd": 0.0923,
-   "price_at_snapshot": 0.0842,
-   "trigger_via": "15m",
-   "change_15m_at_pick": 11.47,
-   "change_24h_at_pick": 19.4,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261129-1900",
-   "score": 46.5,
-   "change_1h_at_pick": 11.34,
-   "change_4h_at_pick": 13.25,
-   "vol_x_avg": 0.85,
-   "vol_x_prev_hour": 0.82,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -12.01,
-   "quote_volume_24h": 6697422,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 3.47,
-     "max_drawdown_pct": -10.4,
-     "close_pct": -9.75,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-11-29T20:41:21+08:00"
     }
    },
    "exit_plan": {
