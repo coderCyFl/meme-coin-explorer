@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-11-29T19:01:31+08:00",
- "batches": 256,
- "flags": 830,
+ "updated_at": "2026-11-29T20:43:06+08:00",
+ "batches": 257,
+ "flags": 841,
  "horizons": {
   "4h": {
-   "n": 826,
+   "n": 827,
    "hit20": 46,
    "hit50": 6,
    "avg_max_gain_pct": 5.71,
-   "avg_close_pct": -1.19,
-   "avg_max_drawdown_pct": -5.45,
+   "avg_close_pct": -1.21,
+   "avg_max_drawdown_pct": -5.46,
    "closed_up": 300
   },
   "24h": {
@@ -25,11 +25,11 @@
  "tiers": {
   "pump": {
    "4h": {
-    "n": 357,
+    "n": 358,
     "hit20": 37,
     "hit50": 5,
-    "avg_max_gain_pct": 8.89,
-    "avg_close_pct": -1.66,
+    "avg_max_gain_pct": 8.88,
+    "avg_close_pct": -1.68,
     "avg_max_drawdown_pct": -7.91,
     "closed_up": 116
    },
@@ -42,7 +42,7 @@
     "avg_max_drawdown_pct": -14.45,
     "closed_up": 82
    },
-   "flags": 359
+   "flags": 360
   },
   "early2": {
    "4h": {
@@ -63,7 +63,7 @@
     "avg_max_drawdown_pct": -6.96,
     "closed_up": 157
    },
-   "flags": 465
+   "flags": 475
   },
   "early": {
    "4h": {
@@ -109,50 +109,17 @@
   }
  },
  "latest_4h": {
-  "batch": "gb-20261129-1141",
-  "picked_at": "2026-11-29T11:41:43+08:00",
+  "batch": "gb-20261129-1900",
+  "picked_at": "2026-11-29T19:00:14+08:00",
   "entries": [
    {
-    "symbol": "MMT",
-    "tier": "pump",
-    "entry_price_usd": 0.1431,
-    "change_24h_at_pick": -12.9,
-    "max_gain_pct": 4.26,
-    "close_pct": -8.53,
-    "max_drawdown_pct": -8.87,
-    "hit20": false,
-    "hit50": false
-   },
-   {
-    "symbol": "PEOPLE",
-    "tier": "early2",
-    "entry_price_usd": 0.00509,
-    "change_24h_at_pick": 2.41,
-    "max_gain_pct": 6.88,
-    "close_pct": -6.48,
-    "max_drawdown_pct": -6.68,
-    "hit20": false,
-    "hit50": false
-   },
-   {
-    "symbol": "THE",
-    "tier": "early2",
-    "entry_price_usd": 0.0314,
-    "change_24h_at_pick": 13.77,
-    "max_gain_pct": 7.01,
-    "close_pct": -2.23,
-    "max_drawdown_pct": -6.37,
-    "hit20": false,
-    "hit50": false
-   },
-   {
     "symbol": "ACE",
-    "tier": "early2",
-    "entry_price_usd": 0.0842,
-    "change_24h_at_pick": 8.51,
-    "max_gain_pct": 13.42,
-    "close_pct": 10.45,
-    "max_drawdown_pct": -3.92,
+    "tier": "pump",
+    "entry_price_usd": 0.0923,
+    "change_24h_at_pick": 19.4,
+    "max_gain_pct": 3.47,
+    "close_pct": -9.75,
+    "max_drawdown_pct": -10.4,
     "hit20": false,
     "hit50": false
    }
