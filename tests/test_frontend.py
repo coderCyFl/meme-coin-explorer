@@ -349,7 +349,7 @@ class FrontendTests(unittest.TestCase):
         """
         subprocess.run([node, "-e", js], cwd=ROOT, check=True, capture_output=True, text=True)
         for path in ["css/app.css", "js/i18n.js", "js/strategy.js", "js/data.js", "js/coin3d.js", "js/app.js"]:
-            assert path + "?v=20261128" in HTML
+            assert path + "?v=20261130b" in HTML
 
 
     def test_ai_watch_verdict_and_fixed_line_i18n(self):
@@ -571,7 +571,7 @@ class FrontendTests(unittest.TestCase):
         assert "position: sticky; left: 0;" in css
         assert "@media (max-width: 430px)" in css
         assert "overflow-x: clip" in css
-        assert 'href="css/app.css?v=20261128"' in HTML
+        assert 'href="css/app.css?v=20261130b"' in HTML
         sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()
         self.assertEqual(sha, "30b15dc7283d5afc411706e2244e288bf3bd4277")
         node = shutil.which("node")
@@ -652,8 +652,37 @@ class FrontendTests(unittest.TestCase):
         assert ".top, .bottom { display: none; }" in css
         assert ".app { display: grid; grid-template-columns: 232px minmax(0, 1fr) minmax(360px, 420px); }" in css
         assert ".main { max-width: none; width: 100%; padding: 24px 28px 40px; }" in css
-        assert 'href="css/app.css?v=20261128"' in HTML
+        assert 'href="css/app.css?v=20261130b"' in HTML
         assert "main.scrollTop = 0" in APP
+        sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()
+        self.assertEqual(sha, "30b15dc7283d5afc411706e2244e288bf3bd4277")
+
+
+    def test_radar_hits_375_overflow_and_sticky_header(self):
+        """Daily 30 Nov: 375px reason/stage chips, Hits, podium, and mid-scroll titles clear the sticky header."""
+        css = (ROOT / "css/app.css").read_text(encoding="utf-8")
+        assert ".r-why { display: flex; flex-wrap: wrap;" in css
+        assert "mask-image: linear-gradient(90deg, #000 85%, transparent)" not in css
+        assert ".bt-line > * { min-width: 0; overflow-wrap: anywhere; }" in css
+        assert ".filters button { height: auto; min-height: 34px; padding: 6px 10px; font-size: 13px; max-width: 100%; }" in css
+        assert ".pl { min-width: 0; padding: 8px 3px; }" in css
+        assert ".bt-line > * { flex: 1 1 100%; width: 100%; max-width: 100%; white-space: normal; overflow-wrap: anywhere; word-break: break-word; }" in css
+        assert ".hits-card, .hits-caught, .hits-syms { min-width: 0; width: 100%; max-width: 100%; }" in css
+        assert ".hero { margin-left: 0; margin-right: 0; padding: 18px 14px 14px; overflow: hidden; min-width: 0; max-width: 100%; }" in css
+        assert "grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr)" in css
+        assert "overflow-x: clip; overflow-y: visible" not in css
+        assert ".top { flex: 0 0 auto; position: static; background: var(--bg); }" in css
+        assert "scroll-padding-top: 12px;" in css
+        assert ".closest-title, .page-head, .page h2, .hits-strip { scroll-margin-top: 12px; }" in css
+        assert "@media (min-width: 1080px)" in css
+        assert ".top, .bottom { display: none; }" in css
+        assert ".app { display: grid; grid-template-columns: 232px minmax(0, 1fr) minmax(360px, 420px); }" in css
+        assert 'href="css/app.css?v=20261130b"' in HTML
+        assert '"why.squeeze": "Tight before move"' in I18N
+        assert '"why.nearHigh": "Near 24h high"' in I18N
+        assert '"f.late": "Already pumped"' in I18N
+        assert '"hit.note": "Display only · sealed JSON · not a live recompute"' in I18N
+        assert '"hit.note": "只讀展示 · 用已封盤 JSON · 不即場重算"' in I18N
         sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()
         self.assertEqual(sha, "30b15dc7283d5afc411706e2244e288bf3bd4277")
 
