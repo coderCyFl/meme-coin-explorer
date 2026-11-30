@@ -171,21 +171,23 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 }
 @media (max-width: 430px) {
   .main { padding-left: max(12px, env(safe-area-inset-left, 0px)); padding-right: max(12px, env(safe-area-inset-right, 0px)); }
-  .hero { margin-left: 0; margin-right: 0; padding: 18px 14px 14px; overflow-x: clip; overflow-y: visible; }
-  .podium { margin-left: -14px; margin-right: -14px; }
-  .podium-labels { gap: 6px; min-width: 0; }
+  .hero { margin-left: 0; margin-right: 0; padding: 18px 14px 14px; overflow: hidden; min-width: 0; max-width: 100%; }
+  .podium { margin-left: -14px; margin-right: -14px; max-width: none; }
+  .podium canvas { max-width: 100%; }
+  .podium-labels { gap: 6px; min-width: 0; width: 100%; max-width: 100%; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr); }
   .pl { min-width: 0; padding: 8px 3px; }
   .pl b { font-size: 13px; text-align: center; overflow-wrap: anywhere; }
   .pl .pl-score { font-size: 18px; }
   .pl.first .pl-score { font-size: 22px; }
   .pl .pl-stage { font-size: 10.5px; text-align: center; overflow-wrap: anywhere; white-space: normal; }
-  .bt-line { margin-left: 0; margin-right: 0; }
-  .bt-line > * { flex: 1 1 100%; }
-  .filters { width: 100%; }
+  .bt-line { margin-left: 0; margin-right: 0; width: 100%; max-width: 100%; }
+  .bt-line > * { flex: 1 1 100%; width: 100%; max-width: 100%; white-space: normal; overflow-wrap: anywhere; word-break: break-word; }
+  .filters { width: 100%; max-width: 100%; min-width: 0; }
   .filters button { height: auto; min-height: 34px; padding: 6px 10px; font-size: 13px; max-width: 100%; }
   .row { gap: 10px; padding: 12px; }
-  .hits-card, .hits-caught, .hits-syms { min-width: 0; max-width: 100%; }
-  .hits-card .small-note, .hits-meta, .hits-night { overflow-wrap: anywhere; white-space: normal; }
+  .hits-card, .hits-caught, .hits-syms { min-width: 0; width: 100%; max-width: 100%; }
+  .hits-syms { flex: 1 1 100%; }
+  .hits-card p, .hits-card .small-note, .hits-meta, .hits-night { max-width: 100%; overflow-wrap: anywhere; white-space: normal; }
 }
 .spark { width: 96px; height: 32px; display: block; }
 .spark polyline { fill: none; stroke-width: 1.6; vector-effect: non-scaling-stroke; }
@@ -366,12 +368,12 @@ dialog.small .err { padding: 10px 12px; border-radius: 10px; background: var(--d
    rows, Track Record, and Radar Hits never paint under it. Empty Portfolio
    is compacted so Reset / 重設模擬錢 is on the first screen at ~375px. */
 @media (max-width: 1079px) {
-  html, body { height: 100%; height: 100dvh; }
-  body { overflow-x: clip; overflow-y: hidden; }
-  .app { height: 100%; height: 100dvh; display: flex; flex-direction: column; overflow-x: clip; overflow-y: hidden; }
-  .top { flex: none; position: relative; top: auto; }
+  html, body { height: 100%; height: 100dvh; max-height: 100dvh; overflow: hidden; }
+  body { overflow-x: hidden; overflow-y: hidden; }
+  .app { width: 100%; min-width: 0; max-width: 100%; height: 100%; height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
+  .top { flex: 0 0 auto; position: static; background: var(--bg); }
   .main {
-    flex: 1 1 auto; min-height: 0; overflow-x: hidden; overflow-y: auto; -webkit-overflow-scrolling: touch;
+    flex: 1 1 auto; min-width: 0; width: 100%; min-height: 0; overflow-x: hidden; overflow-y: auto; -webkit-overflow-scrolling: touch;
     padding-bottom: 24px;
     scroll-padding-top: 12px;
     scroll-padding-bottom: calc(var(--nav-h) + 36px + env(safe-area-inset-bottom));
