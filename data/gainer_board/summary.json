@@ -1,15 +1,15 @@
 {
- "updated_at": "2026-12-05T07:54:35+08:00",
- "batches": 276,
- "flags": 956,
+ "updated_at": "2026-12-05T09:45:11+08:00",
+ "batches": 277,
+ "flags": 966,
  "horizons": {
   "4h": {
-   "n": 951,
+   "n": 953,
    "hit20": 54,
    "hit50": 7,
    "avg_max_gain_pct": 5.76,
-   "avg_close_pct": -1.22,
-   "avg_max_drawdown_pct": -5.43,
+   "avg_close_pct": -1.24,
+   "avg_max_drawdown_pct": -5.45,
    "closed_up": 353
   },
   "24h": {
@@ -25,12 +25,12 @@
  "tiers": {
   "pump": {
    "4h": {
-    "n": 415,
+    "n": 417,
     "hit20": 45,
     "hit50": 6,
-    "avg_max_gain_pct": 9.02,
-    "avg_close_pct": -1.79,
-    "avg_max_drawdown_pct": -7.96,
+    "avg_max_gain_pct": 9.01,
+    "avg_close_pct": -1.84,
+    "avg_max_drawdown_pct": -8.0,
     "closed_up": 136
    },
    "24h": {
@@ -42,7 +42,7 @@
     "avg_max_drawdown_pct": -14.21,
     "closed_up": 100
    },
-   "flags": 419
+   "flags": 426
   },
   "early2": {
    "4h": {
@@ -63,7 +63,7 @@
     "avg_max_drawdown_pct": -6.64,
     "closed_up": 188
    },
-   "flags": 531
+   "flags": 534
   },
   "early": {
    "4h": {
@@ -105,32 +105,32 @@
     "avg_max_drawdown_pct": -7.1,
     "closed_up": 284
    },
-   "flags": 842
+   "flags": 843
   }
  },
  "latest_4h": {
-  "batch": "gb-20261205-0255",
-  "picked_at": "2026-12-05T02:55:36+08:00",
+  "batch": "gb-20261205-0752",
+  "picked_at": "2026-12-05T07:52:27+08:00",
   "entries": [
    {
-    "symbol": "MMT",
+    "symbol": "PARTI",
     "tier": "pump",
-    "entry_price_usd": 0.1179,
-    "change_24h_at_pick": 11.23,
-    "max_gain_pct": 11.28,
-    "close_pct": -7.21,
-    "max_drawdown_pct": -7.97,
+    "entry_price_usd": 0.0301,
+    "change_24h_at_pick": 5.99,
+    "max_gain_pct": 1.0,
+    "close_pct": -15.61,
+    "max_drawdown_pct": -21.26,
     "hit20": false,
     "hit50": false
    },
    {
-    "symbol": "RARE",
-    "tier": "early2",
-    "entry_price_usd": 0.01106,
-    "change_24h_at_pick": 5.53,
-    "max_gain_pct": 1.27,
-    "close_pct": -7.14,
-    "max_drawdown_pct": -8.41,
+    "symbol": "CKB",
+    "tier": "pump",
+    "entry_price_usd": 0.00098,
+    "change_24h_at_pick": 8.89,
+    "max_gain_pct": 10.2,
+    "close_pct": -7.96,
+    "max_drawdown_pct": -12.86,
     "hit20": false,
     "hit50": false
    }
