@@ -16344,6 +16344,42 @@
    "due_at": "2026-12-06T05:20:51+08:00",
    "price_source": "kline_1m_due",
    "sealed_run_at": "2026-12-06T10:11:57+08:00"
+  },
+  {
+   "pick_id": "20261206-049-PEPE",
+   "horizon_h": 12,
+   "observed_at": "2026-12-06T13:01:59+08:00",
+   "price_usd": 3.06e-06,
+   "liquidity_usd": 91096311.61729196,
+   "status": "live",
+   "return_pct": 5.52,
+   "return_pct_eod": 5.52,
+   "exit_reason": "hold_sell_by",
+   "exit_method": "eod_clip",
+   "exit_price_usd": 3.06e-06,
+   "btc_return_pct": 1.23,
+   "sol_return_pct": 5.15,
+   "due_at": "2026-12-06T13:01:14+08:00",
+   "price_source": "kline_1m_due",
+   "sealed_run_at": "2026-12-06T22:16:14+08:00"
+  },
+  {
+   "pick_id": "20261206-049-XRP",
+   "horizon_h": 12,
+   "observed_at": "2026-12-06T13:01:59+08:00",
+   "price_usd": 0.7382,
+   "liquidity_usd": 197170934.34396,
+   "status": "live",
+   "return_pct": 1.42,
+   "return_pct_eod": 1.42,
+   "exit_reason": "hold_sell_by",
+   "exit_method": "eod_clip",
+   "exit_price_usd": 0.7382,
+   "btc_return_pct": 1.23,
+   "sol_return_pct": 5.15,
+   "due_at": "2026-12-06T13:01:14+08:00",
+   "price_source": "kline_1m_due",
+   "sealed_run_at": "2026-12-06T22:16:14+08:00"
   }
  ]
 }
