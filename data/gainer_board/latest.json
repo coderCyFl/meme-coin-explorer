@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T04:00:20+08:00",
+ "updated_at": "2026-12-07T06:34:01+08:00",
  "batch": "gb-20261207-0357",
  "picked_at": "2026-12-07T03:57:57+08:00",
  "btc_24h_pct": 8.15,
@@ -675,90 +675,6 @@
      "max_gain_pct": 4.27,
      "max_drawdown_pct": -0.57,
      "close_pct": 1.97,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-07T01:17:50+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "STRK",
-   "pair": "STRKUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-06T17:30:00+08:00",
-   "entry_price_usd": 0.06762,
-   "price_at_snapshot": 0.06439,
-   "trigger_via": "15m",
-   "change_15m_at_pick": 5.43,
-   "change_24h_at_pick": 70.11,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261206-1955",
-   "score": 48.2,
-   "change_1h_at_pick": 3.05,
-   "change_4h_at_pick": 15.24,
-   "vol_x_avg": 0.77,
-   "vol_x_prev_hour": 1.27,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -4.17,
-   "quote_volume_24h": 112864057,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 7.66,
-     "max_drawdown_pct": -9.52,
-     "close_pct": 1.24,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-07T01:17:50+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "MARSCOIN",
-   "pair": "MARSCOINUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-06T16:15:00+08:00",
-   "entry_price_usd": 0.0317,
-   "price_at_snapshot": 0.0312,
-   "trigger_via": "15m",
-   "change_15m_at_pick": 5.67,
-   "change_24h_at_pick": 9.31,
-   "rank_24h_at_pick": 17,
-   "batch": "gb-20261206-1617",
-   "score": 32.5,
-   "change_1h_at_pick": 5.67,
-   "change_4h_at_pick": 4.28,
-   "vol_x_avg": 0.83,
-   "vol_x_prev_hour": 0.45,
-   "range_24h_pct": null,
-   "from_24h_high_pct": 0.0,
-   "quote_volume_24h": 4673067,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 3.47,
-     "max_drawdown_pct": -5.36,
-     "close_pct": -0.32,
      "hit20": false,
      "hit50": false,
      "bars_1m": 240,
