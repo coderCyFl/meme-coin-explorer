@@ -628,7 +628,7 @@
     const box = $("#gSearch"); if (box && box.value !== S.gQ) box.value = S.gQ;
     const syms = gainerSyms();
     const meta = $("#gMeta");
-    if (meta) meta.textContent = S.gAt ? t(q ? "g.searchMeta" : "g.meta", { n: syms.length }) : "";
+    if (meta) meta.textContent = S.gAt ? t(q ? (I18N.lang === "en" && syms.length === 1 ? "g.searchMetaOne" : "g.searchMeta") : "g.meta", { n: syms.length }) : "";
     const emptyKey = q ? "g.searchEmpty" : "g.empty";
     paintGainerList(el, syms, `<li class="empty">${S.gLoading || !S.gAt ? t("g.loading") : t(emptyKey)}</li>`);
   }
@@ -1014,7 +1014,7 @@
         <div class="stat"><span>${t("f2.goal")}</span><b>${hit} / ${list.length}</b><small>${t("f2.days")}</small></div></div>
       <ul class="days">${list.map((d) => `<li><span class="dd">${esc(d.k)}</span>
         <span class="dbar"><i class="goal" style="left:${(GOAL_DAY / max * 50 + 50).toFixed(1)}%"></i><em class="${sign(d.ret)}" style="${d.ret >= 0 ? "left:50%" : `right:50%`};width:${(Math.abs(d.ret) / max * 50).toFixed(1)}%"></em></span>
-        <b class="${sign(d.ret)}">${fmtPct(d.ret, 2)}</b><span class="muted small">${d.n} ${t("f2.trades")}</span></li>`).join("")}</ul>
+        <b class="${sign(d.ret)}">${fmtPct(d.ret, 2)}</b><span class="muted small">${d.n} ${t(I18N.lang === "en" && d.n === 1 ? "f2.trade" : "f2.trades")}</span></li>`).join("")}</ul>
       <p class="muted small">${t("f2.how", { s: Math.round(STAKE * 100) + "%" })}</p>`;
   }
   /* ---------- All-in page ---------- */

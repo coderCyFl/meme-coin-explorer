@@ -308,7 +308,7 @@ dd small { font-weight: 500; margin-left: 4px; }
 .bt-chart .zero { stroke: var(--line); stroke-width: 1; vector-effect: non-scaling-stroke; }
 .bt-chart p { margin: 8px 2px 0; }
 #sigLog { min-width: 0; max-width: 100%; }
-.tbl { overflow-x: auto; max-width: 100%; min-width: 0; -webkit-overflow-scrolling: touch; background: var(--card); border-radius: var(--r-lg); box-shadow: var(--raise); }
+.tbl { overflow-x: auto; overflow-y: hidden; width: 100%; max-width: 100%; min-width: 0; -webkit-overflow-scrolling: touch; background: var(--card); border-radius: var(--r-lg); box-shadow: var(--raise); }
 table { width: max-content; min-width: 100%; border-collapse: separate; border-spacing: 0; font-size: 13.5px; font-variant-numeric: tabular-nums; }
 th, td { padding: 10px 14px; text-align: left; white-space: nowrap; }
 th { font-weight: 600; color: var(--ink-2); font-size: 12.5px; border-bottom: 1px solid var(--line); }
@@ -319,13 +319,39 @@ tr + tr td { border-top: 1px solid var(--line); }
   box-shadow: 1px 0 0 var(--line);
 }
 .tbl thead th:first-child { z-index: 2; }
-.demo-log { margin-top: 16px; }
+.demo-log { margin-top: 16px; min-width: 0; max-width: 100%; }
 .demo-log summary { cursor: pointer; font-weight: 600; color: var(--ink-2); }
 .demo-log .tbl { margin-top: 10px; }
 @media (max-width: 430px) {
   .tbl table { font-size: 12.5px; }
   .tbl th, .tbl td { padding: 8px 8px; }
-  .tbl th { font-size: 11px; }
+  .tbl th { font-size: 11px; white-space: normal; overflow-wrap: anywhere; }
+  .demo-log .tbl th, .demo-log .tbl td { padding: 8px 5px; }
+  .demo-log .tbl th:first-child, .demo-log .tbl td:first-child {
+    white-space: normal;
+    width: 4rem;
+    min-width: 4rem;
+    max-width: 4rem;
+    box-sizing: border-box;
+  }
+  .demo-log .tbl td:first-child .muted.small { display: block; }
+  .demo-log .tbl th:nth-child(2), .demo-log .tbl td:nth-child(2) {
+    position: sticky;
+    left: 4rem;
+    z-index: 1;
+    background: #1A1E24;
+    box-shadow: 1px 0 0 var(--line);
+  }
+  .demo-log .tbl thead th:nth-child(2) { z-index: 2; }
+  .demo-log .tbl th:nth-child(4), .demo-log .tbl th:nth-child(5),
+  .demo-log .tbl td:nth-child(4), .demo-log .tbl td:nth-child(5) {
+    max-width: 3.75rem;
+    box-sizing: border-box;
+  }
+  .demo-log .tbl th:nth-child(4), .demo-log .tbl th:nth-child(5) {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
 }
 .how { margin-top: 28px; padding: 16px; border-radius: var(--r-lg); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
 .how summary { cursor: pointer; font-weight: 600; }
