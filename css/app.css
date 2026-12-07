@@ -326,6 +326,22 @@ tr + tr td { border-top: 1px solid var(--line); }
   .tbl table { font-size: 12.5px; }
   .tbl th, .tbl td { padding: 8px 8px; }
   .tbl th { font-size: 11px; white-space: normal; overflow-wrap: anywhere; }
+  .demo-log .tbl th:first-child, .demo-log .tbl td:first-child {
+    white-space: normal;
+    width: 5.25rem;
+    min-width: 5.25rem;
+    max-width: 5.25rem;
+    box-sizing: border-box;
+  }
+  .demo-log .tbl td:first-child .muted.small { display: block; }
+  .demo-log .tbl th:nth-child(2), .demo-log .tbl td:nth-child(2) {
+    position: sticky;
+    left: 5.25rem;
+    z-index: 1;
+    background: #1A1E24;
+    box-shadow: 1px 0 0 var(--line);
+  }
+  .demo-log .tbl thead th:nth-child(2) { z-index: 2; }
 }
 .how { margin-top: 28px; padding: 16px; border-radius: var(--r-lg); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
 .how summary { cursor: pointer; font-weight: 600; }

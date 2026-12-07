@@ -349,7 +349,7 @@ class FrontendTests(unittest.TestCase):
         """
         subprocess.run([node, "-e", js], cwd=ROOT, check=True, capture_output=True, text=True)
         for path in ["css/app.css", "js/i18n.js", "js/strategy.js", "js/data.js", "js/coin3d.js", "js/app.js"]:
-            assert path + "?v=20261206" in HTML
+            assert path + "?v=20261206b" in HTML
 
 
     def test_ai_watch_verdict_and_fixed_line_i18n(self):
@@ -571,7 +571,7 @@ class FrontendTests(unittest.TestCase):
         assert "position: sticky; left: 0;" in css
         assert "@media (max-width: 430px)" in css
         assert "overflow-x: clip" in css
-        assert 'href="css/app.css?v=20261206"' in HTML
+        assert 'href="css/app.css?v=20261206b"' in HTML
         sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()
         self.assertEqual(sha, "30b15dc7283d5afc411706e2244e288bf3bd4277")
         node = shutil.which("node")
@@ -652,7 +652,7 @@ class FrontendTests(unittest.TestCase):
         assert ".top, .bottom { display: none; }" in css
         assert ".app { display: grid; grid-template-columns: 232px minmax(0, 1fr) minmax(360px, 420px); }" in css
         assert ".main { max-width: none; width: 100%; padding: 24px 28px 40px; }" in css
-        assert 'href="css/app.css?v=20261206"' in HTML
+        assert 'href="css/app.css?v=20261206b"' in HTML
         assert "main.scrollTop = 0" in APP
         sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()
         self.assertEqual(sha, "30b15dc7283d5afc411706e2244e288bf3bd4277")
@@ -677,7 +677,7 @@ class FrontendTests(unittest.TestCase):
         assert "@media (min-width: 1080px)" in css
         assert ".top, .bottom { display: none; }" in css
         assert ".app { display: grid; grid-template-columns: 232px minmax(0, 1fr) minmax(360px, 420px); }" in css
-        assert 'href="css/app.css?v=20261206"' in HTML
+        assert 'href="css/app.css?v=20261206b"' in HTML
         assert '"why.squeeze": "Tight before move"' in I18N
         assert '"why.nearHigh": "Near 24h high"' in I18N
         assert '"f.late": "Already pumped"' in I18N
@@ -693,7 +693,12 @@ class FrontendTests(unittest.TestCase):
         assert ".tbl { overflow-x: auto; overflow-y: hidden; width: 100%; max-width: 100%; min-width: 0;" in css
         assert ".demo-log { margin-top: 16px; min-width: 0; max-width: 100%; }" in css
         assert ".tbl th { font-size: 11px; white-space: normal; overflow-wrap: anywhere; }" in css
-        assert 'href="css/app.css?v=20261206"' in HTML
+        assert ".demo-log .tbl th:first-child, .demo-log .tbl td:first-child" in css
+        assert "width: 5.25rem;" in css
+        assert ".demo-log .tbl td:first-child .muted.small { display: block; }" in css
+        assert ".demo-log .tbl th:nth-child(2), .demo-log .tbl td:nth-child(2)" in css
+        assert "left: 5.25rem;" in css
+        assert 'href="css/app.css?v=20261206b"' in HTML
         assert 'I18N.lang === "en" && syms.length === 1 ? "g.searchMetaOne" : "g.searchMeta"' in APP
         assert 'I18N.lang === "en" && d.n === 1 ? "f2.trade" : "f2.trades"' in APP
         assert '"g.searchMetaOne": "1 match · live USDT spot"' in I18N
