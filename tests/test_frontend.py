@@ -349,7 +349,7 @@ class FrontendTests(unittest.TestCase):
         """
         subprocess.run([node, "-e", js], cwd=ROOT, check=True, capture_output=True, text=True)
         for path in ["css/app.css", "js/i18n.js", "js/strategy.js", "js/data.js", "js/coin3d.js", "js/app.js"]:
-            assert path + "?v=20261130b" in HTML
+            assert path + "?v=20261206" in HTML
 
 
     def test_ai_watch_verdict_and_fixed_line_i18n(self):
@@ -571,7 +571,7 @@ class FrontendTests(unittest.TestCase):
         assert "position: sticky; left: 0;" in css
         assert "@media (max-width: 430px)" in css
         assert "overflow-x: clip" in css
-        assert 'href="css/app.css?v=20261130b"' in HTML
+        assert 'href="css/app.css?v=20261206"' in HTML
         sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()
         self.assertEqual(sha, "30b15dc7283d5afc411706e2244e288bf3bd4277")
         node = shutil.which("node")
@@ -652,7 +652,7 @@ class FrontendTests(unittest.TestCase):
         assert ".top, .bottom { display: none; }" in css
         assert ".app { display: grid; grid-template-columns: 232px minmax(0, 1fr) minmax(360px, 420px); }" in css
         assert ".main { max-width: none; width: 100%; padding: 24px 28px 40px; }" in css
-        assert 'href="css/app.css?v=20261130b"' in HTML
+        assert 'href="css/app.css?v=20261206"' in HTML
         assert "main.scrollTop = 0" in APP
         sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()
         self.assertEqual(sha, "30b15dc7283d5afc411706e2244e288bf3bd4277")
@@ -677,12 +677,58 @@ class FrontendTests(unittest.TestCase):
         assert "@media (min-width: 1080px)" in css
         assert ".top, .bottom { display: none; }" in css
         assert ".app { display: grid; grid-template-columns: 232px minmax(0, 1fr) minmax(360px, 420px); }" in css
-        assert 'href="css/app.css?v=20261130b"' in HTML
+        assert 'href="css/app.css?v=20261206"' in HTML
         assert '"why.squeeze": "Tight before move"' in I18N
         assert '"why.nearHigh": "Near 24h high"' in I18N
         assert '"f.late": "Already pumped"' in I18N
         assert '"hit.note": "Display only · sealed JSON · not a live recompute"' in I18N
         assert '"hit.note": "只讀展示 · 用已封盤 JSON · 不即場重算"' in I18N
+        sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()
+        self.assertEqual(sha, "30b15dc7283d5afc411706e2244e288bf3bd4277")
+
+
+    def test_en_plurals_and_zh_track_record_375_overflow(self):
+        """Daily 6 Dec: EN 1 match / 1 trade; 375px ZH Track Record 示範時段 table stays readable."""
+        css = (ROOT / "css/app.css").read_text(encoding="utf-8")
+        assert ".tbl { overflow-x: auto; overflow-y: hidden; width: 100%; max-width: 100%; min-width: 0;" in css
+        assert ".demo-log { margin-top: 16px; min-width: 0; max-width: 100%; }" in css
+        assert ".tbl th { font-size: 11px; white-space: normal; overflow-wrap: anywhere; }" in css
+        assert 'href="css/app.css?v=20261206"' in HTML
+        assert 'I18N.lang === "en" && syms.length === 1 ? "g.searchMetaOne" : "g.searchMeta"' in APP
+        assert 'I18N.lang === "en" && d.n === 1 ? "f2.trade" : "f2.trades"' in APP
+        assert '"g.searchMetaOne": "1 match · live USDT spot"' in I18N
+        assert '"g.searchMeta": "{n} matches · live USDT spot"' in I18N
+        assert '"f2.trade": "trade"' in I18N
+        assert '"f2.trades": "trades"' in I18N
+        node = shutil.which("node")
+        self.assertIsNotNone(node)
+        js = r"""
+          const assert = require("assert");
+          const fs = require("fs");
+          const vm = require("vm");
+          const ctx = {
+            window: {},
+            document: { documentElement: { lang: "" } },
+            localStorage: { getItem() { return "en"; }, setItem() {} },
+            navigator: { language: "en" },
+          };
+          ctx.window = ctx;
+          vm.runInNewContext(fs.readFileSync("js/i18n.js", "utf8"), ctx);
+          const { t, setLang } = ctx.window.I18N;
+          setLang("en");
+          assert.strictEqual(t("g.searchMetaOne"), "1 match · live USDT spot");
+          assert.strictEqual(t("g.searchMeta", { n: 0 }), "0 matches · live USDT spot");
+          assert.strictEqual(t("g.searchMeta", { n: 2 }), "2 matches · live USDT spot");
+          assert.strictEqual(t("f2.trade"), "trade");
+          assert.strictEqual(t("f2.trades"), "trades");
+          setLang("zh");
+          assert.strictEqual(t("g.searchMeta", { n: 1 }), "1 隻符合 · 即時 USDT 現貨");
+          assert.strictEqual(t("g.searchMetaOne"), "1 隻符合 · 即時 USDT 現貨");
+          assert.strictEqual(t("f2.trade"), "單");
+          assert.strictEqual(t("f2.trades"), "單");
+          assert.strictEqual(ctx.document.documentElement.lang, "zh-Hant-HK");
+        """
+        subprocess.check_call([node, "-e", js], cwd=ROOT)
         sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()
         self.assertEqual(sha, "30b15dc7283d5afc411706e2244e288bf3bd4277")
 
