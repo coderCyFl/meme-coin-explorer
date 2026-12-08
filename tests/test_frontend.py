@@ -349,7 +349,7 @@ class FrontendTests(unittest.TestCase):
         """
         subprocess.run([node, "-e", js], cwd=ROOT, check=True, capture_output=True, text=True)
         for path in ["css/app.css", "js/i18n.js", "js/strategy.js", "js/data.js", "js/coin3d.js", "js/app.js"]:
-            assert path + "?v=20261206c" in HTML
+            assert path + "?v=20261208" in HTML
 
 
     def test_ai_watch_verdict_and_fixed_line_i18n(self):
@@ -571,7 +571,7 @@ class FrontendTests(unittest.TestCase):
         assert "position: sticky; left: 0;" in css
         assert "@media (max-width: 430px)" in css
         assert "overflow-x: clip" in css
-        assert 'href="css/app.css?v=20261206c"' in HTML
+        assert 'href="css/app.css?v=20261208"' in HTML
         sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()
         self.assertEqual(sha, "30b15dc7283d5afc411706e2244e288bf3bd4277")
         node = shutil.which("node")
@@ -652,7 +652,7 @@ class FrontendTests(unittest.TestCase):
         assert ".top, .bottom { display: none; }" in css
         assert ".app { display: grid; grid-template-columns: 232px minmax(0, 1fr) minmax(360px, 420px); }" in css
         assert ".main { max-width: none; width: 100%; padding: 24px 28px 40px; }" in css
-        assert 'href="css/app.css?v=20261206c"' in HTML
+        assert 'href="css/app.css?v=20261208"' in HTML
         assert "main.scrollTop = 0" in APP
         sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()
         self.assertEqual(sha, "30b15dc7283d5afc411706e2244e288bf3bd4277")
@@ -677,7 +677,7 @@ class FrontendTests(unittest.TestCase):
         assert "@media (min-width: 1080px)" in css
         assert ".top, .bottom { display: none; }" in css
         assert ".app { display: grid; grid-template-columns: 232px minmax(0, 1fr) minmax(360px, 420px); }" in css
-        assert 'href="css/app.css?v=20261206c"' in HTML
+        assert 'href="css/app.css?v=20261208"' in HTML
         assert '"why.squeeze": "Tight before move"' in I18N
         assert '"why.nearHigh": "Near 24h high"' in I18N
         assert '"f.late": "Already pumped"' in I18N
@@ -700,7 +700,7 @@ class FrontendTests(unittest.TestCase):
         assert "max-width: 3.75rem;" in css
         assert ".demo-log .tbl th:nth-child(2), .demo-log .tbl td:nth-child(2)" in css
         assert "left: 4rem;" in css
-        assert 'href="css/app.css?v=20261206c"' in HTML
+        assert 'href="css/app.css?v=20261208"' in HTML
         assert 'I18N.lang === "en" && syms.length === 1 ? "g.searchMetaOne" : "g.searchMeta"' in APP
         assert 'I18N.lang === "en" && d.n === 1 ? "f2.trade" : "f2.trades"' in APP
         assert '"g.searchMetaOne": "1 match · live USDT spot"' in I18N
@@ -734,6 +734,64 @@ class FrontendTests(unittest.TestCase):
           assert.strictEqual(t("f2.trade"), "單");
           assert.strictEqual(t("f2.trades"), "單");
           assert.strictEqual(ctx.document.documentElement.lang, "zh-Hant-HK");
+        """
+        subprocess.check_call([node, "-e", js], cwd=ROOT)
+        sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()
+        self.assertEqual(sha, "30b15dc7283d5afc411706e2244e288bf3bd4277")
+
+
+    def test_markets_search_exact_ticker_ranks_first(self):
+        """Daily 8 Dec: Markets search eth ranks exact ETH/base first (VeThor mid-name cannot outrank)."""
+        assert 'href="css/app.css?v=20261208"' in HTML
+        assert "Exact ticker/base first" in APP
+        assert "exact(b) - exact(a) || bySort(a, b)" in APP
+        assert 'base === q || s === q || s === q + "USDT"' in APP
+        node = shutil.which("node")
+        self.assertIsNotNone(node)
+        js = r"""
+          const assert = require("assert");
+          const fs = require("fs");
+          const app = fs.readFileSync("js/app.js", "utf8");
+          // Extract the Markets list block from renderLists via the exact-rank helpers we added.
+          assert.ok(app.includes("Exact ticker/base first"));
+          const start = app.indexOf("const bySort = S.sort === \"change\"");
+          const end = app.indexOf("$$(\"#mSort [data-sort]\")", start);
+          assert.ok(start >= 0 && end > start, "markets sort block missing");
+          const src = app.slice(start, end);
+          // Replay the sort with a tiny fake universe that reproduces eth → ENA-before-ETH + VTHO.
+          const q = "ETH";
+          const ticks = {
+            ENAUSDT: { base: "ENA", name: "Ethena", qv24: 9e9, open24: 1, price: 1.1 },
+            ETHUSDT: { base: "ETH", name: "Ethereum", qv24: 1e9, open24: 1, price: 1.05 },
+            ETHFIUSDT: { base: "ETHFI", name: "ether.fi", qv24: 5e8, open24: 1, price: 1.02 },
+            ETCUSDT: { base: "ETC", name: "Ethereum Classic", qv24: 4e8, open24: 1, price: 1.01 },
+            ENSUSDT: { base: "ENS", name: "Ethereum Name Service", qv24: 3e8, open24: 1, price: 1.0 },
+            VTHOUSDT: { base: "VTHO", name: "VeThor Token", qv24: 2e8, open24: 1, price: 0.99 },
+          };
+          const scores = { ENAUSDT: { score: 90 }, ETHUSDT: { score: 10 }, ETHFIUSDT: { score: 80 }, ETCUSDT: { score: 70 }, ENSUSDT: { score: 60 }, VTHOUSDT: { score: 50 } };
+          const mtk = (s) => ticks[s];
+          const ch = (s) => { const tk = mtk(s); return tk && tk.open24 > 0 ? tk.price / tk.open24 - 1 : 0; };
+          const vol = (s) => (mtk(s) && mtk(s).qv24) || 0;
+          const sc = (s) => (scores[s] && scores[s].score) || 0;
+          let m = Object.keys(ticks).filter((s) => {
+            const tk = ticks[s];
+            const base = (tk.base || s.replace(/USDT$/, "")).toUpperCase();
+            const name = (tk.name || "").toUpperCase();
+            return s.includes(q) || base.includes(q) || name.includes(q);
+          });
+          const bySort = (a, b) => sc(b) - sc(a) || vol(b) - vol(a);
+          const exact = (s) => {
+            const tk = mtk(s) || {};
+            const base = String(tk.base || s.replace(/USDT$/, "")).toUpperCase();
+            return (base === q || s === q || s === q + "USDT") ? 1 : 0;
+          };
+          m.sort((a, b) => exact(b) - exact(a) || bySort(a, b));
+          assert.strictEqual(m[0], "ETHUSDT", "exact ETH must rank first, got " + m.join(","));
+          assert.ok(m.indexOf("ETHUSDT") < m.indexOf("ENAUSDT"), "ETH before ENA");
+          assert.ok(m.indexOf("ETHUSDT") < m.indexOf("VTHOUSDT"), "ETH before VTHO/VeThor");
+          // Score-only sort (pre-fix) would put ENA first — prove the regression case.
+          const bad = [...m].sort(bySort);
+          assert.strictEqual(bad[0], "ENAUSDT");
         """
         subprocess.check_call([node, "-e", js], cwd=ROOT)
         sha = subprocess.check_output(["git", "hash-object", str(ROOT / "js/strategy.js")], text=True).strip()

@@ -528,7 +528,14 @@
     const ch = (s) => { const tk = mtk(s); return tk && tk.open24 > 0 ? tk.price / tk.open24 - 1 : 0; };
     const vol = (s) => (mtk(s) && mtk(s).qv24) || 0;
     const sc = (s) => (S.scores[s] && S.scores[s].score) || 0;
-    m.sort(S.sort === "change" ? (a, b) => ch(b) - ch(a) : S.sort === "vol" ? (a, b) => vol(b) - vol(a) : (a, b) => sc(b) - sc(a) || vol(b) - vol(a));
+    const bySort = S.sort === "change" ? (a, b) => ch(b) - ch(a) : S.sort === "vol" ? (a, b) => vol(b) - vol(a) : (a, b) => sc(b) - sc(a) || vol(b) - vol(a);
+    // Exact ticker/base first (same idea as Gainers) so mid-name hits like VeThor cannot outrank ETH.
+    const exact = (s) => {
+      const tk = mtk(s) || {};
+      const base = String(tk.base || s.replace(/USDT$/, "")).toUpperCase();
+      return (base === q || s === q || s === q + "USDT") ? 1 : 0;
+    };
+    m.sort(q ? (a, b) => exact(b) - exact(a) || bySort(a, b) : bySort);
     $$("#mSort [data-sort]").forEach((b) => b.classList.toggle("on", b.dataset.sort === S.sort));
     const mEmpty = (S.mAt || S.scanAt) ? t(q ? "m.empty" : "m.none") : `<span class="loader"></span>`;
     paintMarketList($("#marketList"), m, `<li class="empty">${mEmpty}</li>`);
