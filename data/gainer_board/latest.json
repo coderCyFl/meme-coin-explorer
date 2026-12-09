@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T09:38:45+08:00",
+ "updated_at": "2026-12-09T10:07:32+08:00",
  "batch": "gb-20261209-0607",
  "picked_at": "2026-12-09T06:07:27+08:00",
  "btc_24h_pct": -0.92,
@@ -308,90 +308,6 @@
      "max_drawdown_pct": -3.08,
      "close_pct": 5.05,
      "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-09T06:07:17+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "WIN",
-   "pair": "WINUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-08T22:00:00+08:00",
-   "entry_price_usd": 5.154e-05,
-   "price_at_snapshot": 5.079e-05,
-   "trigger_via": "15m",
-   "change_15m_at_pick": 5.31,
-   "change_24h_at_pick": 18.48,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261209-0106",
-   "score": 31.6,
-   "change_1h_at_pick": 2.87,
-   "change_4h_at_pick": 7.6,
-   "vol_x_avg": 1.61,
-   "vol_x_prev_hour": 0.33,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -13.28,
-   "quote_volume_24h": 19255887,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 4.83,
-     "max_drawdown_pct": -5.2,
-     "close_pct": 1.01,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-09T06:07:17+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "EDEN",
-   "pair": "EDENUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-08T21:45:00+08:00",
-   "entry_price_usd": 0.07521,
-   "price_at_snapshot": 0.09203,
-   "trigger_via": "1h+vol",
-   "change_15m_at_pick": 8.36,
-   "change_24h_at_pick": 96.99,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261209-0106",
-   "score": 89.2,
-   "change_1h_at_pick": 10.98,
-   "change_4h_at_pick": 22.43,
-   "vol_x_avg": 3.19,
-   "vol_x_prev_hour": 1.82,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -1.44,
-   "quote_volume_24h": 24117274,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 25.09,
-     "max_drawdown_pct": -7.98,
-     "close_pct": 21.19,
-     "hit20": true,
      "hit50": false,
      "bars_1m": 240,
      "sealed_at": "2026-12-09T06:07:17+08:00"
