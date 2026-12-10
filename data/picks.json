@@ -22548,6 +22548,281 @@
      ]
     }
    ]
+  },
+  {
+   "id": "batch-054",
+   "created_at": "2026-12-11T00:43:51+08:00",
+   "x_window": null,
+   "method": "scripts/make_bn_setup_picks.mjs multi-angle OHLCV precursors (vol creep, compression, RS vs BTC, accumulation); rotation stopped + higher_lows ¼ (20261030g); excludes hard 24h pumps from primary",
+   "regime": {
+    "state": "weak",
+    "btc24h_pct": -6.34,
+    "breadth_up_pct": 14.8,
+    "sizing": "half",
+    "rule": "weak if BTC 24h < -2% or <30% of scanned coins green; weak => max 4 buys ranked by RS vs BTC, half size"
+   },
+   "setup_size_gate": {
+    "size": "quarter",
+    "rolling7d_sealed_ew_pct": -1.01,
+    "n": 25,
+    "seal_hours": {
+     "12h": 25
+    },
+    "rule": "setup picks ¼ size until rolling 7d avg sealed exit-aware return_pct (non-chase buys; seal = snapshot_outcomes first-horizon record, 12h sell_by for setup_20261030e, legacy 24h) > 0; 🚀 chase 唔受 ¼ gate 限 (細盤 24h vol < $3M 仍用 size:bonus)"
+   },
+   "setup_exit": {
+    "tp": 10,
+    "sl": 4,
+    "reviewH": 6,
+    "sellH": 12
+   },
+   "benchmarks": {
+    "BTC": {
+     "chain": "binance",
+     "address": "binance:BTCUSDT",
+     "pair_address": "BTCUSDT",
+     "price_usd": 47479.86
+    },
+    "SOL": {
+     "chain": "binance",
+     "address": "binance:SOLUSDT",
+     "pair_address": "SOLUSDT",
+     "price_usd": 59.12
+    }
+   },
+   "entries": [
+    {
+     "id": "20261211-054-AAVE",
+     "batch": "batch-054",
+     "type": "buy",
+     "created_at": "2026-12-11T00:43:51+08:00",
+     "chain": "binance",
+     "token_address": "binance:AAVEUSDT",
+     "pair_address": "AAVEUSDT",
+     "dex": "binance-spot",
+     "symbol": "AAVE",
+     "name": "AAVE (Binance)",
+     "url": "https://www.binance.com/en/trade/AAVE_USDT",
+     "entry_price_usd": 93.3,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 11801600.06022,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": 1.767,
+      "high24h": 95.64,
+      "low24h": 88.97,
+      "vol_creep": 0.82,
+      "rel_vs_btc_7d": 10.57,
+      "compression": 2.001,
+      "angle": "compression"
+     },
+     "model_score": 37,
+     "score_parts": {
+      "vol_creep": 0,
+      "compression": 16,
+      "relative": 0,
+      "higher_lows": 12,
+      "rotation": 0,
+      "accumulation": 0,
+      "breakout": 0,
+      "precursor_echo": 0,
+      "turnover": 8.839926116146964,
+      "chase_penalty": 0
+     },
+     "conviction": 37,
+     "rationale": "近幾日波幅收窄 2.0×，輕觸上沿 · 唔係已爆升（角度：compression。唔係因為 24h 已經升最多；用 1d+1h OHLCV 睇量能／壓縮／相對 BTC／輪動。）",
+     "tip": "近幾日波幅收窄 2.0×，輕觸上沿 · 唔係已爆升",
+     "angle": "compression",
+     "flags": [
+      "Binance USDT spot",
+      "multi-angle setup",
+      "not 24h gainer rank",
+      "angle:compression",
+      "regime:weak",
+      "size:half",
+      "size:quarter"
+     ],
+     "size": "quarter",
+     "exitRegime": "weak",
+     "exit_rule": "setup_20261030e",
+     "suggested_exit_h": 6,
+     "suggested_second_h": 12,
+     "take_profit_pct": 10,
+     "stop_loss_pct": 4,
+     "evidence": {
+      "source": "binance-klines-1d-1h",
+      "symbol": "AAVEUSDT",
+      "note": "Setup scored from public OHLCV precursors; primary list excludes hard 24h pumps."
+     },
+     "horizons_h": [
+      12,
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 102.63,
+     "stop_price_usd": 89.568,
+     "review_at": "2026-12-11T06:43:51+08:00",
+     "sell_by": "2026-12-11T12:43:51+08:00",
+     "exit_plan": "目標 +10%（$102.63）· 止蝕 −4%（$89.568）· 6h 檢討 · 最遲 12h 沽 · ¼注（近 7d 跟買未轉正）"
+    },
+    {
+     "id": "20261211-054-SEI",
+     "batch": "batch-054",
+     "type": "buy",
+     "created_at": "2026-12-11T00:43:51+08:00",
+     "chain": "binance",
+     "token_address": "binance:SEIUSDT",
+     "pair_address": "SEIUSDT",
+     "dex": "binance-spot",
+     "symbol": "SEI",
+     "name": "SEI (Binance)",
+     "url": "https://www.binance.com/en/trade/SEI_USDT",
+     "entry_price_usd": 0.03035,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 4548812.139736,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": -2.317,
+      "high24h": 0.03194,
+      "low24h": 0.02998,
+      "vol_creep": 2.135,
+      "rel_vs_btc_7d": -0.44,
+      "compression": 3.254,
+      "angle": "mean_reversion"
+     },
+     "model_score": 46,
+     "score_parts": {
+      "vol_creep": 22,
+      "compression": 16,
+      "relative": 0,
+      "higher_lows": 0,
+      "rotation": 0,
+      "accumulation": 0,
+      "breakout": 0,
+      "precursor_echo": 0,
+      "turnover": 8.322372501725312,
+      "chase_penalty": 0
+     },
+     "conviction": 46,
+     "rationale": "仍近區間中低位，量回暖 · 睇反彈多過追升（角度：mean_reversion。唔係因為 24h 已經升最多；用 1d+1h OHLCV 睇量能／壓縮／相對 BTC／輪動。）",
+     "tip": "仍近區間中低位，量回暖 · 睇反彈多過追升",
+     "angle": "mean_reversion",
+     "flags": [
+      "Binance USDT spot",
+      "multi-angle setup",
+      "not 24h gainer rank",
+      "angle:mean_reversion",
+      "regime:weak",
+      "size:half",
+      "size:quarter"
+     ],
+     "size": "quarter",
+     "exitRegime": "weak",
+     "exit_rule": "setup_20261030e",
+     "suggested_exit_h": 6,
+     "suggested_second_h": 12,
+     "take_profit_pct": 10,
+     "stop_loss_pct": 4,
+     "evidence": {
+      "source": "binance-klines-1d-1h",
+      "symbol": "SEIUSDT",
+      "note": "Setup scored from public OHLCV precursors; primary list excludes hard 24h pumps."
+     },
+     "horizons_h": [
+      12,
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 0.033385,
+     "stop_price_usd": 0.029136,
+     "review_at": "2026-12-11T06:43:51+08:00",
+     "sell_by": "2026-12-11T12:43:51+08:00",
+     "exit_plan": "目標 +10%（$0.033385）· 止蝕 −4%（$0.029136）· 6h 檢討 · 最遲 12h 沽 · ¼注（近 7d 跟買未轉正）"
+    },
+    {
+     "id": "20261211-054-DOT",
+     "batch": "batch-054",
+     "type": "buy",
+     "created_at": "2026-12-11T00:43:51+08:00",
+     "chain": "binance",
+     "token_address": "binance:DOTUSDT",
+     "pair_address": "DOTUSDT",
+     "dex": "binance-spot",
+     "symbol": "DOT",
+     "name": "DOT (Binance)",
+     "url": "https://www.binance.com/en/trade/DOT_USDT",
+     "entry_price_usd": 0.54,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 4106705.05748,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": 0.186,
+      "high24h": 0.555,
+      "low24h": 0.522,
+      "vol_creep": 0.513,
+      "rel_vs_btc_7d": -5.46,
+      "compression": 3.752,
+      "angle": "compression"
+     },
+     "model_score": 36,
+     "score_parts": {
+      "vol_creep": 0,
+      "compression": 16,
+      "relative": 0,
+      "higher_lows": 12,
+      "rotation": 0,
+      "accumulation": 0,
+      "breakout": 0,
+      "precursor_echo": 0,
+      "turnover": 8.266866891317076,
+      "chase_penalty": 0
+     },
+     "conviction": 36,
+     "rationale": "近幾日波幅收窄 3.8×，輕觸上沿 · 唔係已爆升（角度：compression。唔係因為 24h 已經升最多；用 1d+1h OHLCV 睇量能／壓縮／相對 BTC／輪動。）",
+     "tip": "近幾日波幅收窄 3.8×，輕觸上沿 · 唔係已爆升",
+     "angle": "compression",
+     "flags": [
+      "Binance USDT spot",
+      "multi-angle setup",
+      "not 24h gainer rank",
+      "angle:compression",
+      "regime:weak",
+      "size:half",
+      "size:quarter"
+     ],
+     "size": "quarter",
+     "exitRegime": "weak",
+     "exit_rule": "setup_20261030e",
+     "suggested_exit_h": 6,
+     "suggested_second_h": 12,
+     "take_profit_pct": 10,
+     "stop_loss_pct": 4,
+     "evidence": {
+      "source": "binance-klines-1d-1h",
+      "symbol": "DOTUSDT",
+      "note": "Setup scored from public OHLCV precursors; primary list excludes hard 24h pumps."
+     },
+     "horizons_h": [
+      12,
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 0.594,
+     "stop_price_usd": 0.5184,
+     "review_at": "2026-12-11T06:43:51+08:00",
+     "sell_by": "2026-12-11T12:43:51+08:00",
+     "exit_plan": "目標 +10%（$0.594）· 止蝕 −4%（$0.5184）· 6h 檢討 · 最遲 12h 沽 · ¼注（近 7d 跟買未轉正）"
+    }
+   ]
   }
  ]
 }
