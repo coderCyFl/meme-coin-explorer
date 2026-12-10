@@ -1,0 +1,991 @@
+{
+ "date": "2026-12-06",
+ "scheduled_for": "2026-12-06T23:55:00+08:00",
+ "taken_at": "2026-12-06T23:55:00+08:00",
+ "as_of": "2026-12-06T23:55:00+08:00",
+ "method": "kline_asof_2355_v1",
+ "universe_all": 395,
+ "excluded_tokenized": 122,
+ "tokenized_source": "exchangeInfo:TRD_GRP_261+product-tag:bStocks",
+ "rule": "Top 20 = ALL Binance USDT spot pairs (stables / leveraged / tokenized excluded, no volume floor) by 24h %, computed from Binance 5m klines AS OF 23:55 Asia/Shanghai (close of the 5m bar ending 23:55 vs open 24h earlier) — never the live ticker at run time, so any re-run gives the same seal. Only flags timestamped before 23:55 (from snapshot batches taken by 23:55) count. A flag is EARLY only if rank_24h_at_flag > 20 and 24h % < +15% at flag time; otherwise LATE. Precision / recall use EARLY flags only; LATE reported separately.",
+ "flagged": 35,
+ "early_flagged": 24,
+ "late_flagged": 11,
+ "early_hits": 3,
+ "late_hits": 4,
+ "precision_pct": 12.5,
+ "late_precision_pct": 36.4,
+ "recall_top20_pct": 15.0,
+ "recall_top10_pct": 20.0,
+ "late_recall_top20_pct": 20.0,
+ "buyable_flagged": 12,
+ "buyable_early_hits": 1,
+ "hits": [
+  {
+   "symbol": "PEPE",
+   "pair": "PEPEUSDT",
+   "tiers": [
+    "early2",
+    "main"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-06T01:01:14+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": -9.657,
+   "entry_price_usd": 2.9e-06,
+   "late": false,
+   "in_top20": true,
+   "final_rank": 8,
+   "final_change_24h": 25.99,
+   "peak_time": "2026-12-06T23:00:00+08:00",
+   "lead_h": 22.0
+  },
+  {
+   "symbol": "APT",
+   "pair": "APTUSDT",
+   "tiers": [
+    "early",
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T10:15:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": 6.41,
+   "entry_price_usd": 0.3318,
+   "late": false,
+   "in_top20": true,
+   "final_rank": 9,
+   "final_change_24h": 24.57,
+   "peak_time": "2026-12-06T23:00:00+08:00",
+   "lead_h": 12.8
+  },
+  {
+   "symbol": "牛来",
+   "pair": "牛来USDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T10:45:00+08:00",
+   "rank_24h_at_flag": 79,
+   "change_24h_at_flag": 6.94,
+   "entry_price_usd": 0.03253,
+   "late": false,
+   "in_top20": true,
+   "final_rank": 16,
+   "final_change_24h": 20.97,
+   "peak_time": "2026-12-06T23:00:00+08:00",
+   "lead_h": 12.2
+  }
+ ],
+ "late": [
+  {
+   "symbol": "STRK",
+   "pair": "STRKUSDT",
+   "tiers": [
+    "early2",
+    "pump"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-05T23:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": 31.15,
+   "entry_price_usd": 0.04534,
+   "late": true,
+   "in_top20": true,
+   "final_rank": 1,
+   "final_change_24h": 41.77,
+   "peak_time": "2026-12-06T20:00:00+08:00",
+   "lead_h": 21.0
+  },
+  {
+   "symbol": "XVG",
+   "pair": "XVGUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T16:00:00+08:00",
+   "rank_24h_at_flag": 3,
+   "change_24h_at_flag": 25.33,
+   "entry_price_usd": 0.001524,
+   "late": true,
+   "in_top20": true,
+   "final_rank": 5,
+   "final_change_24h": 29.29,
+   "peak_time": "2026-12-06T16:00:00+08:00",
+   "lead_h": 0.0
+  },
+  {
+   "symbol": "MET",
+   "pair": "METUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T19:45:00+08:00",
+   "rank_24h_at_flag": 4,
+   "change_24h_at_flag": 26.6,
+   "entry_price_usd": 0.1699,
+   "late": true,
+   "in_top20": true,
+   "final_rank": 20,
+   "final_change_24h": 19.97,
+   "peak_time": "2026-12-06T19:00:00+08:00",
+   "lead_h": -0.8
+  },
+  {
+   "symbol": "RAY",
+   "pair": "RAYUSDT",
+   "tiers": [
+    "pump"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-06T19:45:00+08:00",
+   "rank_24h_at_flag": 10,
+   "change_24h_at_flag": 15.67,
+   "entry_price_usd": 1.2268,
+   "late": true,
+   "in_top20": true,
+   "final_rank": 11,
+   "final_change_24h": 23.22,
+   "peak_time": "2026-12-06T21:00:00+08:00",
+   "lead_h": 1.2
+  }
+ ],
+ "missed": [
+  {
+   "symbol": "WOO",
+   "rank": 2,
+   "change_24h": 37.58
+  },
+  {
+   "symbol": "XEC",
+   "rank": 3,
+   "change_24h": 36.83
+  },
+  {
+   "symbol": "ESP",
+   "rank": 4,
+   "change_24h": 31.95
+  },
+  {
+   "symbol": "1000CHEEMS",
+   "rank": 6,
+   "change_24h": 27.95
+  },
+  {
+   "symbol": "MUBARAK",
+   "rank": 7,
+   "change_24h": 26.68
+  },
+  {
+   "symbol": "JUP",
+   "rank": 10,
+   "change_24h": 23.47
+  },
+  {
+   "symbol": "AEVO",
+   "rank": 12,
+   "change_24h": 22.01
+  },
+  {
+   "symbol": "ARB",
+   "rank": 13,
+   "change_24h": 21.75
+  },
+  {
+   "symbol": "INJ",
+   "rank": 14,
+   "change_24h": 21.67
+  },
+  {
+   "symbol": "PROM",
+   "rank": 15,
+   "change_24h": 20.99
+  },
+  {
+   "symbol": "GALA",
+   "rank": 17,
+   "change_24h": 20.72
+  },
+  {
+   "symbol": "VET",
+   "rank": 18,
+   "change_24h": 20.54
+  },
+  {
+   "symbol": "MAGIC",
+   "rank": 19,
+   "change_24h": 20.17
+  }
+ ],
+ "top20": [
+  {
+   "symbol": "STRK",
+   "rank": 1,
+   "change_24h": 41.77,
+   "quote_volume_24h": 127971774
+  },
+  {
+   "symbol": "WOO",
+   "rank": 2,
+   "change_24h": 37.58,
+   "quote_volume_24h": 1974605
+  },
+  {
+   "symbol": "XEC",
+   "rank": 3,
+   "change_24h": 36.83,
+   "quote_volume_24h": 5314736
+  },
+  {
+   "symbol": "ESP",
+   "rank": 4,
+   "change_24h": 31.95,
+   "quote_volume_24h": 2610324
+  },
+  {
+   "symbol": "XVG",
+   "rank": 5,
+   "change_24h": 29.29,
+   "quote_volume_24h": 2690306
+  },
+  {
+   "symbol": "1000CHEEMS",
+   "rank": 6,
+   "change_24h": 27.95,
+   "quote_volume_24h": 499012
+  },
+  {
+   "symbol": "MUBARAK",
+   "rank": 7,
+   "change_24h": 26.68,
+   "quote_volume_24h": 2370894
+  },
+  {
+   "symbol": "PEPE",
+   "rank": 8,
+   "change_24h": 25.99,
+   "quote_volume_24h": 97058994
+  },
+  {
+   "symbol": "APT",
+   "rank": 9,
+   "change_24h": 24.57,
+   "quote_volume_24h": 9895192
+  },
+  {
+   "symbol": "JUP",
+   "rank": 10,
+   "change_24h": 23.47,
+   "quote_volume_24h": 2999744
+  },
+  {
+   "symbol": "RAY",
+   "rank": 11,
+   "change_24h": 23.22,
+   "quote_volume_24h": 5262898
+  },
+  {
+   "symbol": "AEVO",
+   "rank": 12,
+   "change_24h": 22.01,
+   "quote_volume_24h": 228724
+  },
+  {
+   "symbol": "ARB",
+   "rank": 13,
+   "change_24h": 21.75,
+   "quote_volume_24h": 12216188
+  },
+  {
+   "symbol": "INJ",
+   "rank": 14,
+   "change_24h": 21.67,
+   "quote_volume_24h": 14047508
+  },
+  {
+   "symbol": "PROM",
+   "rank": 15,
+   "change_24h": 20.99,
+   "quote_volume_24h": 3589464
+  },
+  {
+   "symbol": "牛来",
+   "rank": 16,
+   "change_24h": 20.97,
+   "quote_volume_24h": 3631049
+  },
+  {
+   "symbol": "GALA",
+   "rank": 17,
+   "change_24h": 20.72,
+   "quote_volume_24h": 1192314
+  },
+  {
+   "symbol": "VET",
+   "rank": 18,
+   "change_24h": 20.54,
+   "quote_volume_24h": 1420012
+  },
+  {
+   "symbol": "MAGIC",
+   "rank": 19,
+   "change_24h": 20.17,
+   "quote_volume_24h": 1719987
+  },
+  {
+   "symbol": "MET",
+   "rank": 20,
+   "change_24h": 19.97,
+   "quote_volume_24h": 3065987
+  }
+ ],
+ "flags": [
+  {
+   "symbol": "ALGO",
+   "pair": "ALGOUSDT",
+   "tiers": [
+    "pump"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-05T23:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": 11.58,
+   "entry_price_usd": 0.1137,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 12.51
+  },
+  {
+   "symbol": "CKB",
+   "pair": "CKBUSDT",
+   "tiers": [
+    "pump"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-05T23:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": 22.56,
+   "entry_price_usd": 0.001179,
+   "late": true,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 11.54
+  },
+  {
+   "symbol": "STRK",
+   "pair": "STRKUSDT",
+   "tiers": [
+    "early2",
+    "pump"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-05T23:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": 31.15,
+   "entry_price_usd": 0.04534,
+   "late": true,
+   "in_top20": true,
+   "final_rank": 1,
+   "final_change_24h": 41.77,
+   "peak_time": "2026-12-06T20:00:00+08:00",
+   "lead_h": 21.0
+  },
+  {
+   "symbol": "ZK",
+   "pair": "ZKUSDT",
+   "tiers": [
+    "pump"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-06T00:45:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": 1.5,
+   "entry_price_usd": 0.00543,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 18.2
+  },
+  {
+   "symbol": "PEPE",
+   "pair": "PEPEUSDT",
+   "tiers": [
+    "early2",
+    "main"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-06T01:01:14+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": -9.657,
+   "entry_price_usd": 2.9e-06,
+   "late": false,
+   "in_top20": true,
+   "final_rank": 8,
+   "final_change_24h": 25.99,
+   "peak_time": "2026-12-06T23:00:00+08:00",
+   "lead_h": 22.0
+  },
+  {
+   "symbol": "XRP",
+   "pair": "XRPUSDT",
+   "tiers": [
+    "main"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-06T01:01:14+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": -9.171,
+   "entry_price_usd": 0.7279,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 10.02
+  },
+  {
+   "symbol": "PARTI",
+   "pair": "PARTIUSDT",
+   "tiers": [
+    "pump"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-06T01:30:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": -0.99,
+   "entry_price_usd": 0.03,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 7.42
+  },
+  {
+   "symbol": "ADA",
+   "pair": "ADAUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T02:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": -9.06,
+   "entry_price_usd": 0.1234,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 11.44
+  },
+  {
+   "symbol": "AR",
+   "pair": "ARUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T02:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": -8.58,
+   "entry_price_usd": 1.864,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 10.77
+  },
+  {
+   "symbol": "DASH",
+   "pair": "DASHUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T02:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": -10.11,
+   "entry_price_usd": 28.1,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 12.39
+  },
+  {
+   "symbol": "NEAR",
+   "pair": "NEARUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T02:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": -12.46,
+   "entry_price_usd": 2.775,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 15.66
+  },
+  {
+   "symbol": "TRUMP",
+   "pair": "TRUMPUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T02:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": -3.88,
+   "entry_price_usd": 0.743,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 13.74
+  },
+  {
+   "symbol": "ZAMA",
+   "pair": "ZAMAUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T02:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": -11.29,
+   "entry_price_usd": 0.04551,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 13.4
+  },
+  {
+   "symbol": "ENA",
+   "pair": "ENAUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T02:15:00+08:00",
+   "rank_24h_at_flag": 49,
+   "change_24h_at_flag": -5.93,
+   "entry_price_usd": 0.0889,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 12.98
+  },
+  {
+   "symbol": "MEME",
+   "pair": "MEMEUSDT",
+   "tiers": [
+    "early2",
+    "pump"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-06T02:15:00+08:00",
+   "rank_24h_at_flag": 6,
+   "change_24h_at_flag": 11.52,
+   "entry_price_usd": 0.000426,
+   "late": true,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": -4.45
+  },
+  {
+   "symbol": "TAO",
+   "pair": "TAOUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T02:15:00+08:00",
+   "rank_24h_at_flag": 174,
+   "change_24h_at_flag": -12.21,
+   "entry_price_usd": 142.4,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 13.82
+  },
+  {
+   "symbol": "LINEA",
+   "pair": "LINEAUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T05:30:00+08:00",
+   "rank_24h_at_flag": 15,
+   "change_24h_at_flag": 6.09,
+   "entry_price_usd": 0.001655,
+   "late": true,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 15.45
+  },
+  {
+   "symbol": "PYTH",
+   "pair": "PYTHUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T05:30:00+08:00",
+   "rank_24h_at_flag": 65,
+   "change_24h_at_flag": -4.85,
+   "entry_price_usd": 0.03941,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 14.93
+  },
+  {
+   "symbol": "WLFI",
+   "pair": "WLFIUSDT",
+   "tiers": [
+    "early2",
+    "pump"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-06T05:45:00+08:00",
+   "rank_24h_at_flag": 390,
+   "change_24h_at_flag": -21.28,
+   "entry_price_usd": 0.0074,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 10.14
+  },
+  {
+   "symbol": "SKY",
+   "pair": "SKYUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T06:00:00+08:00",
+   "rank_24h_at_flag": 11,
+   "change_24h_at_flag": 6.76,
+   "entry_price_usd": 0.04423,
+   "late": true,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 11.93
+  },
+  {
+   "symbol": "BIGTIME",
+   "pair": "BIGTIMEUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T08:15:00+08:00",
+   "rank_24h_at_flag": 389,
+   "change_24h_at_flag": -1.77,
+   "entry_price_usd": 0.00443,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 4.53
+  },
+  {
+   "symbol": "COMP",
+   "pair": "COMPUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T08:15:00+08:00",
+   "rank_24h_at_flag": 391,
+   "change_24h_at_flag": -19.79,
+   "entry_price_usd": 11.59,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 0.51
+  },
+  {
+   "symbol": "VANA",
+   "pair": "VANAUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T08:15:00+08:00",
+   "rank_24h_at_flag": 19,
+   "change_24h_at_flag": 13.53,
+   "entry_price_usd": 0.604,
+   "late": true,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 3.52
+  },
+  {
+   "symbol": "EUL",
+   "pair": "EULUSDT",
+   "tiers": [
+    "pump"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-06T08:30:00+08:00",
+   "rank_24h_at_flag": 10,
+   "change_24h_at_flag": 8.99,
+   "entry_price_usd": 0.776,
+   "late": true,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 1.77
+  },
+  {
+   "symbol": "APT",
+   "pair": "APTUSDT",
+   "tiers": [
+    "early",
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T10:15:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": 6.41,
+   "entry_price_usd": 0.3318,
+   "late": false,
+   "in_top20": true,
+   "final_rank": 9,
+   "final_change_24h": 24.57,
+   "peak_time": "2026-12-06T23:00:00+08:00",
+   "lead_h": 12.8
+  },
+  {
+   "symbol": "牛来",
+   "pair": "牛来USDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T10:45:00+08:00",
+   "rank_24h_at_flag": 79,
+   "change_24h_at_flag": 6.94,
+   "entry_price_usd": 0.03253,
+   "late": false,
+   "in_top20": true,
+   "final_rank": 16,
+   "final_change_24h": 20.97,
+   "peak_time": "2026-12-06T23:00:00+08:00",
+   "lead_h": 12.2
+  },
+  {
+   "symbol": "XVG",
+   "pair": "XVGUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T16:00:00+08:00",
+   "rank_24h_at_flag": 3,
+   "change_24h_at_flag": 25.33,
+   "entry_price_usd": 0.001524,
+   "late": true,
+   "in_top20": true,
+   "final_rank": 5,
+   "final_change_24h": 29.29,
+   "peak_time": "2026-12-06T16:00:00+08:00",
+   "lead_h": 0.0
+  },
+  {
+   "symbol": "MARSCOIN",
+   "pair": "MARSCOINUSDT",
+   "tiers": [
+    "pump"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-06T16:15:00+08:00",
+   "rank_24h_at_flag": 17,
+   "change_24h_at_flag": 9.31,
+   "entry_price_usd": 0.0317,
+   "late": true,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 15.77
+  },
+  {
+   "symbol": "AAVE",
+   "pair": "AAVEUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T19:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": 7.6,
+   "entry_price_usd": 82.02,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 16.38
+  },
+  {
+   "symbol": "MON",
+   "pair": "MONUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T19:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": -4.15,
+   "entry_price_usd": 0.007499,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 4.53
+  },
+  {
+   "symbol": "RENDER",
+   "pair": "RENDERUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T19:00:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": 2.62,
+   "entry_price_usd": 1.056,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 10.31
+  },
+  {
+   "symbol": "TIA",
+   "pair": "TIAUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T19:15:00+08:00",
+   "rank_24h_at_flag": null,
+   "change_24h_at_flag": 6.22,
+   "entry_price_usd": 0.2476,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 14.74
+  },
+  {
+   "symbol": "MET",
+   "pair": "METUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T19:45:00+08:00",
+   "rank_24h_at_flag": 4,
+   "change_24h_at_flag": 26.6,
+   "entry_price_usd": 0.1699,
+   "late": true,
+   "in_top20": true,
+   "final_rank": 20,
+   "final_change_24h": 19.97,
+   "peak_time": "2026-12-06T19:00:00+08:00",
+   "lead_h": -0.8
+  },
+  {
+   "symbol": "RAY",
+   "pair": "RAYUSDT",
+   "tiers": [
+    "pump"
+   ],
+   "buyable": true,
+   "flag_time": "2026-12-06T19:45:00+08:00",
+   "rank_24h_at_flag": 10,
+   "change_24h_at_flag": 15.67,
+   "entry_price_usd": 1.2268,
+   "late": true,
+   "in_top20": true,
+   "final_rank": 11,
+   "final_change_24h": 23.22,
+   "peak_time": "2026-12-06T21:00:00+08:00",
+   "lead_h": 1.2
+  },
+  {
+   "symbol": "XPL",
+   "pair": "XPLUSDT",
+   "tiers": [
+    "early2"
+   ],
+   "buyable": false,
+   "flag_time": "2026-12-06T19:45:00+08:00",
+   "rank_24h_at_flag": 392,
+   "change_24h_at_flag": -10.85,
+   "entry_price_usd": 0.02507,
+   "late": false,
+   "in_top20": false,
+   "final_rank": null,
+   "final_change_24h": 4.58
+  }
+ ],
+ "by_tier": {
+  "pump": {
+   "flagged": 10,
+   "early_flagged": 4,
+   "early_hits": 0,
+   "precision_pct": 0.0,
+   "hits": []
+  },
+  "early2": {
+   "flagged": 27,
+   "early_flagged": 20,
+   "early_hits": 3,
+   "precision_pct": 15.0,
+   "hits": [
+    "PEPE",
+    "APT",
+    "牛来"
+   ]
+  },
+  "early": {
+   "flagged": 1,
+   "early_flagged": 1,
+   "early_hits": 1,
+   "precision_pct": 100.0,
+   "hits": [
+    "APT"
+   ]
+  },
+  "main": {
+   "flagged": 2,
+   "early_flagged": 2,
+   "early_hits": 1,
+   "precision_pct": 50.0,
+   "hits": [
+    "PEPE"
+   ]
+  }
+ },
+ "x_split": {
+  "rule": "🔥 flags grouped by the first X check (-30min..+4h of the flag): hot = 熱/升溫, cold = 冷. 4h close return + hit +20% from sealed 4h outcomes; pending = not sealed yet.",
+  "hot": {
+   "flags": 0,
+   "sealed": 0,
+   "pending": 0,
+   "mean_4h_close_pct": null,
+   "hit20_pct": null
+  },
+  "cold": {
+   "flags": 0,
+   "sealed": 0,
+   "pending": 0,
+   "mean_4h_close_pct": null,
+   "hit20_pct": null
+  },
+  "unchecked": {
+   "flags": 17,
+   "sealed": 17,
+   "pending": 0,
+   "mean_4h_close_pct": 3.3,
+   "hit20_pct": 17.6
+  }
+ },
+ "sealed": true,
+ "sealed_at": "2026-12-07T01:20:16+08:00",
+ "seal_note": "補封印（run 遲 85 分鐘；數據照 23:55 K 線計，同準時一樣）"
+}

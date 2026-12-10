@@ -1,0 +1,13 @@
+{
+  "open_buys": true,
+  "mode": "paper_open",
+  "reason": "Strategy+QA+Cyrus 2026-10-30: 模擬倉繼續開倉驗證；硬閘=exit_plan 封印＋每2h對數，唔係停開倉",
+  "set_at": "2026-10-30T00:48:24+08:00",
+  "set_by": "strategy",
+  "thresholds": {
+    "require_exit_plan": true,
+    "report_every_h": 2,
+    "capture_7d_recall_min": 10.0
+  },
+  "workflow": "Daily AI picks batch re-enabled"
+}
