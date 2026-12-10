@@ -574,7 +574,6 @@ h2 { font-size: 15px; font-weight: 600; }
 .list { border-radius: 8px; box-shadow: inset 0 0 0 1px var(--line); background: #12161A; }
 .row { padding: 10px 12px; gap: 10px; }
 .filters button, .seg button { height: 32px; border-radius: 6px; font-size: 13px; }
-.ico3d, .mascot-img, .hero-mascot, .podium, .podium-labels { display: none !important; }
 .coin { border-radius: 50%; box-shadow: none; }
 .top { border-bottom: 1px solid var(--line); }
 

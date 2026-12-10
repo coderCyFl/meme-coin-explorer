@@ -20,12 +20,15 @@ for (const name of ["favicon.svg", "favicon.ico", "apple-touch-icon.png", "site.
   const from = join(root, name);
   if (existsSync(from)) copy(from, join(pub, name));
 }
-for (const name of ["css", "js", "img", "icons"]) {
+for (const name of ["css", "img", "icons"]) {
   copy(join(root, name), join(pub, name));
 }
-// Face refresh lives in web/face so repo-root index/css/js stay the current Pages site.
+mkdirSync(join(pub, "js"), { recursive: true });
+for (const name of ["i18n.js", "strategy.js", "data.js"]) {
+  copy(join(root, "js", name), join(pub, "js", name));
+}
+// Face CSS lives in web/face so repo-root css stays the current Pages site.
 copy(join(web, "face", "css", "app.css"), join(pub, "css", "app.css"));
-copy(join(web, "face", "js", "app.js"), join(pub, "js", "app.js"));
 mkdirSync(join(pub, "data"), { recursive: true });
 cpSync(join(root, "data"), join(pub, "data"), {
   recursive: true,

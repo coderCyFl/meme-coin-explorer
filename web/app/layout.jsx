@@ -1,5 +1,3 @@
-import Script from "next/script";
-
 export const metadata = {
   title: "Crypto.M",
   description: "Crypto.M — spot early crypto movers with the Early Score and practise with paper money.",
@@ -20,16 +18,11 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
         <link rel="stylesheet" href="css/app.css?v=20261210" />
+        <script src="js/i18n.js?v=20261210"></script>
+        <script src="js/strategy.js?v=20261210"></script>
+        <script src="js/data.js?v=20261210"></script>
       </head>
-      <body>
-        {children}
-        <Script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" strategy="afterInteractive" />
-        <Script src="js/i18n.js?v=20261210" strategy="afterInteractive" />
-        <Script src="js/strategy.js?v=20261210" strategy="afterInteractive" />
-        <Script src="js/data.js?v=20261210" strategy="afterInteractive" />
-        <Script src="js/coin3d.js?v=20261210" strategy="afterInteractive" />
-        <Script src="js/app.js?v=20261210" strategy="afterInteractive" />
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
