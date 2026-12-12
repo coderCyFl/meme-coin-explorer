@@ -597,3 +597,12 @@ h2 { font-size: 15px; font-weight: 600; }
   .filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .filters::-webkit-scrollbar { display: none; }
 }
+
+/* 375px: keep the EN "All" filter fully visible, and keep the All-in
+   trade-list heading above the bottom bar instead of sliced by it. */
+@media (max-width: 430px) {
+  .filters { flex-wrap: wrap; overflow-x: visible; }
+  .page[data-page="allin"] .ai-chart { margin: 8px 0; }
+  .page[data-page="allin"] .ai-chart svg { height: 148px; }
+  .page[data-page="allin"] h2 { margin-top: 12px; }
+}
