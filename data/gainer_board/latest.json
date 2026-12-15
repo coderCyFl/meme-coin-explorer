@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T20:26:26+08:00",
+ "updated_at": "2026-12-15T21:00:15+08:00",
  "batch": "gb-20261215-1940",
  "picked_at": "2026-12-15T19:40:21+08:00",
  "btc_24h_pct": -3.18,
@@ -615,48 +615,6 @@
      "max_gain_pct": 5.08,
      "max_drawdown_pct": -3.14,
      "close_pct": 0.71,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-15T19:39:55+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "CFG",
-   "pair": "CFGUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-15T08:45:00+08:00",
-   "entry_price_usd": 0.0594,
-   "price_at_snapshot": 0.0517,
-   "trigger_via": "1h+vol",
-   "change_15m_at_pick": -1.49,
-   "change_24h_at_pick": 26.65,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261215-1017",
-   "score": 79.8,
-   "change_1h_at_pick": 31.71,
-   "change_4h_at_pick": 29.41,
-   "vol_x_avg": 237.91,
-   "vol_x_prev_hour": 256.22,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -18.74,
-   "quote_volume_24h": 4264166,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 4.38,
-     "max_drawdown_pct": -18.52,
-     "close_pct": -11.78,
      "hit20": false,
      "hit50": false,
      "bars_1m": 240,
