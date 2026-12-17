@@ -25335,6 +25335,662 @@
      ]
     }
    ]
+  },
+  {
+   "id": "batch-061",
+   "created_at": "2026-12-18T00:30:07+08:00",
+   "x_window": null,
+   "method": "scripts/make_bn_setup_picks.mjs multi-angle OHLCV precursors (vol creep, compression, RS vs BTC, accumulation); rotation stopped + higher_lows ¼ (20261030g); excludes hard 24h pumps from primary",
+   "regime": {
+    "state": "normal",
+    "btc24h_pct": 6.86,
+    "breadth_up_pct": 100,
+    "sizing": "full",
+    "rule": "weak if BTC 24h < -2% or <30% of scanned coins green; weak => max 4 buys ranked by RS vs BTC, half size"
+   },
+   "setup_size_gate": {
+    "size": "full",
+    "rolling7d_sealed_ew_pct": 0.48,
+    "n": 31,
+    "seal_hours": {
+     "12h": 31
+    },
+    "rule": "setup picks ¼ size until rolling 7d avg sealed exit-aware return_pct (non-chase buys; seal = snapshot_outcomes first-horizon record, 12h sell_by for setup_20261030e, legacy 24h) > 0; 🚀 chase 唔受 ¼ gate 限 (細盤 24h vol < $3M 仍用 size:bonus)"
+   },
+   "setup_exit": {
+    "tp": 10,
+    "sl": 4,
+    "reviewH": 6,
+    "sellH": 12
+   },
+   "benchmarks": {
+    "BTC": {
+     "chain": "binance",
+     "address": "binance:BTCUSDT",
+     "pair_address": "BTCUSDT",
+     "price_usd": 45610.84
+    },
+    "SOL": {
+     "chain": "binance",
+     "address": "binance:SOLUSDT",
+     "pair_address": "SOLUSDT",
+     "price_usd": 57.33
+    }
+   },
+   "entries": [
+    {
+     "id": "20261218-061-ACT",
+     "batch": "batch-061",
+     "type": "buy",
+     "created_at": "2026-12-18T00:30:07+08:00",
+     "chain": "binance",
+     "token_address": "binance:ACTUSDT",
+     "pair_address": "ACTUSDT",
+     "dex": "binance-spot",
+     "symbol": "ACT",
+     "name": "ACT (Binance)",
+     "url": "https://www.binance.com/en/trade/ACT_USDT",
+     "entry_price_usd": 0.00783,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 547110.670647,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": 1.294,
+      "high24h": 0.00801,
+      "low24h": 0.00758,
+      "vol_creep": 0.231,
+      "rel_vs_btc_7d": -29.89,
+      "compression": 1.306,
+      "angle": "accumulation"
+     },
+     "model_score": 43,
+     "score_parts": {
+      "vol_creep": 0,
+      "compression": 5.509262630631358,
+      "relative": 0,
+      "higher_lows": 12,
+      "rotation": 0,
+      "accumulation": 18,
+      "breakout": 0,
+      "precursor_echo": 0,
+      "turnover": 7.1725939814765844,
+      "chase_penalty": 0
+     },
+     "conviction": 43,
+     "rationale": "24h 只 +1.3%，但成交較 7 日均低 77% · 靜吸（角度：accumulation。唔係因為 24h 已經升最多；用 1d+1h OHLCV 睇量能／壓縮／相對 BTC／輪動。）",
+     "tip": "24h 只 +1.3%，但成交較 7 日均低 77% · 靜吸",
+     "angle": "accumulation",
+     "flags": [
+      "Binance USDT spot",
+      "multi-angle setup",
+      "not 24h gainer rank",
+      "angle:accumulation"
+     ],
+     "size": "full",
+     "exitRegime": "normal",
+     "exit_rule": "setup_20261030e",
+     "suggested_exit_h": 6,
+     "suggested_second_h": 12,
+     "take_profit_pct": 10,
+     "stop_loss_pct": 4,
+     "evidence": {
+      "source": "binance-klines-1d-1h",
+      "symbol": "ACTUSDT",
+      "note": "Setup scored from public OHLCV precursors; primary list excludes hard 24h pumps."
+     },
+     "horizons_h": [
+      12,
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 0.008613,
+     "stop_price_usd": 0.0075168,
+     "review_at": "2026-12-18T06:30:07+08:00",
+     "sell_by": "2026-12-18T12:30:07+08:00",
+     "exit_plan": "目標 +10%（$0.008613）· 止蝕 −4%（$0.0075168）· 6h 檢討 · 最遲 12h 沽"
+    },
+    {
+     "id": "20261218-061-BCH",
+     "batch": "batch-061",
+     "type": "buy",
+     "created_at": "2026-12-18T00:30:07+08:00",
+     "chain": "binance",
+     "token_address": "binance:BCHUSDT",
+     "pair_address": "BCHUSDT",
+     "dex": "binance-spot",
+     "symbol": "BCH",
+     "name": "BCH (Binance)",
+     "url": "https://www.binance.com/en/trade/BCH_USDT",
+     "entry_price_usd": 183.5,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 7469008.6903,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": 3.907,
+      "high24h": 186.9,
+      "low24h": 173,
+      "vol_creep": 1.774,
+      "rel_vs_btc_7d": 3.66,
+      "compression": 0.883,
+      "angle": "mean_reversion"
+     },
+     "model_score": 42,
+     "score_parts": {
+      "vol_creep": 21.669753230229993,
+      "compression": 0,
+      "relative": 0,
+      "higher_lows": 12,
+      "rotation": 0,
+      "accumulation": 0,
+      "breakout": 0,
+      "precursor_echo": 0,
+      "turnover": 8.591578705933692,
+      "chase_penalty": 0
+     },
+     "conviction": 42,
+     "rationale": "仍近區間中低位，量回暖 · 睇反彈多過追升（角度：mean_reversion。唔係因為 24h 已經升最多；用 1d+1h OHLCV 睇量能／壓縮／相對 BTC／輪動。）",
+     "tip": "仍近區間中低位，量回暖 · 睇反彈多過追升",
+     "angle": "mean_reversion",
+     "flags": [
+      "Binance USDT spot",
+      "multi-angle setup",
+      "not 24h gainer rank",
+      "angle:mean_reversion"
+     ],
+     "size": "full",
+     "exitRegime": "normal",
+     "exit_rule": "setup_20261030e",
+     "suggested_exit_h": 6,
+     "suggested_second_h": 12,
+     "take_profit_pct": 10,
+     "stop_loss_pct": 4,
+     "evidence": {
+      "source": "binance-klines-1d-1h",
+      "symbol": "BCHUSDT",
+      "note": "Setup scored from public OHLCV precursors; primary list excludes hard 24h pumps."
+     },
+     "horizons_h": [
+      12,
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 201.85,
+     "stop_price_usd": 176.16,
+     "review_at": "2026-12-18T06:30:07+08:00",
+     "sell_by": "2026-12-18T12:30:07+08:00",
+     "exit_plan": "目標 +10%（$201.85）· 止蝕 −4%（$176.16）· 6h 檢討 · 最遲 12h 沽"
+    },
+    {
+     "id": "20261218-061-FLOKI",
+     "batch": "batch-061",
+     "type": "buy",
+     "created_at": "2026-12-18T00:30:07+08:00",
+     "chain": "binance",
+     "token_address": "binance:FLOKIUSDT",
+     "pair_address": "FLOKIUSDT",
+     "dex": "binance-spot",
+     "symbol": "FLOKI",
+     "name": "FLOKI (Binance)",
+     "url": "https://www.binance.com/en/trade/FLOKI_USDT",
+     "entry_price_usd": 0.00001493,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 4176295.54574022,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": 1.083,
+      "high24h": 0.00001561,
+      "low24h": 0.00001433,
+      "vol_creep": 4.866,
+      "rel_vs_btc_7d": 8.82,
+      "compression": 0.632,
+      "angle": "mean_reversion"
+     },
+     "model_score": 30,
+     "score_parts": {
+      "vol_creep": 22,
+      "compression": 0,
+      "relative": 0,
+      "higher_lows": 0,
+      "rotation": 0,
+      "accumulation": 0,
+      "breakout": 0,
+      "precursor_echo": 0,
+      "turnover": 8.275989031237485,
+      "chase_penalty": 0
+     },
+     "conviction": 30,
+     "rationale": "仍近區間中低位，量回暖 · 睇反彈多過追升（角度：mean_reversion。唔係因為 24h 已經升最多；用 1d+1h OHLCV 睇量能／壓縮／相對 BTC／輪動。）",
+     "tip": "仍近區間中低位，量回暖 · 睇反彈多過追升",
+     "angle": "mean_reversion",
+     "flags": [
+      "Binance USDT spot",
+      "multi-angle setup",
+      "not 24h gainer rank",
+      "angle:mean_reversion"
+     ],
+     "size": "full",
+     "exitRegime": "normal",
+     "exit_rule": "setup_20261030e",
+     "suggested_exit_h": 6,
+     "suggested_second_h": 12,
+     "take_profit_pct": 10,
+     "stop_loss_pct": 4,
+     "evidence": {
+      "source": "binance-klines-1d-1h",
+      "symbol": "FLOKIUSDT",
+      "note": "Setup scored from public OHLCV precursors; primary list excludes hard 24h pumps."
+     },
+     "horizons_h": [
+      12,
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 0.000016423,
+     "stop_price_usd": 0.0000143328,
+     "review_at": "2026-12-18T06:30:07+08:00",
+     "sell_by": "2026-12-18T12:30:07+08:00",
+     "exit_plan": "目標 +10%（$0.000016423）· 止蝕 −4%（$0.0000143328）· 6h 檢討 · 最遲 12h 沽"
+    },
+    {
+     "id": "20261218-061-TRUMP",
+     "batch": "batch-061",
+     "type": "buy",
+     "created_at": "2026-12-18T00:30:07+08:00",
+     "chain": "binance",
+     "token_address": "binance:TRUMPUSDT",
+     "pair_address": "TRUMPUSDT",
+     "dex": "binance-spot",
+     "symbol": "TRUMP",
+     "name": "TRUMP (Binance)",
+     "url": "https://www.binance.com/en/trade/TRUMP_USDT",
+     "entry_price_usd": 0.807,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 12262488.843733,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": 1.765,
+      "high24h": 0.845,
+      "low24h": 0.768,
+      "vol_creep": 1.227,
+      "rel_vs_btc_7d": 11.25,
+      "compression": 1.007,
+      "angle": "higher_lows"
+     },
+     "model_score": 27,
+     "score_parts": {
+      "vol_creep": 6.3626522712447455,
+      "compression": 0,
+      "relative": 0,
+      "higher_lows": 12,
+      "rotation": 0,
+      "accumulation": 0,
+      "breakout": 0,
+      "precursor_echo": 0,
+      "turnover": 8.860723281590266,
+      "chase_penalty": 0
+     },
+     "conviction": 27,
+     "rationale": "1h 抬高低位而 24h 未瘋 · 結構轉好（角度：higher_lows。唔係因為 24h 已經升最多；用 1d+1h OHLCV 睇量能／壓縮／相對 BTC／輪動。）",
+     "tip": "1h 抬高低位而 24h 未瘋 · 結構轉好",
+     "angle": "higher_lows",
+     "flags": [
+      "Binance USDT spot",
+      "multi-angle setup",
+      "not 24h gainer rank",
+      "angle:higher_lows",
+      "size:quarter",
+      "size:quarter_angle"
+     ],
+     "size": "quarter",
+     "exitRegime": "normal",
+     "exit_rule": "setup_20261030e",
+     "suggested_exit_h": 6,
+     "suggested_second_h": 12,
+     "take_profit_pct": 10,
+     "stop_loss_pct": 4,
+     "evidence": {
+      "source": "binance-klines-1d-1h",
+      "symbol": "TRUMPUSDT",
+      "note": "Setup scored from public OHLCV precursors; primary list excludes hard 24h pumps."
+     },
+     "horizons_h": [
+      12,
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 0.8877,
+     "stop_price_usd": 0.77472,
+     "review_at": "2026-12-18T06:30:07+08:00",
+     "sell_by": "2026-12-18T12:30:07+08:00",
+     "exit_plan": "目標 +10%（$0.8877）· 止蝕 −4%（$0.77472）· 6h 檢討 · 最遲 12h 沽 · ¼注（結構類未轉正）"
+    },
+    {
+     "id": "20261218-061-MEME",
+     "batch": "batch-061",
+     "type": "buy",
+     "created_at": "2026-12-18T00:30:07+08:00",
+     "chain": "binance",
+     "token_address": "binance:MEMEUSDT",
+     "pair_address": "MEMEUSDT",
+     "dex": "binance-spot",
+     "symbol": "MEME",
+     "name": "MEME (Binance)",
+     "url": "https://www.binance.com/en/trade/MEME_USDT",
+     "entry_price_usd": 0.000347,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 1013515.986852,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": 4.834,
+      "high24h": 0.000358,
+      "low24h": 0.000329,
+      "vol_creep": 0.365,
+      "rel_vs_btc_7d": 1.36,
+      "compression": 0.439,
+      "angle": "higher_lows"
+     },
+     "model_score": 20,
+     "score_parts": {
+      "vol_creep": 0,
+      "compression": 0,
+      "relative": 0,
+      "higher_lows": 12,
+      "rotation": 0,
+      "accumulation": 0,
+      "breakout": 0,
+      "precursor_echo": 0,
+      "turnover": 7.507288254368238,
+      "chase_penalty": 0
+     },
+     "conviction": 20,
+     "rationale": "1h 抬高低位而 24h 未瘋 · 結構轉好（角度：higher_lows。唔係因為 24h 已經升最多；用 1d+1h OHLCV 睇量能／壓縮／相對 BTC／輪動。）",
+     "tip": "1h 抬高低位而 24h 未瘋 · 結構轉好",
+     "angle": "higher_lows",
+     "flags": [
+      "Binance USDT spot",
+      "multi-angle setup",
+      "not 24h gainer rank",
+      "angle:higher_lows",
+      "size:quarter",
+      "size:quarter_angle"
+     ],
+     "size": "quarter",
+     "exitRegime": "normal",
+     "exit_rule": "setup_20261030e",
+     "suggested_exit_h": 6,
+     "suggested_second_h": 12,
+     "take_profit_pct": 10,
+     "stop_loss_pct": 4,
+     "evidence": {
+      "source": "binance-klines-1d-1h",
+      "symbol": "MEMEUSDT",
+      "note": "Setup scored from public OHLCV precursors; primary list excludes hard 24h pumps."
+     },
+     "horizons_h": [
+      12,
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 0.0003817,
+     "stop_price_usd": 0.00033312,
+     "review_at": "2026-12-18T06:30:07+08:00",
+     "sell_by": "2026-12-18T12:30:07+08:00",
+     "exit_plan": "目標 +10%（$0.0003817）· 止蝕 −4%（$0.00033312）· 6h 檢討 · 最遲 12h 沽 · ¼注（結構類未轉正）"
+    },
+    {
+     "id": "20261218-061-CHASE-STRK",
+     "batch": "batch-061",
+     "type": "buy",
+     "tier": "chase",
+     "exit_rule": "chase_20261030d",
+     "exitRegime": "momentum",
+     "created_at": "2026-12-18T00:30:07+08:00",
+     "chain": "binance",
+     "token_address": "binance:STRKUSDT",
+     "pair_address": "STRKUSDT",
+     "dex": "binance-spot",
+     "symbol": "STRK",
+     "name": "STRK (Binance)",
+     "url": "https://www.binance.com/en/trade/STRK_USDT",
+     "entry_price_usd": 0.04406,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 18483966.8739736,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": 11.601,
+      "high24h": 0.04422,
+      "low24h": 0.03756,
+      "from_high_pct": -0.36,
+      "vol_ratio_1h": 2.08,
+      "c1h_pct": 2.09,
+      "angle": "chase",
+      "tier": "chase"
+     },
+     "model_score": null,
+     "score_parts": null,
+     "conviction": null,
+     "rationale": "🚀 續升買：24h +11.6%、離 24h 高 -0.4%、1h 成交 2.1x、1h 仲升緊 → 紙上跟買。",
+     "tip": "🚀 續升買 · 可追",
+     "angle": "chase",
+     "flags": [
+      "Binance USDT spot",
+      "tier:chase",
+      "angle:chase",
+      "size:full"
+     ],
+     "size": "full",
+     "suggested_exit_h": 4,
+     "suggested_second_h": 24,
+     "take_profit_pct": 20,
+     "take_profit2_pct": 50,
+     "stop_loss_pct": 10,
+     "evidence": {
+      "source": "binance-24hr-ticker+klines-1h",
+      "symbol": "STRKUSDT",
+      "note": "gainer_core.chase_ok mirror; separate from early-capture scorecard"
+     },
+     "horizons_h": [
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 0.052872,
+     "stop_price_usd": 0.039654,
+     "review_at": "2026-12-18T04:30:07+08:00",
+     "sell_by": "2026-12-19T00:30:07+08:00",
+     "exit_plan": "+20% 放一半（$0.052872）· +50% 清（$0.06609）· 止蝕 −10%（$0.039654）· 4h 檢討 · 最遲 24h 沽",
+     "target2_price_usd": 0.06609
+    },
+    {
+     "id": "20261218-061-AVOID-ENA",
+     "batch": "batch-061",
+     "type": "avoid",
+     "created_at": "2026-12-18T00:30:07+08:00",
+     "chain": "binance",
+     "token_address": "binance:ENAUSDT",
+     "pair_address": "ENAUSDT",
+     "dex": "binance-spot",
+     "symbol": "ENA",
+     "name": "ENA (Binance)",
+     "url": "https://www.binance.com/en/trade/ENA_USDT",
+     "entry_price_usd": 0.1175,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 42723808.080035,
+      "chg24h_pct": 21.636,
+      "high24h": 0.1195,
+      "low24h": 0.0954,
+      "angle": "already_up"
+     },
+     "model_score": 85,
+     "score_parts": {
+      "chase": 85
+     },
+     "conviction": 85,
+     "rationale": "已在升 21.6% · 勿追高。只放對照清單。",
+     "tip": "已急升 · 勿追",
+     "angle": "already_up",
+     "flags": [
+      "already pumping",
+      "do not chase"
+     ],
+     "evidence": {
+      "source": "binance-24hr-ticker",
+      "symbol": "ENAUSDT"
+     },
+     "horizons_h": [
+      24,
+      72,
+      168
+     ]
+    },
+    {
+     "id": "20261218-061-AVOID-WLD",
+     "batch": "batch-061",
+     "type": "avoid",
+     "created_at": "2026-12-18T00:30:07+08:00",
+     "chain": "binance",
+     "token_address": "binance:WLDUSDT",
+     "pair_address": "WLDUSDT",
+     "dex": "binance-spot",
+     "symbol": "WLD",
+     "name": "WLD (Binance)",
+     "url": "https://www.binance.com/en/trade/WLD_USDT",
+     "entry_price_usd": 0.234,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 28592580.70276,
+      "chg24h_pct": 28.36,
+      "high24h": 0.2392,
+      "low24h": 0.1822,
+      "angle": "already_up"
+     },
+     "model_score": 85,
+     "score_parts": {
+      "chase": 84.8
+     },
+     "conviction": 85,
+     "rationale": "已在升 28.4% · 勿追高。只放對照清單。",
+     "tip": "已急升 · 勿追",
+     "angle": "already_up",
+     "flags": [
+      "already pumping",
+      "do not chase"
+     ],
+     "evidence": {
+      "source": "binance-24hr-ticker",
+      "symbol": "WLDUSDT"
+     },
+     "horizons_h": [
+      24,
+      72,
+      168
+     ]
+    },
+    {
+     "id": "20261218-061-AVOID-LINK",
+     "batch": "batch-061",
+     "type": "avoid",
+     "created_at": "2026-12-18T00:30:07+08:00",
+     "chain": "binance",
+     "token_address": "binance:LINKUSDT",
+     "pair_address": "LINKUSDT",
+     "dex": "binance-spot",
+     "symbol": "LINK",
+     "name": "LINK (Binance)",
+     "url": "https://www.binance.com/en/trade/LINK_USDT",
+     "entry_price_usd": 7.547,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 14035135.12313,
+      "chg24h_pct": 11.741,
+      "high24h": 7.642,
+      "low24h": 6.71,
+      "angle": "already_up"
+     },
+     "model_score": 84,
+     "score_parts": {
+      "chase": 83.6
+     },
+     "conviction": 84,
+     "rationale": "已在升 11.7% · 勿追高。只放對照清單。",
+     "tip": "已急升 · 勿追",
+     "angle": "already_up",
+     "flags": [
+      "already pumping",
+      "do not chase"
+     ],
+     "evidence": {
+      "source": "binance-24hr-ticker",
+      "symbol": "LINKUSDT"
+     },
+     "horizons_h": [
+      24,
+      72,
+      168
+     ]
+    },
+    {
+     "id": "20261218-061-AVOID-FET",
+     "batch": "batch-061",
+     "type": "avoid",
+     "created_at": "2026-12-18T00:30:07+08:00",
+     "chain": "binance",
+     "token_address": "binance:FETUSDT",
+     "pair_address": "FETUSDT",
+     "dex": "binance-spot",
+     "symbol": "FET",
+     "name": "FET (Binance)",
+     "url": "https://www.binance.com/en/trade/FET_USDT",
+     "entry_price_usd": 0.0896,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 5339572.63182,
+      "chg24h_pct": 13.706,
+      "high24h": 0.091,
+      "low24h": 0.0783,
+      "angle": "already_up"
+     },
+     "model_score": 82,
+     "score_parts": {
+      "chase": 81.9
+     },
+     "conviction": 82,
+     "rationale": "已在升 13.7% · 勿追高。只放對照清單。",
+     "tip": "已急升 · 勿追",
+     "angle": "already_up",
+     "flags": [
+      "already pumping",
+      "do not chase"
+     ],
+     "evidence": {
+      "source": "binance-24hr-ticker",
+      "symbol": "FETUSDT"
+     },
+     "horizons_h": [
+      24,
+      72,
+      168
+     ]
+    }
+   ]
   }
  ]
 }
