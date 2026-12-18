@@ -1,10 +1,42 @@
 {
- "updated_at": "2026-12-18T06:52:03+08:00",
- "batch": "gb-20261218-0650",
- "picked_at": "2026-12-18T06:50:20+08:00",
- "btc_24h_pct": 4.05,
+ "updated_at": "2026-12-18T08:47:44+08:00",
+ "batch": "gb-20261218-0845",
+ "picked_at": "2026-12-18T08:45:59+08:00",
+ "btc_24h_pct": 1.68,
  "universe": 50,
  "active": [
+  {
+   "symbol": "WLD",
+   "pair": "WLDUSDT",
+   "tier": "early2",
+   "picked_at": "2026-12-18T08:15:00+08:00",
+   "entry_price_usd": 0.2275,
+   "price_at_snapshot": 0.2276,
+   "trigger_via": "start",
+   "change_15m_at_pick": 2.71,
+   "change_24h_at_pick": 17.63,
+   "rank_24h_at_pick": 7,
+   "batch": "gb-20261218-0845",
+   "score": 27.1,
+   "change_1h_at_pick": 1.47,
+   "change_4h_at_pick": 0.62,
+   "vol_x_avg": 1.71,
+   "vol_x_prev_hour": 0.33,
+   "range_24h_pct": 25.9,
+   "from_24h_high_pct": -4.89,
+   "quote_volume_24h": 32372557,
+   "watch_only": true,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
   {
    "symbol": "EGLD",
    "pair": "EGLDUSDT",
@@ -593,48 +625,6 @@
      "hit50": false,
      "bars_1m": 240,
      "sealed_at": "2026-12-18T03:12:07+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "MOVR",
-   "pair": "MOVRUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-17T20:00:00+08:00",
-   "entry_price_usd": 0.214,
-   "price_at_snapshot": 0.213,
-   "trigger_via": "15m",
-   "change_15m_at_pick": 13.23,
-   "change_24h_at_pick": 26.63,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261217-2224",
-   "score": 48.3,
-   "change_1h_at_pick": 15.05,
-   "change_4h_at_pick": 18.89,
-   "vol_x_avg": 1.06,
-   "vol_x_prev_hour": 1.26,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -25.17,
-   "quote_volume_24h": 4157793,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 16.82,
-     "max_drawdown_pct": -11.68,
-     "close_pct": 14.02,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-18T00:52:23+08:00"
     }
    },
    "exit_plan": {
