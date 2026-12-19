@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-20T01:25:07+08:00",
- "batch": "gb-20261220-0121",
- "picked_at": "2026-12-20T01:21:45+08:00",
- "btc_24h_pct": 3.52,
- "universe": 54,
+ "updated_at": "2026-12-20T01:37:31+08:00",
+ "batch": "gb-20261220-0135",
+ "picked_at": "2026-12-20T01:35:42+08:00",
+ "btc_24h_pct": 2.4,
+ "universe": 55,
  "active": [
   {
    "symbol": "INIT",
@@ -537,48 +537,6 @@
      "max_gain_pct": 2.9,
      "max_drawdown_pct": -1.3,
      "close_pct": 1.02,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-19T20:41:47+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "FET",
-   "pair": "FETUSDT",
-   "tier": "early2",
-   "picked_at": "2026-12-19T13:30:00+08:00",
-   "entry_price_usd": 0.09,
-   "price_at_snapshot": 0.0902,
-   "trigger_via": "prec",
-   "change_15m_at_pick": 0.56,
-   "change_24h_at_pick": 0.11,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261219-1427",
-   "score": 25.3,
-   "change_1h_at_pick": 1.58,
-   "change_4h_at_pick": 2.16,
-   "vol_x_avg": 1.6,
-   "vol_x_prev_hour": 1.75,
-   "range_24h_pct": 5.7,
-   "from_24h_high_pct": -1.21,
-   "quote_volume_24h": 8744818,
-   "watch_only": true,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 2.44,
-     "max_drawdown_pct": -0.11,
-     "close_pct": 1.67,
      "hit20": false,
      "hit50": false,
      "bars_1m": 240,
