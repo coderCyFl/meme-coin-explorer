@@ -102,7 +102,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -186,7 +186,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -228,7 +228,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -270,7 +270,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -312,7 +312,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -354,7 +354,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -396,7 +396,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -438,7 +438,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -512,7 +512,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -554,7 +554,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -596,7 +596,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -638,7 +638,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -680,7 +680,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -722,7 +722,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -828,7 +828,7 @@
        "hit20": false,
        "hit50": false,
        "bars_1m": 240,
-       "sealed_at": "2026-12-20T07:25:52+08:00"
+       "sealed_at": "2026-12-20T07:28:03+08:00"
       }
      },
      "exit_plan": {
@@ -876,10 +876,10 @@
    ]
   },
   {
-   "batch": "gb-20261220-0726",
-   "picked_at": "2026-12-20T07:26:32+08:00",
+   "batch": "gb-20261220-0728",
+   "picked_at": "2026-12-20T07:28:49+08:00",
    "universe": 55,
-   "btc_24h_pct": 3.1,
+   "btc_24h_pct": 3.08,
    "universe_all": 395,
    "excluded_tokenized": 128,
    "top20_24h": [
@@ -889,19 +889,19 @@
     "VETUSDT",
     "ENAUSDT",
     "MORPHOUSDT",
-    "AEROUSDT",
     "WLDUSDT",
-    "ARUSDT",
+    "AEROUSDT",
     "EIGENUSDT",
     "MMTUSDT",
+    "ARUSDT",
     "SCUSDT",
     "PYTHUSDT",
     "TAOUSDT",
     "NIGHTUSDT",
+    "0GUSDT",
     "ZILUSDT",
     "MAGICUSDT",
-    "0GUSDT",
-    "MUBARAKUSDT",
+    "MARSCOINUSDT",
     "SSVUSDT"
    ],
    "entries": [
@@ -911,12 +911,12 @@
      "tier": "pump",
      "picked_at": "2026-12-20T05:45:00+08:00",
      "entry_price_usd": 0.1358,
-     "price_at_snapshot": 0.1344,
+     "price_at_snapshot": 0.1348,
      "trigger_via": "1h+vol",
      "change_15m_at_pick": 2.03,
      "change_24h_at_pick": 13.45,
      "rank_24h_at_pick": null,
-     "batch": "gb-20261220-0726",
+     "batch": "gb-20261220-0728",
      "score": 59.0,
      "change_1h_at_pick": 6.18,
      "change_4h_at_pick": 8.73,
@@ -924,7 +924,7 @@
      "vol_x_prev_hour": 6.62,
      "range_24h_pct": null,
      "from_24h_high_pct": -0.15,
-     "quote_volume_24h": 44389603,
+     "quote_volume_24h": 44431379,
      "watch_only": false,
      "outcomes": {},
      "exit_plan": {
@@ -943,12 +943,12 @@
      "tier": "pump",
      "picked_at": "2026-12-20T03:30:00+08:00",
      "entry_price_usd": 0.32339,
-     "price_at_snapshot": 0.28158,
+     "price_at_snapshot": 0.27955,
      "trigger_via": "15m",
      "change_15m_at_pick": 6.24,
      "change_24h_at_pick": 21.33,
      "rank_24h_at_pick": null,
-     "batch": "gb-20261220-0726",
+     "batch": "gb-20261220-0728",
      "score": 37.9,
      "change_1h_at_pick": 12.66,
      "change_4h_at_pick": -0.88,
@@ -956,7 +956,7 @@
      "vol_x_prev_hour": 1.61,
      "range_24h_pct": null,
      "from_24h_high_pct": -14.65,
-     "quote_volume_24h": 34700811,
+     "quote_volume_24h": 34720169,
      "watch_only": false,
      "outcomes": {},
      "exit_plan": {
@@ -975,12 +975,12 @@
      "tier": "pump",
      "picked_at": "2026-12-20T04:45:00+08:00",
      "entry_price_usd": 0.1764,
-     "price_at_snapshot": 0.1672,
+     "price_at_snapshot": 0.1688,
      "trigger_via": "15m",
      "change_15m_at_pick": 5.63,
      "change_24h_at_pick": 1.32,
      "rank_24h_at_pick": null,
-     "batch": "gb-20261220-0726",
+     "batch": "gb-20261220-0728",
      "score": 6.4,
      "change_1h_at_pick": 4.94,
      "change_4h_at_pick": -4.85,
@@ -988,7 +988,7 @@
      "vol_x_prev_hour": 0.69,
      "range_24h_pct": null,
      "from_24h_high_pct": -21.95,
-     "quote_volume_24h": 57640277,
+     "quote_volume_24h": 57647569,
      "watch_only": false,
      "outcomes": {},
      "exit_plan": {
@@ -1007,12 +1007,12 @@
      "tier": "pump",
      "picked_at": "2026-12-20T05:30:00+08:00",
      "entry_price_usd": 0.098,
-     "price_at_snapshot": 0.0978,
+     "price_at_snapshot": 0.0977,
      "trigger_via": "15m",
      "change_15m_at_pick": 5.49,
      "change_24h_at_pick": -18.67,
      "rank_24h_at_pick": null,
-     "batch": "gb-20261220-0726",
+     "batch": "gb-20261220-0728",
      "score": 0.2,
      "change_1h_at_pick": 2.51,
      "change_4h_at_pick": -5.31,
@@ -1020,7 +1020,7 @@
      "vol_x_prev_hour": 1.18,
      "range_24h_pct": null,
      "from_24h_high_pct": -19.47,
-     "quote_volume_24h": 9412340,
+     "quote_volume_24h": 9347659,
      "watch_only": false,
      "outcomes": {},
      "exit_plan": {
@@ -1039,12 +1039,12 @@
      "tier": "early2",
      "picked_at": "2026-12-20T06:30:00+08:00",
      "entry_price_usd": 0.02633,
-     "price_at_snapshot": 0.02617,
+     "price_at_snapshot": 0.02621,
      "trigger_via": "prec",
      "change_15m_at_pick": -0.23,
      "change_24h_at_pick": 5.32,
      "rank_24h_at_pick": null,
-     "batch": "gb-20261220-0726",
+     "batch": "gb-20261220-0728",
      "score": 40.9,
      "change_1h_at_pick": 1.86,
      "change_4h_at_pick": 2.69,
@@ -1052,7 +1052,7 @@
      "vol_x_prev_hour": 4.06,
      "range_24h_pct": 7.5,
      "from_24h_high_pct": -1.46,
-     "quote_volume_24h": 3508394,
+     "quote_volume_24h": 3491385,
      "watch_only": true,
      "outcomes": {},
      "exit_plan": {
@@ -1069,14 +1069,14 @@
      "symbol": "AERO",
      "pair": "AEROUSDT",
      "tier": "cand",
-     "picked_at": "2026-12-20T07:26:32+08:00",
-     "entry_price_usd": 0.4124,
-     "price_at_snapshot": 0.4124,
+     "picked_at": "2026-12-20T07:28:49+08:00",
+     "entry_price_usd": 0.4136,
+     "price_at_snapshot": 0.4136,
      "trigger_via": null,
      "change_15m_at_pick": null,
      "change_24h_at_pick": 11.43,
-     "rank_24h_at_pick": 7,
-     "batch": "gb-20261220-0726",
+     "rank_24h_at_pick": 8,
+     "batch": "gb-20261220-0728",
      "score": 23.6,
      "change_1h_at_pick": 0.39,
      "change_4h_at_pick": 3.71,
@@ -1084,7 +1084,7 @@
      "vol_x_prev_hour": 1.72,
      "range_24h_pct": null,
      "from_24h_high_pct": -0.58,
-     "quote_volume_24h": 3224863,
+     "quote_volume_24h": 3231211,
      "watch_only": true,
      "outcomes": {},
      "exit_plan": {
@@ -1101,14 +1101,14 @@
      "symbol": "INJ",
      "pair": "INJUSDT",
      "tier": "cand",
-     "picked_at": "2026-12-20T07:26:32+08:00",
-     "entry_price_usd": 5.151,
-     "price_at_snapshot": 5.151,
+     "picked_at": "2026-12-20T07:28:49+08:00",
+     "entry_price_usd": 5.164,
+     "price_at_snapshot": 5.164,
      "trigger_via": null,
      "change_15m_at_pick": null,
      "change_24h_at_pick": 5.74,
-     "rank_24h_at_pick": 35,
-     "batch": "gb-20261220-0726",
+     "rank_24h_at_pick": 31,
+     "batch": "gb-20261220-0728",
      "score": 18.9,
      "change_1h_at_pick": -0.77,
      "change_4h_at_pick": 1.65,
@@ -1116,7 +1116,7 @@
      "vol_x_prev_hour": 3.68,
      "range_24h_pct": null,
      "from_24h_high_pct": -1.26,
-     "quote_volume_24h": 3932222,
+     "quote_volume_24h": 3942147,
      "watch_only": true,
      "outcomes": {},
      "exit_plan": {
@@ -1133,14 +1133,14 @@
      "symbol": "MORPHO",
      "pair": "MORPHOUSDT",
      "tier": "cand",
-     "picked_at": "2026-12-20T07:26:32+08:00",
-     "entry_price_usd": 1.709,
-     "price_at_snapshot": 1.709,
+     "picked_at": "2026-12-20T07:28:49+08:00",
+     "entry_price_usd": 1.71,
+     "price_at_snapshot": 1.71,
      "trigger_via": null,
      "change_15m_at_pick": null,
      "change_24h_at_pick": 12.86,
      "rank_24h_at_pick": 6,
-     "batch": "gb-20261220-0726",
+     "batch": "gb-20261220-0728",
      "score": 17.5,
      "change_1h_at_pick": -0.23,
      "change_4h_at_pick": -0.23,
@@ -1148,7 +1148,7 @@
      "vol_x_prev_hour": 0.52,
      "range_24h_pct": null,
      "from_24h_high_pct": -2.12,
-     "quote_volume_24h": 4232983,
+     "quote_volume_24h": 4234320,
      "watch_only": true,
      "outcomes": {},
      "exit_plan": {
@@ -1165,14 +1165,14 @@
      "symbol": "PUMP",
      "pair": "PUMPUSDT",
      "tier": "cand",
-     "picked_at": "2026-12-20T07:26:32+08:00",
-     "entry_price_usd": 0.002911,
-     "price_at_snapshot": 0.002911,
+     "picked_at": "2026-12-20T07:28:49+08:00",
+     "entry_price_usd": 0.002913,
+     "price_at_snapshot": 0.002913,
      "trigger_via": null,
      "change_15m_at_pick": null,
      "change_24h_at_pick": 6.17,
-     "rank_24h_at_pick": 33,
-     "batch": "gb-20261220-0726",
+     "rank_24h_at_pick": 34,
+     "batch": "gb-20261220-0728",
      "score": 13.9,
      "change_1h_at_pick": 0.1,
      "change_4h_at_pick": 1.53,
@@ -1180,7 +1180,7 @@
      "vol_x_prev_hour": 0.72,
      "range_24h_pct": null,
      "from_24h_high_pct": -0.24,
-     "quote_volume_24h": 5840639,
+     "quote_volume_24h": 5839234,
      "watch_only": true,
      "outcomes": {},
      "exit_plan": {
@@ -1197,14 +1197,14 @@
      "symbol": "TAO",
      "pair": "TAOUSDT",
      "tier": "cand",
-     "picked_at": "2026-12-20T07:26:32+08:00",
-     "entry_price_usd": 178.7,
-     "price_at_snapshot": 178.7,
+     "picked_at": "2026-12-20T07:28:49+08:00",
+     "entry_price_usd": 178.9,
+     "price_at_snapshot": 178.9,
      "trigger_via": null,
      "change_15m_at_pick": null,
      "change_24h_at_pick": 9.25,
      "rank_24h_at_pick": 14,
-     "batch": "gb-20261220-0726",
+     "batch": "gb-20261220-0728",
      "score": 13.5,
      "change_1h_at_pick": 0.56,
      "change_4h_at_pick": 0.5,
@@ -1212,7 +1212,7 @@
      "vol_x_prev_hour": 0.67,
      "range_24h_pct": null,
      "from_24h_high_pct": -1.81,
-     "quote_volume_24h": 14212983,
+     "quote_volume_24h": 14226080,
      "watch_only": true,
      "outcomes": {},
      "exit_plan": {
@@ -1229,14 +1229,14 @@
      "symbol": "WLD",
      "pair": "WLDUSDT",
      "tier": "cand",
-     "picked_at": "2026-12-20T07:26:32+08:00",
-     "entry_price_usd": 0.2609,
-     "price_at_snapshot": 0.2609,
+     "picked_at": "2026-12-20T07:28:49+08:00",
+     "entry_price_usd": 0.2617,
+     "price_at_snapshot": 0.2617,
      "trigger_via": null,
      "change_15m_at_pick": null,
      "change_24h_at_pick": 11.98,
-     "rank_24h_at_pick": 8,
-     "batch": "gb-20261220-0726",
+     "rank_24h_at_pick": 7,
+     "batch": "gb-20261220-0728",
      "score": 12.3,
      "change_1h_at_pick": 0.85,
      "change_4h_at_pick": -0.11,
@@ -1244,7 +1244,7 @@
      "vol_x_prev_hour": 0.48,
      "range_24h_pct": null,
      "from_24h_high_pct": -4.28,
-     "quote_volume_24h": 26294578,
+     "quote_volume_24h": 26283129,
      "watch_only": true,
      "outcomes": {},
      "exit_plan": {
