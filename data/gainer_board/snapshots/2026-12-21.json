@@ -126,7 +126,17 @@
      "from_24h_high_pct": -9.92,
      "quote_volume_24h": 8743485,
      "watch_only": true,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 6.21,
+       "max_drawdown_pct": -2.87,
+       "close_pct": -1.18,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-12-21T06:15:02+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -508,6 +518,70 @@
      "range_24h_pct": null,
      "from_24h_high_pct": -17.66,
      "quote_volume_24h": 16822617,
+     "watch_only": true,
+     "outcomes": {},
+     "exit_plan": {
+      "take_profit_pct": 20.0,
+      "take_profit2_pct": 50.0,
+      "stop_loss_pct": 10.0,
+      "suggested_exit_h": 4,
+      "suggested_second_h": 12
+     },
+     "x_verdict": null,
+     "shill_flag": null
+    }
+   ]
+  },
+  {
+   "batch": "gb-20261221-0615",
+   "picked_at": "2026-12-21T06:15:03+08:00",
+   "universe": 47,
+   "btc_24h_pct": -1.37,
+   "universe_all": 395,
+   "excluded_tokenized": 128,
+   "top20_24h": [
+    "RESOLVUSDT",
+    "STRKUSDT",
+    "INITUSDT",
+    "PHAUSDT",
+    "EGLDUSDT",
+    "FTTUSDT",
+    "ALLOUSDT",
+    "NIGHTUSDT",
+    "牛来USDT",
+    "LUNAUSDT",
+    "SPKUSDT",
+    "DODOUSDT",
+    "ALGOUSDT",
+    "USTCUSDT",
+    "RAREUSDT",
+    "BIGTIMEUSDT",
+    "ARPAUSDT",
+    "CKBUSDT",
+    "VETUSDT",
+    "CUSDT"
+   ],
+   "entries": [
+    {
+     "symbol": "PHA",
+     "pair": "PHAUSDT",
+     "tier": "cand",
+     "picked_at": "2026-12-21T06:15:03+08:00",
+     "entry_price_usd": 0.0276,
+     "price_at_snapshot": 0.0276,
+     "trigger_via": null,
+     "change_15m_at_pick": null,
+     "change_24h_at_pick": 12.4,
+     "rank_24h_at_pick": 4,
+     "batch": "gb-20261221-0615",
+     "score": 30.8,
+     "change_1h_at_pick": -7.26,
+     "change_4h_at_pick": 11.07,
+     "vol_x_avg": 5.01,
+     "vol_x_prev_hour": 13.6,
+     "range_24h_pct": null,
+     "from_24h_high_pct": -7.57,
+     "quote_volume_24h": 3515827,
      "watch_only": true,
      "outcomes": {},
      "exit_plan": {

@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-21T06:00:09+08:00",
- "batches": 363,
+ "updated_at": "2026-12-21T06:16:16+08:00",
+ "batches": 364,
  "flags": 1453,
  "horizons": {
   "4h": {
-   "n": 1449,
+   "n": 1450,
    "hit20": 92,
    "hit50": 11,
    "avg_max_gain_pct": 6.07,
@@ -46,7 +46,7 @@
   },
   "early2": {
    "4h": {
-    "n": 784,
+    "n": 785,
     "hit20": 15,
     "hit50": 1,
     "avg_max_gain_pct": 3.41,
@@ -105,7 +105,7 @@
     "avg_max_drawdown_pct": -6.59,
     "closed_up": 491
    },
-   "flags": 1263
+   "flags": 1264
   }
  },
  "latest_4h": {
@@ -120,6 +120,17 @@
     "max_gain_pct": 2.77,
     "close_pct": -13.57,
     "max_drawdown_pct": -16.42,
+    "hit20": false,
+    "hit50": false
+   },
+   {
+    "symbol": "DODO",
+    "tier": "early2",
+    "entry_price_usd": 0.04395,
+    "change_24h_at_pick": 4.97,
+    "max_gain_pct": 6.21,
+    "close_pct": -1.18,
+    "max_drawdown_pct": -2.87,
     "hit20": false,
     "hit50": false
    }
