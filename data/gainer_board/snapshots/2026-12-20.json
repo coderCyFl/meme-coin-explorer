@@ -1907,6 +1907,102 @@
      "shill_flag": null
     }
    ]
+  },
+  {
+   "batch": "gb-20261220-1627",
+   "picked_at": "2026-12-20T16:27:25+08:00",
+   "universe": 49,
+   "btc_24h_pct": -1.45,
+   "universe_all": 395,
+   "excluded_tokenized": 128,
+   "top20_24h": [
+    "RESOLVUSDT",
+    "EGLDUSDT",
+    "EIGENUSDT",
+    "STRKUSDT",
+    "BARDUSDT",
+    "GNOUSDT",
+    "PROMUSDT",
+    "AEROUSDT",
+    "SHELLUSDT",
+    "CKBUSDT",
+    "MORPHOUSDT",
+    "VETUSDT",
+    "0GUSDT",
+    "SSVUSDT",
+    "KAVAUSDT",
+    "KERNELUSDT",
+    "LSKUSDT",
+    "ARUSDT",
+    "RUNEUSDT",
+    "ALLOUSDT"
+   ],
+   "entries": [
+    {
+     "symbol": "RESOLV",
+     "pair": "RESOLVUSDT",
+     "tier": "pump",
+     "picked_at": "2026-12-20T12:30:00+08:00",
+     "entry_price_usd": 0.01293,
+     "price_at_snapshot": 0.01186,
+     "trigger_via": "1h+vol",
+     "change_15m_at_pick": -2.05,
+     "change_24h_at_pick": 34.69,
+     "rank_24h_at_pick": null,
+     "batch": "gb-20261220-1627",
+     "score": 93.4,
+     "change_1h_at_pick": 41.93,
+     "change_4h_at_pick": 45.94,
+     "vol_x_avg": 41.19,
+     "vol_x_prev_hour": 4.68,
+     "range_24h_pct": null,
+     "from_24h_high_pct": -4.15,
+     "quote_volume_24h": 9987790,
+     "watch_only": false,
+     "outcomes": {},
+     "exit_plan": {
+      "take_profit_pct": 20.0,
+      "take_profit2_pct": 50.0,
+      "stop_loss_pct": 10.0,
+      "suggested_exit_h": 4,
+      "suggested_second_h": 12
+     },
+     "x_verdict": null,
+     "shill_flag": null
+    },
+    {
+     "symbol": "PROM",
+     "pair": "PROMUSDT",
+     "tier": "cand",
+     "picked_at": "2026-12-20T16:27:25+08:00",
+     "entry_price_usd": 4.146,
+     "price_at_snapshot": 4.146,
+     "trigger_via": null,
+     "change_15m_at_pick": null,
+     "change_24h_at_pick": -1.06,
+     "rank_24h_at_pick": 7,
+     "batch": "gb-20261220-1627",
+     "score": 10.6,
+     "change_1h_at_pick": -0.42,
+     "change_4h_at_pick": -2.18,
+     "vol_x_avg": 1.26,
+     "vol_x_prev_hour": 0.15,
+     "range_24h_pct": null,
+     "from_24h_high_pct": -4.73,
+     "quote_volume_24h": 3441395,
+     "watch_only": true,
+     "outcomes": {},
+     "exit_plan": {
+      "take_profit_pct": 20.0,
+      "take_profit2_pct": 50.0,
+      "stop_loss_pct": 10.0,
+      "suggested_exit_h": 4,
+      "suggested_second_h": 12
+     },
+     "x_verdict": null,
+     "shill_flag": null
+    }
+   ]
   }
  ]
 }

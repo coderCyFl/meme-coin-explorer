@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-20T16:16:00+08:00",
- "batch": "gb-20261220-1614",
- "picked_at": "2026-12-20T16:14:53+08:00",
- "btc_24h_pct": -1.41,
+ "updated_at": "2026-12-20T16:28:38+08:00",
+ "batch": "gb-20261220-1627",
+ "picked_at": "2026-12-20T16:27:25+08:00",
+ "btc_24h_pct": -1.45,
  "universe": 49,
  "active": [
   {
@@ -185,6 +185,38 @@
    "range_24h_pct": null,
    "from_24h_high_pct": -4.15,
    "quote_volume_24h": 9511276,
+   "watch_only": false,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
+  {
+   "symbol": "RESOLV",
+   "pair": "RESOLVUSDT",
+   "tier": "pump",
+   "picked_at": "2026-12-20T12:30:00+08:00",
+   "entry_price_usd": 0.01293,
+   "price_at_snapshot": 0.01186,
+   "trigger_via": "1h+vol",
+   "change_15m_at_pick": -2.05,
+   "change_24h_at_pick": 34.69,
+   "rank_24h_at_pick": null,
+   "batch": "gb-20261220-1627",
+   "score": 93.4,
+   "change_1h_at_pick": 41.93,
+   "change_4h_at_pick": 45.94,
+   "vol_x_avg": 41.19,
+   "vol_x_prev_hour": 4.68,
+   "range_24h_pct": null,
+   "from_24h_high_pct": -4.15,
+   "quote_volume_24h": 9987790,
    "watch_only": false,
    "outcomes": {},
    "exit_plan": {
