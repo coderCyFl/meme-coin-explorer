@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T02:57:32+08:00",
+ "updated_at": "2026-12-21T03:43:53+08:00",
  "batch": "gb-20261221-0256",
  "picked_at": "2026-12-21T02:56:00+08:00",
  "btc_24h_pct": 0.01,
@@ -999,48 +999,6 @@
      "max_gain_pct": 3.62,
      "max_drawdown_pct": -0.83,
      "close_pct": 2.69,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-20T22:37:35+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "EGLD",
-   "pair": "EGLDUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-20T15:15:00+08:00",
-   "entry_price_usd": 3.127,
-   "price_at_snapshot": 2.924,
-   "trigger_via": "1h+vol",
-   "change_15m_at_pick": 8.46,
-   "change_24h_at_pick": 24.04,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261220-1614",
-   "score": 81.5,
-   "change_1h_at_pick": 7.9,
-   "change_4h_at_pick": 20.18,
-   "vol_x_avg": 5.44,
-   "vol_x_prev_hour": 3.64,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -1.48,
-   "quote_volume_24h": 4159801,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 2.3,
-     "max_drawdown_pct": -11.77,
-     "close_pct": -9.63,
      "hit20": false,
      "hit50": false,
      "bars_1m": 240,
