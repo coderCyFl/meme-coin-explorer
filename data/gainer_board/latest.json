@@ -1,10 +1,74 @@
 {
- "updated_at": "2026-12-21T06:16:16+08:00",
- "batch": "gb-20261221-0615",
- "picked_at": "2026-12-21T06:15:03+08:00",
- "btc_24h_pct": -1.37,
- "universe": 47,
+ "updated_at": "2026-12-21T09:07:24+08:00",
+ "batch": "gb-20261221-0905",
+ "picked_at": "2026-12-21T09:05:34+08:00",
+ "btc_24h_pct": -2.48,
+ "universe": 48,
  "active": [
+  {
+   "symbol": "NOT",
+   "pair": "NOTUSDT",
+   "tier": "early2",
+   "picked_at": "2026-12-21T09:00:00+08:00",
+   "entry_price_usd": 0.000292,
+   "price_at_snapshot": 0.000265,
+   "trigger_via": "thin",
+   "change_15m_at_pick": 2.82,
+   "change_24h_at_pick": 2.46,
+   "rank_24h_at_pick": 320,
+   "batch": "gb-20261221-0905",
+   "score": 48.5,
+   "change_1h_at_pick": 5.04,
+   "change_4h_at_pick": 5.8,
+   "vol_x_avg": 4.81,
+   "vol_x_prev_hour": 0.0,
+   "range_24h_pct": 11.0,
+   "from_24h_high_pct": -3.31,
+   "quote_volume_24h": 1987116,
+   "watch_only": true,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
+  {
+   "symbol": "PHA",
+   "pair": "PHAUSDT",
+   "tier": "early2",
+   "picked_at": "2026-12-21T08:30:00+08:00",
+   "entry_price_usd": 0.0281,
+   "price_at_snapshot": 0.0267,
+   "trigger_via": "start",
+   "change_15m_at_pick": 4.07,
+   "change_24h_at_pick": 12.85,
+   "rank_24h_at_pick": null,
+   "batch": "gb-20261221-0905",
+   "score": 22.4,
+   "change_1h_at_pick": 4.07,
+   "change_4h_at_pick": -1.06,
+   "vol_x_avg": 1.18,
+   "vol_x_prev_hour": 0.73,
+   "range_24h_pct": 25.6,
+   "from_24h_high_pct": -7.57,
+   "quote_volume_24h": 4003787,
+   "watch_only": true,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
   {
    "symbol": "PHA",
    "pair": "PHAUSDT",
@@ -26,7 +90,17 @@
    "from_24h_high_pct": -0.33,
    "quote_volume_24h": 3469336,
    "watch_only": true,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 0.0,
+     "max_drawdown_pct": -13.53,
+     "close_pct": -12.54,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-21T09:05:09+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -58,7 +132,17 @@
    "from_24h_high_pct": -0.53,
    "quote_volume_24h": 6546453,
    "watch_only": true,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 0.43,
+     "max_drawdown_pct": -9.41,
+     "close_pct": -7.94,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-21T09:05:09+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -90,7 +174,17 @@
    "from_24h_high_pct": -8.17,
    "quote_volume_24h": 3465611,
    "watch_only": false,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 1.23,
+     "max_drawdown_pct": -12.09,
+     "close_pct": -11.38,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-21T09:05:09+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
