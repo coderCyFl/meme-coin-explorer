@@ -845,6 +845,70 @@
      "shill_flag": null
     }
    ]
+  },
+  {
+   "batch": "gb-20261221-0922",
+   "picked_at": "2026-12-21T09:22:20+08:00",
+   "universe": 48,
+   "btc_24h_pct": -2.29,
+   "universe_all": 395,
+   "excluded_tokenized": 128,
+   "top20_24h": [
+    "STRKUSDT",
+    "INITUSDT",
+    "RESOLVUSDT",
+    "RAREUSDT",
+    "PHAUSDT",
+    "ALLOUSDT",
+    "FTTUSDT",
+    "BIGTIMEUSDT",
+    "LUNAUSDT",
+    "ALGOUSDT",
+    "CKBUSDT",
+    "EGLDUSDT",
+    "NIGHTUSDT",
+    "DODOUSDT",
+    "牛来USDT",
+    "SPKUSDT",
+    "BANDUSDT",
+    "MAGICUSDT",
+    "USUALUSDT",
+    "WINUSDT"
+   ],
+   "entries": [
+    {
+     "symbol": "LUNA",
+     "pair": "LUNAUSDT",
+     "tier": "cand",
+     "picked_at": "2026-12-21T09:22:20+08:00",
+     "entry_price_usd": 0.02912,
+     "price_at_snapshot": 0.02912,
+     "trigger_via": null,
+     "change_15m_at_pick": null,
+     "change_24h_at_pick": 3.23,
+     "rank_24h_at_pick": 9,
+     "batch": "gb-20261221-0922",
+     "score": -3.4,
+     "change_1h_at_pick": 0.66,
+     "change_4h_at_pick": -1.91,
+     "vol_x_avg": 0.69,
+     "vol_x_prev_hour": 0.68,
+     "range_24h_pct": null,
+     "from_24h_high_pct": -18.96,
+     "quote_volume_24h": 4867813,
+     "watch_only": true,
+     "outcomes": {},
+     "exit_plan": {
+      "take_profit_pct": 20.0,
+      "take_profit2_pct": 50.0,
+      "stop_loss_pct": 10.0,
+      "suggested_exit_h": 4,
+      "suggested_second_h": 12
+     },
+     "x_verdict": null,
+     "shill_flag": null
+    }
+   ]
   }
  ]
 }
