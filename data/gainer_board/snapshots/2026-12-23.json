@@ -352,6 +352,70 @@
      "shill_flag": null
     }
    ]
+  },
+  {
+   "batch": "gb-20261223-0312",
+   "picked_at": "2026-12-23T03:12:19+08:00",
+   "universe": 47,
+   "btc_24h_pct": 0.79,
+   "universe_all": 391,
+   "excluded_tokenized": 128,
+   "top20_24h": [
+    "BANKUSDT",
+    "MIRAUSDT",
+    "BMTUSDT",
+    "MEMEUSDT",
+    "GTCUSDT",
+    "SOMIUSDT",
+    "ALGOUSDT",
+    "GPSUSDT",
+    "INITUSDT",
+    "SXTUSDT",
+    "LAUSDT",
+    "BROCCOLI714USDT",
+    "ZILUSDT",
+    "GENIUSUSDT",
+    "WUSDT",
+    "SENTUSDT",
+    "SYRUPUSDT",
+    "KAVAUSDT",
+    "MITOUSDT",
+    "COWUSDT"
+   ],
+   "entries": [
+    {
+     "symbol": "BANK",
+     "pair": "BANKUSDT",
+     "tier": "pump",
+     "picked_at": "2026-12-23T02:15:00+08:00",
+     "entry_price_usd": 0.0146,
+     "price_at_snapshot": 0.0142,
+     "trigger_via": "1h+vol",
+     "change_15m_at_pick": 3.55,
+     "change_24h_at_pick": 31.53,
+     "rank_24h_at_pick": null,
+     "batch": "gb-20261223-0312",
+     "score": 71.9,
+     "change_1h_at_pick": 8.96,
+     "change_4h_at_pick": 13.18,
+     "vol_x_avg": 3.12,
+     "vol_x_prev_hour": 2.27,
+     "range_24h_pct": null,
+     "from_24h_high_pct": -0.68,
+     "quote_volume_24h": 5154263,
+     "watch_only": false,
+     "outcomes": {},
+     "exit_plan": {
+      "take_profit_pct": 20.0,
+      "take_profit2_pct": 50.0,
+      "stop_loss_pct": 10.0,
+      "suggested_exit_h": 4,
+      "suggested_second_h": 12
+     },
+     "x_verdict": null,
+     "shill_flag": null
+    }
+   ]
   }
  ]
 }
