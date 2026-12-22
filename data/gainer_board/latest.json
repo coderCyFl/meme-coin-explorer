@@ -1,10 +1,42 @@
 {
- "updated_at": "2026-12-22T19:29:01+08:00",
- "batch": "gb-20261222-1927",
- "picked_at": "2026-12-22T19:27:53+08:00",
- "btc_24h_pct": 1.0,
+ "updated_at": "2026-12-22T20:01:22+08:00",
+ "batch": "gb-20261222-1959",
+ "picked_at": "2026-12-22T19:59:51+08:00",
+ "btc_24h_pct": 0.25,
  "universe": 48,
  "active": [
+  {
+   "symbol": "XPL",
+   "pair": "XPLUSDT",
+   "tier": "early2",
+   "picked_at": "2026-12-22T19:30:00+08:00",
+   "entry_price_usd": 0.02309,
+   "price_at_snapshot": 0.02299,
+   "trigger_via": "prec",
+   "change_15m_at_pick": 1.76,
+   "change_24h_at_pick": -1.32,
+   "rank_24h_at_pick": 264,
+   "batch": "gb-20261222-1959",
+   "score": 27.6,
+   "change_1h_at_pick": 2.53,
+   "change_4h_at_pick": 3.22,
+   "vol_x_avg": 1.54,
+   "vol_x_prev_hour": 0.75,
+   "range_24h_pct": 5.6,
+   "from_24h_high_pct": -1.74,
+   "quote_volume_24h": 3780785,
+   "watch_only": true,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
   {
    "symbol": "LTC",
    "pair": "LTCUSDT",
@@ -137,6 +169,38 @@
    "symbol": "BMT",
    "pair": "BMTUSDT",
    "tier": "pump",
+   "picked_at": "2026-12-22T16:15:00+08:00",
+   "entry_price_usd": 0.01945,
+   "price_at_snapshot": 0.02004,
+   "trigger_via": "1h+vol",
+   "change_15m_at_pick": 13.74,
+   "change_24h_at_pick": 50.31,
+   "rank_24h_at_pick": null,
+   "batch": "gb-20261222-1959",
+   "score": 98.0,
+   "change_1h_at_pick": 23.1,
+   "change_4h_at_pick": 30.8,
+   "vol_x_avg": 7.09,
+   "vol_x_prev_hour": 3.17,
+   "range_24h_pct": null,
+   "from_24h_high_pct": -2.7,
+   "quote_volume_24h": 11262361,
+   "watch_only": false,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
+  {
+   "symbol": "BMT",
+   "pair": "BMTUSDT",
+   "tier": "pump",
    "picked_at": "2026-12-22T15:45:00+08:00",
    "entry_price_usd": 0.01697,
    "price_at_snapshot": 0.01942,
@@ -154,7 +218,17 @@
    "from_24h_high_pct": -5.09,
    "quote_volume_24h": 10376716,
    "watch_only": false,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 28.52,
+     "max_drawdown_pct": -2.0,
+     "close_pct": 19.68,
+     "hit20": true,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-22T19:59:49+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -186,7 +260,17 @@
    "from_24h_high_pct": -11.59,
    "quote_volume_24h": 56468387,
    "watch_only": false,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 1.24,
+     "max_drawdown_pct": -14.76,
+     "close_pct": -12.0,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-22T19:59:49+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,

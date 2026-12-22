@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-22T19:29:01+08:00",
- "batches": 375,
- "flags": 1487,
+ "updated_at": "2026-12-22T20:01:22+08:00",
+ "batches": 376,
+ "flags": 1489,
  "horizons": {
   "4h": {
-   "n": 1481,
-   "hit20": 93,
+   "n": 1483,
+   "hit20": 94,
    "hit50": 11,
-   "avg_max_gain_pct": 6.03,
-   "avg_close_pct": -1.14,
+   "avg_max_gain_pct": 6.04,
+   "avg_close_pct": -1.13,
    "avg_max_drawdown_pct": -5.54,
-   "closed_up": 566
+   "closed_up": 567
   },
   "24h": {
    "n": 1459,
@@ -25,13 +25,13 @@
  "tiers": {
   "pump": {
    "4h": {
-    "n": 672,
-    "hit20": 78,
+    "n": 674,
+    "hit20": 79,
     "hit50": 10,
-    "avg_max_gain_pct": 9.23,
-    "avg_close_pct": -1.6,
+    "avg_max_gain_pct": 9.25,
+    "avg_close_pct": -1.58,
     "avg_max_drawdown_pct": -8.01,
-    "closed_up": 227
+    "closed_up": 228
    },
    "24h": {
     "n": 661,
@@ -42,7 +42,7 @@
     "avg_max_drawdown_pct": -14.09,
     "closed_up": 183
    },
-   "flags": 677
+   "flags": 678
   },
   "early2": {
    "4h": {
@@ -63,7 +63,7 @@
     "avg_max_drawdown_pct": -6.62,
     "closed_up": 309
    },
-   "flags": 802
+   "flags": 803
   },
   "early": {
    "4h": {
@@ -105,32 +105,32 @@
     "avg_max_drawdown_pct": -6.71,
     "closed_up": 494
    },
-   "flags": 1281
+   "flags": 1282
   }
  },
  "latest_4h": {
-  "batch": "gb-20261222-1225",
-  "picked_at": "2026-12-22T12:25:42+08:00",
+  "batch": "gb-20261222-1927",
+  "picked_at": "2026-12-22T19:27:53+08:00",
   "entries": [
    {
-    "symbol": "ONDO",
+    "symbol": "BMT",
     "tier": "pump",
-    "entry_price_usd": 0.1502,
-    "change_24h_at_pick": -19.68,
-    "max_gain_pct": 5.26,
-    "close_pct": 2.2,
-    "max_drawdown_pct": -1.2,
-    "hit20": false,
+    "entry_price_usd": 0.01697,
+    "change_24h_at_pick": 31.25,
+    "max_gain_pct": 28.52,
+    "close_pct": 19.68,
+    "max_drawdown_pct": -2.0,
+    "hit20": true,
     "hit50": false
    },
    {
-    "symbol": "KAT",
-    "tier": "cand",
-    "entry_price_usd": 0.00244,
-    "change_24h_at_pick": 16.43,
-    "max_gain_pct": 1.64,
-    "close_pct": -4.92,
-    "max_drawdown_pct": -4.92,
+    "symbol": "HOME",
+    "tier": "pump",
+    "entry_price_usd": 0.00725,
+    "change_24h_at_pick": 136.93,
+    "max_gain_pct": 1.24,
+    "close_pct": -12.0,
+    "max_drawdown_pct": -14.76,
     "hit20": false,
     "hit50": false
    }
