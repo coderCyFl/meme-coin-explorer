@@ -1,58 +1,58 @@
 {
- "updated_at": "2026-12-23T21:35:24+08:00",
- "batches": 384,
- "flags": 1526,
+ "updated_at": "2026-12-24T01:33:55+08:00",
+ "batches": 385,
+ "flags": 1528,
  "horizons": {
   "4h": {
-   "n": 1519,
-   "hit20": 95,
+   "n": 1525,
+   "hit20": 96,
    "hit50": 11,
-   "avg_max_gain_pct": 6.02,
-   "avg_close_pct": -1.2,
-   "avg_max_drawdown_pct": -5.59,
-   "closed_up": 575
+   "avg_max_gain_pct": 6.03,
+   "avg_close_pct": -1.19,
+   "avg_max_drawdown_pct": -5.58,
+   "closed_up": 577
   },
   "24h": {
-   "n": 1489,
+   "n": 1491,
    "hit20": 224,
    "hit50": 45,
-   "avg_max_gain_pct": 10.74,
-   "avg_close_pct": -3.43,
-   "avg_max_drawdown_pct": -10.06,
-   "closed_up": 504
+   "avg_max_gain_pct": 10.73,
+   "avg_close_pct": -3.42,
+   "avg_max_drawdown_pct": -10.05,
+   "closed_up": 505
   }
  },
  "tiers": {
   "pump": {
    "4h": {
-    "n": 693,
-    "hit20": 80,
+    "n": 696,
+    "hit20": 81,
     "hit50": 10,
-    "avg_max_gain_pct": 9.19,
-    "avg_close_pct": -1.65,
-    "avg_max_drawdown_pct": -8.05,
-    "closed_up": 233
+    "avg_max_gain_pct": 9.21,
+    "avg_close_pct": -1.63,
+    "avg_max_drawdown_pct": -8.04,
+    "closed_up": 234
    },
    "24h": {
-    "n": 678,
+    "n": 680,
     "hit20": 169,
     "hit50": 38,
-    "avg_max_gain_pct": 15.37,
-    "avg_close_pct": -5.46,
-    "avg_max_drawdown_pct": -14.14,
-    "closed_up": 188
+    "avg_max_gain_pct": 15.35,
+    "avg_close_pct": -5.44,
+    "avg_max_drawdown_pct": -14.12,
+    "closed_up": 189
    },
    "flags": 696
   },
   "early2": {
    "4h": {
-    "n": 818,
+    "n": 821,
     "hit20": 15,
     "hit50": 1,
-    "avg_max_gain_pct": 3.38,
+    "avg_max_gain_pct": 3.37,
     "avg_close_pct": -0.8,
     "avg_max_drawdown_pct": -3.51,
-    "closed_up": 340
+    "closed_up": 341
    },
    "24h": {
     "n": 803,
@@ -63,7 +63,7 @@
     "avg_max_drawdown_pct": -6.63,
     "closed_up": 313
    },
-   "flags": 822
+   "flags": 824
   },
   "early": {
    "4h": {
@@ -88,13 +88,13 @@
   },
   "cand": {
    "4h": {
-    "n": 1312,
+    "n": 1318,
     "hit20": 18,
     "hit50": 1,
     "avg_max_gain_pct": 3.43,
-    "avg_close_pct": -0.18,
+    "avg_close_pct": -0.19,
     "avg_max_drawdown_pct": -2.96,
-    "closed_up": 558
+    "closed_up": 560
    },
    "24h": {
     "n": 1282,
@@ -105,21 +105,65 @@
     "avg_max_drawdown_pct": -6.73,
     "closed_up": 498
    },
-   "flags": 1321
+   "flags": 1327
   }
  },
  "latest_4h": {
-  "batch": "gb-20261223-1831",
-  "picked_at": "2026-12-23T18:31:19+08:00",
+  "batch": "gb-20261223-2134",
+  "picked_at": "2026-12-23T21:34:09+08:00",
   "entries": [
+   {
+    "symbol": "WLFI",
+    "tier": "pump",
+    "entry_price_usd": 0.0072,
+    "change_24h_at_pick": 18.03,
+    "max_gain_pct": 4.17,
+    "close_pct": -8.33,
+    "max_drawdown_pct": -9.72,
+    "hit20": false,
+    "hit50": false
+   },
+   {
+    "symbol": "MEME",
+    "tier": "pump",
+    "entry_price_usd": 0.000377,
+    "change_24h_at_pick": 12.54,
+    "max_gain_pct": 2.12,
+    "close_pct": -2.12,
+    "max_drawdown_pct": -3.98,
+    "hit20": false,
+    "hit50": false
+   },
    {
     "symbol": "DIA",
     "tier": "pump",
-    "entry_price_usd": 0.3521,
-    "change_24h_at_pick": 256.38,
-    "max_gain_pct": 5.65,
-    "close_pct": -29.85,
-    "max_drawdown_pct": -54.27,
+    "entry_price_usd": 0.1774,
+    "change_24h_at_pick": 76.87,
+    "max_gain_pct": 40.47,
+    "close_pct": 15.56,
+    "max_drawdown_pct": -2.25,
+    "hit20": true,
+    "hit50": false
+   },
+   {
+    "symbol": "ASTER",
+    "tier": "early2",
+    "entry_price_usd": 0.4062,
+    "change_24h_at_pick": 2.89,
+    "max_gain_pct": 1.62,
+    "close_pct": -1.53,
+    "max_drawdown_pct": -1.75,
+    "hit20": false,
+    "hit50": false
+   },
+   {
+    "symbol": "RESOLV",
+    "tier": "early2",
+    "entry_price_usd": 0.00832,
+    "change_24h_at_pick": 1.46,
+    "max_gain_pct": 1.8,
+    "close_pct": -3.0,
+    "max_drawdown_pct": -4.45,
     "hit20": false,
     "hit50": false
    }
@@ -286,130 +330,6 @@
   }
  },
  "scorecards": [
-  {
-   "date": "2026-12-16",
-   "flagged": 16,
-   "early_flagged": 10,
-   "late_flagged": 6,
-   "early_hits": 3,
-   "late_hits": 3,
-   "precision_pct": 30.0,
-   "late_precision_pct": 50.0,
-   "recall_top20_pct": 15.0,
-   "recall_top10_pct": 20.0,
-   "buyable_flagged": 11,
-   "x_split": {
-    "rule": "🔥 flags grouped by the first X check (-30min..+4h of the flag): hot = 熱/升溫, cold = 冷. 4h close return + hit +20% from sealed 4h outcomes; pending = not sealed yet.",
-    "hot": {
-     "flags": 0,
-     "sealed": 0,
-     "pending": 0,
-     "mean_4h_close_pct": null,
-     "hit20_pct": null
-    },
-    "cold": {
-     "flags": 0,
-     "sealed": 0,
-     "pending": 0,
-     "mean_4h_close_pct": null,
-     "hit20_pct": null
-    },
-    "unchecked": {
-     "flags": 8,
-     "sealed": 8,
-     "pending": 0,
-     "mean_4h_close_pct": -1.92,
-     "hit20_pct": 12.5
-    }
-   },
-   "by_tier": {
-    "pump": {
-     "flagged": 7,
-     "early_flagged": 2,
-     "early_hits": 1,
-     "precision_pct": 50.0,
-     "hits": [
-      "FF"
-     ]
-    },
-    "early2": {
-     "flagged": 6,
-     "early_flagged": 4,
-     "early_hits": 2,
-     "precision_pct": 50.0,
-     "hits": [
-      "CFX",
-      "SENT"
-     ]
-    },
-    "early": {
-     "flagged": 0,
-     "early_flagged": 0,
-     "early_hits": 0,
-     "precision_pct": null,
-     "hits": []
-    },
-    "main": {
-     "flagged": 4,
-     "early_flagged": 4,
-     "early_hits": 0,
-     "precision_pct": 0.0,
-     "hits": []
-    }
-   },
-   "hits": [
-    {
-     "symbol": "FF",
-     "flag_time": "2026-12-16T03:00:00+08:00",
-     "final_rank": 1,
-     "lead_h": 20.0
-    },
-    {
-     "symbol": "CFX",
-     "flag_time": "2026-12-16T12:30:00+08:00",
-     "final_rank": 5,
-     "lead_h": 8.5
-    },
-    {
-     "symbol": "SENT",
-     "flag_time": "2026-12-16T13:15:00+08:00",
-     "final_rank": 18,
-     "lead_h": 8.8
-    }
-   ],
-   "late": [
-    {
-     "symbol": "VTHO",
-     "flag_time": "2026-12-16T11:45:00+08:00",
-     "rank_24h_at_flag": null,
-     "final_rank": 3
-    },
-    {
-     "symbol": "BARD",
-     "flag_time": "2026-12-16T17:00:00+08:00",
-     "rank_24h_at_flag": null,
-     "final_rank": 2
-    },
-    {
-     "symbol": "RED",
-     "flag_time": "2026-12-16T17:15:00+08:00",
-     "rank_24h_at_flag": 4,
-     "final_rank": 14
-    }
-   ],
-   "missed": [
-    "RVN",
-    "PORTAL",
-    "ADX",
-    "CATI",
-    "SPK",
-    "INIT",
-    "GENIUS",
-    "TRUMP",
-    "FLOKI",
-    "IMX"
-   ]
-  },
   {
    "date": "2026-12-17",
    "flagged": 37,
@@ -1109,15 +1029,153 @@
     "PHA",
     "SKL"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "flagged": 31,
+   "early_flagged": 26,
+   "late_flagged": 5,
+   "early_hits": 4,
+   "late_hits": 4,
+   "precision_pct": 15.4,
+   "late_precision_pct": 80.0,
+   "recall_top20_pct": 20.0,
+   "recall_top10_pct": 20.0,
+   "buyable_flagged": 18,
+   "x_split": {
+    "rule": "🔥 flags grouped by the first X check (-30min..+4h of the flag): hot = 熱/升溫, cold = 冷. 4h close return + hit +20% from sealed 4h outcomes; pending = not sealed yet.",
+    "hot": {
+     "flags": 0,
+     "sealed": 0,
+     "pending": 0,
+     "mean_4h_close_pct": null,
+     "hit20_pct": null
+    },
+    "cold": {
+     "flags": 0,
+     "sealed": 0,
+     "pending": 0,
+     "mean_4h_close_pct": null,
+     "hit20_pct": null
+    },
+    "unchecked": {
+     "flags": 18,
+     "sealed": 18,
+     "pending": 0,
+     "mean_4h_close_pct": -3.23,
+     "hit20_pct": 11.1
+    }
+   },
+   "by_tier": {
+    "pump": {
+     "flagged": 12,
+     "early_flagged": 8,
+     "early_hits": 3,
+     "precision_pct": 37.5,
+     "hits": [
+      "STRK",
+      "HOME",
+      "ZEC"
+     ]
+    },
+    "early2": {
+     "flagged": 17,
+     "early_flagged": 15,
+     "early_hits": 2,
+     "precision_pct": 13.3,
+     "hits": [
+      "HOME",
+      "XPL"
+     ]
+    },
+    "early": {
+     "flagged": 0,
+     "early_flagged": 0,
+     "early_hits": 0,
+     "precision_pct": null,
+     "hits": []
+    },
+    "main": {
+     "flagged": 6,
+     "early_flagged": 6,
+     "early_hits": 0,
+     "precision_pct": 0.0,
+     "hits": []
+    }
+   },
+   "hits": [
+    {
+     "symbol": "STRK",
+     "flag_time": "2026-12-23T00:15:00+08:00",
+     "final_rank": 11,
+     "lead_h": 6.8
+    },
+    {
+     "symbol": "HOME",
+     "flag_time": "2026-12-23T02:00:00+08:00",
+     "final_rank": 3,
+     "lead_h": 20.0
+    },
+    {
+     "symbol": "ZEC",
+     "flag_time": "2026-12-23T04:00:00+08:00",
+     "final_rank": 5,
+     "lead_h": 2.0
+    },
+    {
+     "symbol": "XPL",
+     "flag_time": "2026-12-23T06:15:00+08:00",
+     "final_rank": 20,
+     "lead_h": -0.2
+    }
+   ],
+   "late": [
+    {
+     "symbol": "TOWNS",
+     "flag_time": "2026-12-23T06:00:00+08:00",
+     "rank_24h_at_flag": null,
+     "final_rank": 2
+    },
+    {
+     "symbol": "SOMI",
+     "flag_time": "2026-12-23T07:00:00+08:00",
+     "rank_24h_at_flag": 7,
+     "final_rank": 10
+    },
+    {
+     "symbol": "DIA",
+     "flag_time": "2026-12-23T15:15:00+08:00",
+     "rank_24h_at_flag": null,
+     "final_rank": 1
+    },
+    {
+     "symbol": "WLFI",
+     "flag_time": "2026-12-23T19:15:00+08:00",
+     "rank_24h_at_flag": null,
+     "final_rank": 15
+    }
+   ],
+   "missed": [
+    "C",
+    "KMNO",
+    "JTO",
+    "FORM",
+    "MON",
+    "币安人生",
+    "ZIL",
+    "RVN",
+    "BROCCOLI714",
+    "KAITO"
+   ]
   }
  ],
  "scorecard_7d": {
   "days": 7,
-  "early_flagged": 139,
-  "flagged": 185,
-  "early_hits": 14,
-  "late_hits": 22,
-  "precision_pct": 10.1,
-  "recall_top20_pct": 10.0
+  "early_flagged": 155,
+  "flagged": 200,
+  "early_hits": 15,
+  "late_hits": 23,
+  "precision_pct": 9.7,
+  "recall_top20_pct": 10.7
  }
 }
