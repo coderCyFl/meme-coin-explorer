@@ -1,10 +1,42 @@
 {
- "updated_at": "2026-12-25T20:42:49+08:00",
- "batch": "gb-20261225-2041",
- "picked_at": "2026-12-25T20:41:35+08:00",
- "btc_24h_pct": 3.86,
- "universe": 50,
+ "updated_at": "2026-12-25T23:46:32+08:00",
+ "batch": "gb-20261225-2345",
+ "picked_at": "2026-12-25T23:45:02+08:00",
+ "btc_24h_pct": -0.19,
+ "universe": 48,
  "active": [
+  {
+   "symbol": "AT",
+   "pair": "ATUSDT",
+   "tier": "pump",
+   "picked_at": "2026-12-25T22:00:00+08:00",
+   "entry_price_usd": 0.0503,
+   "price_at_snapshot": 0.0472,
+   "trigger_via": "1h+vol",
+   "change_15m_at_pick": 1.21,
+   "change_24h_at_pick": 15.9,
+   "rank_24h_at_pick": null,
+   "batch": "gb-20261225-2345",
+   "score": 70.4,
+   "change_1h_at_pick": 10.31,
+   "change_4h_at_pick": 10.79,
+   "vol_x_avg": 55.58,
+   "vol_x_prev_hour": 55.58,
+   "range_24h_pct": null,
+   "from_24h_high_pct": -3.82,
+   "quote_volume_24h": 5382720,
+   "watch_only": false,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
   {
    "symbol": "CATI",
    "pair": "CATIUSDT",
@@ -58,7 +90,17 @@
    "from_24h_high_pct": -0.05,
    "quote_volume_24h": 3975500,
    "watch_only": false,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 1.9,
+     "max_drawdown_pct": -7.98,
+     "close_pct": -7.64,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-25T23:44:39+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -267,48 +309,6 @@
      "hit50": false,
      "bars_1m": 240,
      "sealed_at": "2026-12-25T20:41:03+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "INIT",
-   "pair": "INITUSDT",
-   "tier": "early2",
-   "picked_at": "2026-12-25T09:30:00+08:00",
-   "entry_price_usd": 0.26463,
-   "price_at_snapshot": 0.26772,
-   "trigger_via": "prec",
-   "change_15m_at_pick": 1.04,
-   "change_24h_at_pick": 3.75,
-   "rank_24h_at_pick": 33,
-   "batch": "gb-20261225-0944",
-   "score": 22.7,
-   "change_1h_at_pick": 3.1,
-   "change_4h_at_pick": -0.9,
-   "vol_x_avg": 1.9,
-   "vol_x_prev_hour": 0.17,
-   "range_24h_pct": 17.2,
-   "from_24h_high_pct": -8.11,
-   "quote_volume_24h": 3021069,
-   "watch_only": true,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 2.88,
-     "max_drawdown_pct": -1.08,
-     "close_pct": 1.5,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-25T13:43:49+08:00"
     }
    },
    "exit_plan": {
