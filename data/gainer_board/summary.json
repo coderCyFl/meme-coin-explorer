@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-25T13:45:53+08:00",
- "batches": 398,
- "flags": 1580,
+ "updated_at": "2026-12-25T16:12:55+08:00",
+ "batches": 399,
+ "flags": 1584,
  "horizons": {
   "4h": {
    "n": 1579,
@@ -13,7 +13,7 @@
    "closed_up": 597
   },
   "24h": {
-   "n": 1542,
+   "n": 1543,
    "hit20": 227,
    "hit50": 45,
    "avg_max_gain_pct": 10.61,
@@ -34,15 +34,15 @@
     "closed_up": 238
    },
    "24h": {
-    "n": 699,
+    "n": 700,
     "hit20": 171,
     "hit50": 38,
     "avg_max_gain_pct": 15.21,
     "avg_close_pct": -5.45,
-    "avg_max_drawdown_pct": -14.09,
+    "avg_max_drawdown_pct": -14.08,
     "closed_up": 196
    },
-   "flags": 711
+   "flags": 712
   },
   "early2": {
    "4h": {
@@ -63,7 +63,7 @@
     "avg_max_drawdown_pct": -6.61,
     "closed_up": 327
    },
-   "flags": 861
+   "flags": 864
   },
   "early": {
    "4h": {
@@ -88,24 +88,24 @@
   },
   "cand": {
    "4h": {
-    "n": 1384,
+    "n": 1390,
     "hit20": 19,
     "hit50": 1,
-    "avg_max_gain_pct": 3.41,
+    "avg_max_gain_pct": 3.4,
     "avg_close_pct": -0.16,
-    "avg_max_drawdown_pct": -2.92,
-    "closed_up": 597
+    "avg_max_drawdown_pct": -2.91,
+    "closed_up": 601
    },
    "24h": {
-    "n": 1344,
+    "n": 1349,
     "hit20": 123,
     "hit50": 16,
     "avg_max_gain_pct": 8.11,
-    "avg_close_pct": -1.12,
-    "avg_max_drawdown_pct": -6.61,
-    "closed_up": 534
+    "avg_close_pct": -1.1,
+    "avg_max_drawdown_pct": -6.59,
+    "closed_up": 537
    },
-   "flags": 1396
+   "flags": 1401
   }
  },
  "latest_4h": {
@@ -120,6 +120,72 @@
     "max_gain_pct": 2.88,
     "close_pct": 1.5,
     "max_drawdown_pct": -1.08,
+    "hit20": false,
+    "hit50": false
+   },
+   {
+    "symbol": "AERO",
+    "tier": "cand",
+    "entry_price_usd": 0.4073,
+    "change_24h_at_pick": 7.04,
+    "max_gain_pct": 1.52,
+    "close_pct": 1.37,
+    "max_drawdown_pct": -0.54,
+    "hit20": false,
+    "hit50": false
+   },
+   {
+    "symbol": "XPL",
+    "tier": "cand",
+    "entry_price_usd": 0.02634,
+    "change_24h_at_pick": 4.45,
+    "max_gain_pct": 0.99,
+    "close_pct": -0.08,
+    "max_drawdown_pct": -2.2,
+    "hit20": false,
+    "hit50": false
+   },
+   {
+    "symbol": "STRK",
+    "tier": "cand",
+    "entry_price_usd": 0.0654,
+    "change_24h_at_pick": 20.5,
+    "max_gain_pct": 2.16,
+    "close_pct": 0.84,
+    "max_drawdown_pct": -1.79,
+    "hit20": false,
+    "hit50": false
+   },
+   {
+    "symbol": "XRP",
+    "tier": "cand",
+    "entry_price_usd": 0.8148,
+    "change_24h_at_pick": 4.89,
+    "max_gain_pct": 0.52,
+    "close_pct": 0.32,
+    "max_drawdown_pct": -0.81,
+    "hit20": false,
+    "hit50": false
+   },
+   {
+    "symbol": "XLM",
+    "tier": "cand",
+    "entry_price_usd": 0.1207,
+    "change_24h_at_pick": 4.1,
+    "max_gain_pct": 0.33,
+    "close_pct": -0.17,
+    "max_drawdown_pct": -1.24,
+    "hit20": false,
+    "hit50": false
+   },
+   {
+    "symbol": "BABY",
+    "tier": "cand",
+    "entry_price_usd": 0.00503,
+    "change_24h_at_pick": 9.09,
+    "max_gain_pct": 1.59,
+    "close_pct": 0.2,
+    "max_drawdown_pct": -0.8,
     "hit20": false,
     "hit50": false
    }
