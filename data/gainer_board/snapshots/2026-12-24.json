@@ -1534,6 +1534,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2026-12-24T13:52:29+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 8.15,
+       "max_drawdown_pct": -0.6,
+       "close_pct": 7.05,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2026-12-25T09:44:51+08:00"
       }
      },
      "exit_plan": {
@@ -1608,6 +1617,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2026-12-24T13:52:29+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 8.76,
+       "max_drawdown_pct": -29.3,
+       "close_pct": -28.41,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2026-12-25T09:44:51+08:00"
       }
      },
      "exit_plan": {
