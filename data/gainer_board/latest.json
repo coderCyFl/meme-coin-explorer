@@ -1,10 +1,138 @@
 {
- "updated_at": "2026-12-26T11:19:20+08:00",
- "batch": "gb-20261226-1118",
- "picked_at": "2026-12-26T11:18:17+08:00",
- "btc_24h_pct": 0.25,
- "universe": 39,
+ "updated_at": "2026-12-26T15:09:49+08:00",
+ "batch": "gb-20261226-1508",
+ "picked_at": "2026-12-26T15:08:26+08:00",
+ "btc_24h_pct": -1.77,
+ "universe": 42,
  "active": [
+  {
+   "symbol": "ORCA",
+   "pair": "ORCAUSDT",
+   "tier": "pump",
+   "picked_at": "2026-12-26T14:45:00+08:00",
+   "entry_price_usd": 1.124,
+   "price_at_snapshot": 1.099,
+   "trigger_via": "1h+vol",
+   "change_15m_at_pick": 5.34,
+   "change_24h_at_pick": 13.54,
+   "rank_24h_at_pick": 6,
+   "batch": "gb-20261226-1508",
+   "score": 61.4,
+   "change_1h_at_pick": 5.44,
+   "change_4h_at_pick": 10.3,
+   "vol_x_avg": 14.1,
+   "vol_x_prev_hour": 5.47,
+   "range_24h_pct": null,
+   "from_24h_high_pct": -1.83,
+   "quote_volume_24h": 4302554,
+   "watch_only": false,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
+  {
+   "symbol": "FOGO",
+   "pair": "FOGOUSDT",
+   "tier": "early2",
+   "picked_at": "2026-12-26T14:30:00+08:00",
+   "entry_price_usd": 0.00155,
+   "price_at_snapshot": 0.00148,
+   "trigger_via": "thin",
+   "change_15m_at_pick": 0.0,
+   "change_24h_at_pick": 17.42,
+   "rank_24h_at_pick": null,
+   "batch": "gb-20261226-1508",
+   "score": 68.9,
+   "change_1h_at_pick": 6.9,
+   "change_4h_at_pick": 12.32,
+   "vol_x_avg": 17.1,
+   "vol_x_prev_hour": 0.0,
+   "range_24h_pct": 20.9,
+   "from_24h_high_pct": -0.64,
+   "quote_volume_24h": 1724579,
+   "watch_only": true,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
+  {
+   "symbol": "ME",
+   "pair": "MEUSDT",
+   "tier": "pump",
+   "picked_at": "2026-12-26T13:30:00+08:00",
+   "entry_price_usd": 0.0354,
+   "price_at_snapshot": 0.03691,
+   "trigger_via": "1h+vol",
+   "change_15m_at_pick": 2.28,
+   "change_24h_at_pick": 23.13,
+   "rank_24h_at_pick": null,
+   "batch": "gb-20261226-1508",
+   "score": 61.2,
+   "change_1h_at_pick": 7.8,
+   "change_4h_at_pick": 9.23,
+   "vol_x_avg": 7.7,
+   "vol_x_prev_hour": 9.87,
+   "range_24h_pct": null,
+   "from_24h_high_pct": -10.94,
+   "quote_volume_24h": 4369616,
+   "watch_only": false,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
+  {
+   "symbol": "MOVE",
+   "pair": "MOVEUSDT",
+   "tier": "pump",
+   "picked_at": "2026-12-26T12:45:00+08:00",
+   "entry_price_usd": 0.005305,
+   "price_at_snapshot": 0.004971,
+   "trigger_via": "1h+vol",
+   "change_15m_at_pick": 1.9,
+   "change_24h_at_pick": 45.38,
+   "rank_24h_at_pick": null,
+   "batch": "gb-20261226-1508",
+   "score": 91.2,
+   "change_1h_at_pick": 8.71,
+   "change_4h_at_pick": 34.64,
+   "vol_x_avg": 3.49,
+   "vol_x_prev_hour": 5.98,
+   "range_24h_pct": null,
+   "from_24h_high_pct": -0.86,
+   "quote_volume_24h": 4259862,
+   "watch_only": false,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
   {
    "symbol": "MOVE",
    "pair": "MOVEUSDT",
@@ -26,7 +154,17 @@
    "from_24h_high_pct": -0.81,
    "quote_volume_24h": 2487345,
    "watch_only": true,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 19.67,
+     "max_drawdown_pct": -4.26,
+     "close_pct": 4.77,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-26T15:08:05+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -58,7 +196,17 @@
    "from_24h_high_pct": -11.59,
    "quote_volume_24h": 1657555,
    "watch_only": true,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 0.74,
+     "max_drawdown_pct": -3.28,
+     "close_pct": -2.31,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-26T15:08:05+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -90,7 +238,17 @@
    "from_24h_high_pct": -2.66,
    "quote_volume_24h": 3900724,
    "watch_only": true,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 0.14,
+     "max_drawdown_pct": -1.71,
+     "close_pct": -1.28,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-26T15:08:05+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -122,7 +280,17 @@
    "from_24h_high_pct": -2.09,
    "quote_volume_24h": 14979261,
    "watch_only": false,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 1.97,
+     "max_drawdown_pct": -9.2,
+     "close_pct": -7.55,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-26T15:08:05+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -289,174 +457,6 @@
      "hit50": false,
      "bars_1m": 240,
      "sealed_at": "2026-12-26T08:57:49+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "ZIL",
-   "pair": "ZILUSDT",
-   "tier": "early2",
-   "picked_at": "2026-12-26T02:45:00+08:00",
-   "entry_price_usd": 0.001131,
-   "price_at_snapshot": 0.001121,
-   "trigger_via": "prec",
-   "change_15m_at_pick": -0.09,
-   "change_24h_at_pick": 3.57,
-   "rank_24h_at_pick": 234,
-   "batch": "gb-20261226-0305",
-   "score": 29.5,
-   "change_1h_at_pick": 4.05,
-   "change_4h_at_pick": 3.48,
-   "vol_x_avg": 1.59,
-   "vol_x_prev_hour": 0.89,
-   "range_24h_pct": 20.7,
-   "from_24h_high_pct": -5.75,
-   "quote_volume_24h": 4550833,
-   "watch_only": true,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 5.31,
-     "max_drawdown_pct": -4.16,
-     "close_pct": -2.74,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-26T07:28:00+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "CATI",
-   "pair": "CATIUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-26T01:15:00+08:00",
-   "entry_price_usd": 0.0627,
-   "price_at_snapshot": 0.0628,
-   "trigger_via": "1h+vol",
-   "change_15m_at_pick": 0.27,
-   "change_24h_at_pick": 49.93,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261226-0305",
-   "score": 76.8,
-   "change_1h_at_pick": 5.04,
-   "change_4h_at_pick": 18.37,
-   "vol_x_avg": 3.95,
-   "vol_x_prev_hour": 2.8,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -1.52,
-   "quote_volume_24h": 13297170,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 4.85,
-     "max_drawdown_pct": -15.12,
-     "close_pct": -12.38,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-26T07:28:00+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "AT",
-   "pair": "ATUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-26T01:00:00+08:00",
-   "entry_price_usd": 0.0523,
-   "price_at_snapshot": 0.051,
-   "trigger_via": "1h+vol",
-   "change_15m_at_pick": 3.77,
-   "change_24h_at_pick": 20.23,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261226-0455",
-   "score": 73.7,
-   "change_1h_at_pick": 9.64,
-   "change_4h_at_pick": 14.69,
-   "vol_x_avg": 3.82,
-   "vol_x_prev_hour": 3.4,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -0.57,
-   "quote_volume_24h": 9245066,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 3.82,
-     "max_drawdown_pct": -4.59,
-     "close_pct": -2.68,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-26T07:28:00+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "AT",
-   "pair": "ATUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-26T00:45:00+08:00",
-   "entry_price_usd": 0.0505,
-   "price_at_snapshot": 0.0517,
-   "trigger_via": "1h+vol",
-   "change_15m_at_pick": 2.23,
-   "change_24h_at_pick": 16.36,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261226-0305",
-   "score": 58.0,
-   "change_1h_at_pick": 7.22,
-   "change_4h_at_pick": 10.26,
-   "vol_x_avg": 3.27,
-   "vol_x_prev_hour": 4.04,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -3.81,
-   "quote_volume_24h": 8552065,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 7.52,
-     "max_drawdown_pct": -1.58,
-     "close_pct": 2.18,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-26T04:55:31+08:00"
     }
    },
    "exit_plan": {
