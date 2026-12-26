@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-26T07:30:03+08:00",
- "batches": 404,
- "flags": 1595,
+ "updated_at": "2026-12-26T08:59:08+08:00",
+ "batches": 405,
+ "flags": 1597,
  "horizons": {
   "4h": {
-   "n": 1591,
+   "n": 1593,
    "hit20": 97,
    "hit50": 11,
-   "avg_max_gain_pct": 5.93,
+   "avg_max_gain_pct": 5.92,
    "avg_close_pct": -1.2,
    "avg_max_drawdown_pct": -5.51,
-   "closed_up": 601
+   "closed_up": 602
   },
   "24h": {
    "n": 1578,
@@ -25,12 +25,12 @@
  "tiers": {
   "pump": {
    "4h": {
-    "n": 718,
+    "n": 719,
     "hit20": 82,
     "hit50": 10,
     "avg_max_gain_pct": 9.11,
-    "avg_close_pct": -1.68,
-    "avg_max_drawdown_pct": -7.99,
+    "avg_close_pct": -1.7,
+    "avg_max_drawdown_pct": -8.01,
     "closed_up": 240
    },
    "24h": {
@@ -46,13 +46,13 @@
   },
   "early2": {
    "4h": {
-    "n": 865,
+    "n": 866,
     "hit20": 15,
     "hit50": 1,
     "avg_max_gain_pct": 3.32,
     "avg_close_pct": -0.79,
     "avg_max_drawdown_pct": -3.45,
-    "closed_up": 359
+    "closed_up": 360
    },
    "24h": {
     "n": 859,
@@ -63,7 +63,7 @@
     "avg_max_drawdown_pct": -6.51,
     "closed_up": 337
    },
-   "flags": 867
+   "flags": 869
   },
   "early": {
    "4h": {
@@ -88,7 +88,7 @@
   },
   "cand": {
    "4h": {
-    "n": 1411,
+    "n": 1412,
     "hit20": 19,
     "hit50": 1,
     "avg_max_gain_pct": 3.39,
@@ -97,29 +97,29 @@
     "closed_up": 610
    },
    "24h": {
-    "n": 1379,
+    "n": 1384,
     "hit20": 124,
     "hit50": 16,
     "avg_max_gain_pct": 8.06,
     "avg_close_pct": -1.07,
     "avg_max_drawdown_pct": -6.53,
-    "closed_up": 552
+    "closed_up": 554
    },
-   "flags": 1415
+   "flags": 1417
   }
  },
  "latest_4h": {
-  "batch": "gb-20261226-0455",
-  "picked_at": "2026-12-26T04:55:46+08:00",
+  "batch": "gb-20261226-0728",
+  "picked_at": "2026-12-26T07:28:26+08:00",
   "entries": [
    {
-    "symbol": "AT",
+    "symbol": "CATI",
     "tier": "pump",
-    "entry_price_usd": 0.0523,
-    "change_24h_at_pick": 20.23,
-    "max_gain_pct": 3.82,
-    "close_pct": -2.68,
-    "max_drawdown_pct": -4.59,
+    "entry_price_usd": 0.06357,
+    "change_24h_at_pick": 51.54,
+    "max_gain_pct": 3.41,
+    "close_pct": -16.91,
+    "max_drawdown_pct": -18.47,
     "hit20": false,
     "hit50": false
    }
