@@ -432,7 +432,17 @@
      "from_24h_high_pct": -1.09,
      "quote_volume_24h": 10144011,
      "watch_only": false,
-     "outcomes": {},
+     "outcomes": {
+      "4h": {
+       "max_gain_pct": 5.3,
+       "max_drawdown_pct": -6.96,
+       "close_pct": 1.99,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 240,
+       "sealed_at": "2026-12-28T07:29:44+08:00"
+      }
+     },
      "exit_plan": {
       "take_profit_pct": 20.0,
       "take_profit2_pct": 50.0,
@@ -560,6 +570,70 @@
      "from_24h_high_pct": -13.35,
      "quote_volume_24h": 9969460,
      "watch_only": true,
+     "outcomes": {},
+     "exit_plan": {
+      "take_profit_pct": 20.0,
+      "take_profit2_pct": 50.0,
+      "stop_loss_pct": 10.0,
+      "suggested_exit_h": 4,
+      "suggested_second_h": 12
+     },
+     "x_verdict": null,
+     "shill_flag": null
+    }
+   ]
+  },
+  {
+   "batch": "gb-20261228-0729",
+   "picked_at": "2026-12-28T07:29:52+08:00",
+   "universe": 36,
+   "btc_24h_pct": -0.39,
+   "universe_all": 391,
+   "excluded_tokenized": 131,
+   "top20_24h": [
+    "THEUSDT",
+    "BIGTIMEUSDT",
+    "HOMEUSDT",
+    "PROMUSDT",
+    "SAHARAUSDT",
+    "JOEUSDT",
+    "PUMPUSDT",
+    "ZILUSDT",
+    "CFGUSDT",
+    "PARTIUSDT",
+    "BELUSDT",
+    "DIAUSDT",
+    "KMNOUSDT",
+    "PIXELUSDT",
+    "BIOUSDT",
+    "ALLOUSDT",
+    "BARDUSDT",
+    "BANKUSDT",
+    "IDUSDT",
+    "OSMOUSDT"
+   ],
+   "entries": [
+    {
+     "symbol": "HOME",
+     "pair": "HOMEUSDT",
+     "tier": "pump",
+     "picked_at": "2026-12-28T03:45:00+08:00",
+     "entry_price_usd": 0.00946,
+     "price_at_snapshot": 0.00913,
+     "trigger_via": "1h+vol",
+     "change_15m_at_pick": 2.71,
+     "change_24h_at_pick": 22.22,
+     "rank_24h_at_pick": null,
+     "batch": "gb-20261228-0729",
+     "score": 72.4,
+     "change_1h_at_pick": 7.38,
+     "change_4h_at_pick": 14.95,
+     "vol_x_avg": 4.71,
+     "vol_x_prev_hour": 0.94,
+     "range_24h_pct": null,
+     "from_24h_high_pct": -0.73,
+     "quote_volume_24h": 10392061,
+     "watch_only": false,
      "outcomes": {},
      "exit_plan": {
       "take_profit_pct": 20.0,
