@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T04:20:26+08:00",
+ "updated_at": "2026-12-28T04:59:36+08:00",
  "batch": "gb-20261228-0354",
  "picked_at": "2026-12-28T03:54:23+08:00",
  "btc_24h_pct": 1.43,
@@ -505,48 +505,6 @@
      "max_gain_pct": 3.42,
      "max_drawdown_pct": -9.25,
      "close_pct": -8.9,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-27T23:20:19+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "CATI",
-   "pair": "CATIUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-27T16:30:00+08:00",
-   "entry_price_usd": 0.04598,
-   "price_at_snapshot": 0.04351,
-   "trigger_via": "1h+vol",
-   "change_15m_at_pick": 0.17,
-   "change_24h_at_pick": -8.32,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261227-2001",
-   "score": 42.2,
-   "change_1h_at_pick": 5.03,
-   "change_4h_at_pick": 5.17,
-   "vol_x_avg": 5.02,
-   "vol_x_prev_hour": 0.74,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -10.27,
-   "quote_volume_24h": 4486143,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 0.0,
-     "max_drawdown_pct": -6.89,
-     "close_pct": -5.85,
      "hit20": false,
      "hit50": false,
      "bars_1m": 240,
