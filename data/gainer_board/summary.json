@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-29T04:46:40+08:00",
- "batches": 428,
- "flags": 1673,
+ "updated_at": "2026-12-29T05:43:10+08:00",
+ "batches": 429,
+ "flags": 1678,
  "horizons": {
   "4h": {
-   "n": 1664,
-   "hit20": 100,
+   "n": 1665,
+   "hit20": 101,
    "hit50": 12,
    "avg_max_gain_pct": 5.94,
    "avg_close_pct": -1.26,
@@ -25,10 +25,10 @@
  "tiers": {
   "pump": {
    "4h": {
-    "n": 754,
-    "hit20": 83,
+    "n": 755,
+    "hit20": 84,
     "hit50": 10,
-    "avg_max_gain_pct": 9.01,
+    "avg_max_gain_pct": 9.02,
     "avg_close_pct": -1.77,
     "avg_max_drawdown_pct": -8.01,
     "closed_up": 251
@@ -42,7 +42,7 @@
     "avg_max_drawdown_pct": -13.96,
     "closed_up": 205
    },
-   "flags": 757
+   "flags": 761
   },
   "early2": {
    "4h": {
@@ -63,7 +63,7 @@
     "avg_max_drawdown_pct": -6.56,
     "closed_up": 347
    },
-   "flags": 906
+   "flags": 907
   },
   "early": {
    "4h": {
@@ -105,55 +105,22 @@
     "avg_max_drawdown_pct": -6.51,
     "closed_up": 567
    },
-   "flags": 1459
+   "flags": 1460
   }
  },
  "latest_4h": {
-  "batch": "gb-20261228-1939",
-  "picked_at": "2026-12-28T19:39:31+08:00",
+  "batch": "gb-20261229-0444",
+  "picked_at": "2026-12-29T04:44:21+08:00",
   "entries": [
    {
     "symbol": "HOME",
     "tier": "pump",
-    "entry_price_usd": 0.01102,
-    "change_24h_at_pick": 46.35,
-    "max_gain_pct": 11.98,
-    "close_pct": 11.25,
-    "max_drawdown_pct": -4.63,
-    "hit20": false,
-    "hit50": false
-   },
-   {
-    "symbol": "HOLO",
-    "tier": "pump",
-    "entry_price_usd": 0.04,
-    "change_24h_at_pick": 17.65,
-    "max_gain_pct": 12.75,
-    "close_pct": -10.0,
-    "max_drawdown_pct": -10.25,
-    "hit20": false,
-    "hit50": false
-   },
-   {
-    "symbol": "BANK",
-    "tier": "pump",
-    "entry_price_usd": 0.0161,
-    "change_24h_at_pick": 21.97,
-    "max_gain_pct": 18.01,
-    "close_pct": 16.15,
-    "max_drawdown_pct": -7.45,
-    "hit20": false,
-    "hit50": false
-   },
-   {
-    "symbol": "CATI",
-    "tier": "early2",
-    "entry_price_usd": 0.0463,
-    "change_24h_at_pick": 7.32,
-    "max_gain_pct": 10.65,
-    "close_pct": 2.48,
-    "max_drawdown_pct": -2.29,
-    "hit20": false,
+    "entry_price_usd": 0.01384,
+    "change_24h_at_pick": 73.43,
+    "max_gain_pct": 21.17,
+    "close_pct": -4.99,
+    "max_drawdown_pct": -8.09,
+    "hit20": true,
     "hit50": false
    }
   ]
