@@ -1,10 +1,74 @@
 {
- "updated_at": "2026-12-28T07:30:57+08:00",
- "batch": "gb-20261228-0729",
- "picked_at": "2026-12-28T07:29:52+08:00",
- "btc_24h_pct": -0.39,
- "universe": 36,
+ "updated_at": "2026-12-28T10:14:45+08:00",
+ "batch": "gb-20261228-1013",
+ "picked_at": "2026-12-28T10:13:16+08:00",
+ "btc_24h_pct": -0.97,
+ "universe": 38,
  "active": [
+  {
+   "symbol": "VTHO",
+   "pair": "VTHOUSDT",
+   "tier": "early",
+   "picked_at": "2026-12-28T10:13:16+08:00",
+   "entry_price_usd": 0.000433,
+   "price_at_snapshot": 0.000433,
+   "trigger_via": null,
+   "change_15m_at_pick": null,
+   "change_24h_at_pick": 12.83,
+   "rank_24h_at_pick": 2,
+   "batch": "gb-20261228-1013",
+   "score": 54.9,
+   "change_1h_at_pick": 4.36,
+   "change_4h_at_pick": 14.02,
+   "vol_x_avg": 4.65,
+   "vol_x_prev_hour": 480.3,
+   "range_24h_pct": null,
+   "from_24h_high_pct": -10.21,
+   "quote_volume_24h": 3537494,
+   "watch_only": true,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
+  {
+   "symbol": "BEL",
+   "pair": "BELUSDT",
+   "tier": "pump",
+   "picked_at": "2026-12-28T08:30:00+08:00",
+   "entry_price_usd": 0.0864,
+   "price_at_snapshot": 0.086,
+   "trigger_via": "1h+vol",
+   "change_15m_at_pick": 2.13,
+   "change_24h_at_pick": 12.35,
+   "rank_24h_at_pick": null,
+   "batch": "gb-20261228-1013",
+   "score": 52.5,
+   "change_1h_at_pick": 6.27,
+   "change_4h_at_pick": 8.0,
+   "vol_x_avg": 7.34,
+   "vol_x_prev_hour": 9.17,
+   "range_24h_pct": null,
+   "from_24h_high_pct": -11.66,
+   "quote_volume_24h": 3330248,
+   "watch_only": false,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
   {
    "symbol": "THE",
    "pair": "THEUSDT",
@@ -26,7 +90,17 @@
    "from_24h_high_pct": -11.19,
    "quote_volume_24h": 4344322,
    "watch_only": false,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 2.76,
+     "max_drawdown_pct": -10.63,
+     "close_pct": -10.24,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-28T10:12:55+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -58,7 +132,17 @@
    "from_24h_high_pct": -0.73,
    "quote_volume_24h": 10392061,
    "watch_only": false,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 0.74,
+     "max_drawdown_pct": -4.86,
+     "close_pct": -3.17,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-28T10:12:55+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -477,48 +561,6 @@
      "hit50": false,
      "bars_1m": 240,
      "sealed_at": "2026-12-28T03:54:08+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "DYM",
-   "pair": "DYMUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-27T21:00:00+08:00",
-   "entry_price_usd": 0.00983,
-   "price_at_snapshot": 0.00914,
-   "trigger_via": "15m",
-   "change_15m_at_pick": 5.47,
-   "change_24h_at_pick": 24.75,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261227-2320",
-   "score": 57.0,
-   "change_1h_at_pick": 9.47,
-   "change_4h_at_pick": 13.64,
-   "vol_x_avg": 1.64,
-   "vol_x_prev_hour": 2.32,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -9.57,
-   "quote_volume_24h": 7978049,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 4.27,
-     "max_drawdown_pct": -10.68,
-     "close_pct": -10.48,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-28T01:59:42+08:00"
     }
    },
    "exit_plan": {
