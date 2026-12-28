@@ -908,6 +908,70 @@
      "shill_flag": null
     }
    ]
+  },
+  {
+   "batch": "gb-20261228-1112",
+   "picked_at": "2026-12-28T11:12:11+08:00",
+   "universe": 39,
+   "btc_24h_pct": -1.48,
+   "universe_all": 391,
+   "excluded_tokenized": 131,
+   "top20_24h": [
+    "HOMEUSDT",
+    "BELUSDT",
+    "THEUSDT",
+    "ZILUSDT",
+    "VTHOUSDT",
+    "PROMUSDT",
+    "BANKUSDT",
+    "HOLOUSDT",
+    "PARTIUSDT",
+    "CATIUSDT",
+    "PUMPUSDT",
+    "KMNOUSDT",
+    "SENTUSDT",
+    "STRAXUSDT",
+    "BEAMXUSDT",
+    "KITEUSDT",
+    "DIAUSDT",
+    "EGLDUSDT",
+    "WOOUSDT",
+    "币安人生USDT"
+   ],
+   "entries": [
+    {
+     "symbol": "VTHO",
+     "pair": "VTHOUSDT",
+     "tier": "cand",
+     "picked_at": "2026-12-28T11:12:11+08:00",
+     "entry_price_usd": 0.000416,
+     "price_at_snapshot": 0.000416,
+     "trigger_via": null,
+     "change_15m_at_pick": null,
+     "change_24h_at_pick": 11.35,
+     "rank_24h_at_pick": 5,
+     "batch": "gb-20261228-1112",
+     "score": 29.6,
+     "change_1h_at_pick": -2.09,
+     "change_4h_at_pick": 12.53,
+     "vol_x_avg": 2.19,
+     "vol_x_prev_hour": 4.65,
+     "range_24h_pct": null,
+     "from_24h_high_pct": -12.08,
+     "quote_volume_24h": 3771656,
+     "watch_only": true,
+     "outcomes": {},
+     "exit_plan": {
+      "take_profit_pct": 20.0,
+      "take_profit2_pct": 50.0,
+      "stop_loss_pct": 10.0,
+      "suggested_exit_h": 4,
+      "suggested_second_h": 12
+     },
+     "x_verdict": null,
+     "shill_flag": null
+    }
+   ]
   }
  ]
 }
