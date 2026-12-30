@@ -1,10 +1,74 @@
 {
- "updated_at": "2026-12-30T23:20:30+08:00",
- "batch": "gb-20261230-2318",
- "picked_at": "2026-12-30T23:18:22+08:00",
- "btc_24h_pct": 1.31,
+ "updated_at": "2026-12-31T00:08:29+08:00",
+ "batch": "gb-20261231-0005",
+ "picked_at": "2026-12-31T00:05:05+08:00",
+ "btc_24h_pct": 1.52,
  "universe": 60,
  "active": [
+  {
+   "symbol": "INIT",
+   "pair": "INITUSDT",
+   "tier": "early2",
+   "picked_at": "2026-12-30T23:45:00+08:00",
+   "entry_price_usd": 0.23303,
+   "price_at_snapshot": 0.23,
+   "trigger_via": "thin",
+   "change_15m_at_pick": 5.49,
+   "change_24h_at_pick": -8.89,
+   "rank_24h_at_pick": 388,
+   "batch": "gb-20261231-0005",
+   "score": 33.7,
+   "change_1h_at_pick": 6.06,
+   "change_4h_at_pick": 2.66,
+   "vol_x_avg": 2.53,
+   "vol_x_prev_hour": 0.0,
+   "range_24h_pct": 19.3,
+   "from_24h_high_pct": -9.76,
+   "quote_volume_24h": 1833517,
+   "watch_only": true,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
+  {
+   "symbol": "BANANA",
+   "pair": "BANANAUSDT",
+   "tier": "pump",
+   "picked_at": "2026-12-30T23:30:00+08:00",
+   "entry_price_usd": 4.738,
+   "price_at_snapshot": 4.676,
+   "trigger_via": "15m",
+   "change_15m_at_pick": 8.67,
+   "change_24h_at_pick": 46.6,
+   "rank_24h_at_pick": null,
+   "batch": "gb-20261231-0005",
+   "score": 31.1,
+   "change_1h_at_pick": 9.93,
+   "change_4h_at_pick": 8.67,
+   "vol_x_avg": 0.8,
+   "vol_x_prev_hour": 0.49,
+   "range_24h_pct": null,
+   "from_24h_high_pct": -35.53,
+   "quote_volume_24h": 41083093,
+   "watch_only": false,
+   "outcomes": {},
+   "exit_plan": {
+    "take_profit_pct": 20.0,
+    "take_profit2_pct": 50.0,
+    "stop_loss_pct": 10.0,
+    "suggested_exit_h": 4,
+    "suggested_second_h": 12
+   },
+   "x_verdict": null,
+   "shill_flag": null
+  },
   {
    "symbol": "ROBO",
    "pair": "ROBOUSDT",
@@ -346,7 +410,17 @@
    "from_24h_high_pct": -2.79,
    "quote_volume_24h": 21196095,
    "watch_only": false,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": -0.07,
+     "max_drawdown_pct": -26.51,
+     "close_pct": -26.19,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-31T00:05:00+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -378,7 +452,17 @@
    "from_24h_high_pct": -6.15,
    "quote_volume_24h": 7321205,
    "watch_only": false,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 6.55,
+     "max_drawdown_pct": -12.22,
+     "close_pct": -10.27,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-31T00:05:00+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
@@ -1047,90 +1131,6 @@
      "close_pct": 18.59,
      "hit20": true,
      "hit50": true,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-30T23:17:24+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "HOME",
-   "pair": "HOMEUSDT",
-   "tier": "pump",
-   "picked_at": "2026-12-30T12:30:00+08:00",
-   "entry_price_usd": 0.01751,
-   "price_at_snapshot": 0.01583,
-   "trigger_via": "15m",
-   "change_15m_at_pick": 6.06,
-   "change_24h_at_pick": 28.37,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261230-1510",
-   "score": 64.8,
-   "change_1h_at_pick": 6.51,
-   "change_4h_at_pick": 18.15,
-   "vol_x_avg": 1.86,
-   "vol_x_prev_hour": 1.41,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -2.18,
-   "quote_volume_24h": 50137980,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 0.11,
-     "max_drawdown_pct": -16.11,
-     "close_pct": -9.19,
-     "hit20": false,
-     "hit50": false,
-     "bars_1m": 240,
-     "sealed_at": "2026-12-30T23:17:24+08:00"
-    }
-   },
-   "exit_plan": {
-    "take_profit_pct": 20.0,
-    "take_profit2_pct": 50.0,
-    "stop_loss_pct": 10.0,
-    "suggested_exit_h": 4,
-    "suggested_second_h": 12
-   },
-   "x_verdict": null,
-   "shill_flag": null
-  },
-  {
-   "symbol": "币安人生",
-   "pair": "币安人生USDT",
-   "tier": "pump",
-   "picked_at": "2026-12-30T12:30:00+08:00",
-   "entry_price_usd": 0.6075,
-   "price_at_snapshot": 0.6115,
-   "trigger_via": "1h+vol",
-   "change_15m_at_pick": 4.1,
-   "change_24h_at_pick": 14.15,
-   "rank_24h_at_pick": null,
-   "batch": "gb-20261230-1510",
-   "score": 54.5,
-   "change_1h_at_pick": 5.34,
-   "change_4h_at_pick": 4.11,
-   "vol_x_avg": 5.45,
-   "vol_x_prev_hour": 2.34,
-   "range_24h_pct": null,
-   "from_24h_high_pct": -0.57,
-   "quote_volume_24h": 4052359,
-   "watch_only": false,
-   "outcomes": {
-    "4h": {
-     "max_gain_pct": 2.85,
-     "max_drawdown_pct": -3.06,
-     "close_pct": -2.78,
-     "hit20": false,
-     "hit50": false,
      "bars_1m": 240,
      "sealed_at": "2026-12-30T23:17:24+08:00"
     }
