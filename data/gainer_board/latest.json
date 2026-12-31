@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-31T17:19:43+08:00",
- "batch": "gb-20261231-1718",
- "picked_at": "2026-12-31T17:18:12+08:00",
- "btc_24h_pct": 4.99,
- "universe": 66,
+ "updated_at": "2026-12-31T17:49:30+08:00",
+ "batch": "gb-20261231-1747",
+ "picked_at": "2026-12-31T17:47:12+08:00",
+ "btc_24h_pct": 4.42,
+ "universe": 65,
  "active": [
   {
    "symbol": "LUNC",
@@ -218,7 +218,17 @@
    "from_24h_high_pct": -19.44,
    "quote_volume_24h": 7947940,
    "watch_only": false,
-   "outcomes": {},
+   "outcomes": {
+    "4h": {
+     "max_gain_pct": 5.66,
+     "max_drawdown_pct": -9.04,
+     "close_pct": -6.21,
+     "hit20": false,
+     "hit50": false,
+     "bars_1m": 240,
+     "sealed_at": "2026-12-31T17:47:11+08:00"
+    }
+   },
    "exit_plan": {
     "take_profit_pct": 20.0,
     "take_profit2_pct": 50.0,
