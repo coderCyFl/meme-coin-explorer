@@ -26820,6 +26820,42 @@
    "due_at": "2027-01-01T01:14:00+08:00",
    "price_source": "kline_1m_due",
    "sealed_run_at": "2027-01-01T09:50:30+08:00"
+  },
+  {
+   "pick_id": "20270101-075-APT",
+   "horizon_h": 12,
+   "observed_at": "2027-01-01T12:41:59+08:00",
+   "price_usd": 0.3196,
+   "liquidity_usd": 2084857.114539,
+   "status": "live",
+   "return_pct": -0.53,
+   "return_pct_eod": -0.53,
+   "exit_reason": "hold_sell_by",
+   "exit_method": "eod_clip",
+   "exit_price_usd": 0.3196,
+   "btc_return_pct": -0.24,
+   "sol_return_pct": 0.91,
+   "due_at": "2027-01-01T12:41:12+08:00",
+   "price_source": "kline_1m_due",
+   "sealed_run_at": "2027-01-01T21:29:06+08:00"
+  },
+  {
+   "pick_id": "20270101-075-FET",
+   "horizon_h": 12,
+   "observed_at": "2027-01-01T12:41:59+08:00",
+   "price_usd": 0.0712,
+   "liquidity_usd": 2820527.20994,
+   "status": "live",
+   "return_pct": 0.14,
+   "return_pct_eod": 0.14,
+   "exit_reason": "hold_sell_by",
+   "exit_method": "eod_clip",
+   "exit_price_usd": 0.0712,
+   "btc_return_pct": -0.24,
+   "sol_return_pct": 0.91,
+   "due_at": "2027-01-01T12:41:12+08:00",
+   "price_source": "kline_1m_due",
+   "sealed_run_at": "2027-01-01T21:29:06+08:00"
   }
  ]
 }
