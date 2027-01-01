@@ -1370,6 +1370,70 @@
      "shill_flag": null
     }
    ]
+  },
+  {
+   "batch": "gb-20270101-1143",
+   "picked_at": "2027-01-01T11:43:19+08:00",
+   "universe": 57,
+   "btc_24h_pct": -3.54,
+   "universe_all": 391,
+   "excluded_tokenized": 131,
+   "top20_24h": [
+    "BANANAUSDT",
+    "C98USDT",
+    "TURBOUSDT",
+    "MINAUSDT",
+    "YGGUSDT",
+    "REZUSDT",
+    "KMNOUSDT",
+    "RIFUSDT",
+    "AMPUSDT",
+    "BANKUSDT",
+    "WINUSDT",
+    "BICOUSDT",
+    "CETUSUSDT",
+    "GLMUSDT",
+    "ZKPUSDT",
+    "CHIPUSDT",
+    "HAEDALUSDT",
+    "POWRUSDT",
+    "COWUSDT",
+    "GPSUSDT"
+   ],
+   "entries": [
+    {
+     "symbol": "AMP",
+     "pair": "AMPUSDT",
+     "tier": "cand",
+     "picked_at": "2027-01-01T11:43:19+08:00",
+     "entry_price_usd": 0.000467,
+     "price_at_snapshot": 0.000467,
+     "trigger_via": null,
+     "change_15m_at_pick": null,
+     "change_24h_at_pick": 4.77,
+     "rank_24h_at_pick": 9,
+     "batch": "gb-20270101-1143",
+     "score": 0.2,
+     "change_1h_at_pick": 1.54,
+     "change_4h_at_pick": 0.44,
+     "vol_x_avg": 0.31,
+     "vol_x_prev_hour": 0.33,
+     "range_24h_pct": null,
+     "from_24h_high_pct": -19.97,
+     "quote_volume_24h": 6512346,
+     "watch_only": true,
+     "outcomes": {},
+     "exit_plan": {
+      "take_profit_pct": 20.0,
+      "take_profit2_pct": 50.0,
+      "stop_loss_pct": 10.0,
+      "suggested_exit_h": 4,
+      "suggested_second_h": 12
+     },
+     "x_verdict": null,
+     "shill_flag": null
+    }
+   ]
   }
  ]
 }
