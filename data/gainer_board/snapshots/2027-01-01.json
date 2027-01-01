@@ -1824,6 +1824,70 @@
      "shill_flag": null
     }
    ]
+  },
+  {
+   "batch": "gb-20270101-1953",
+   "picked_at": "2027-01-01T19:53:40+08:00",
+   "universe": 48,
+   "btc_24h_pct": -3.12,
+   "universe_all": 391,
+   "excluded_tokenized": 131,
+   "top20_24h": [
+    "BICOUSDT",
+    "BANANAUSDT",
+    "C98USDT",
+    "CVCUSDT",
+    "RIFUSDT",
+    "HEMIUSDT",
+    "1000CHEEMSUSDT",
+    "BANKUSDT",
+    "SPELLUSDT",
+    "RESOLVUSDT",
+    "AMPUSDT",
+    "FOGOUSDT",
+    "PREDICTUSDT",
+    "FFUSDT",
+    "WLFIUSDT",
+    "COOKIEUSDT",
+    "CHIPUSDT",
+    "SAPIENUSDT",
+    "BREVUSDT",
+    "GLMUSDT"
+   ],
+   "entries": [
+    {
+     "symbol": "FF",
+     "pair": "FFUSDT",
+     "tier": "cand",
+     "picked_at": "2027-01-01T19:53:40+08:00",
+     "entry_price_usd": 0.02399,
+     "price_at_snapshot": 0.02399,
+     "trigger_via": null,
+     "change_15m_at_pick": null,
+     "change_24h_at_pick": 2.97,
+     "rank_24h_at_pick": 14,
+     "batch": "gb-20270101-1953",
+     "score": 11.3,
+     "change_1h_at_pick": 0.68,
+     "change_4h_at_pick": -2.24,
+     "vol_x_avg": 1.0,
+     "vol_x_prev_hour": 1.21,
+     "range_24h_pct": null,
+     "from_24h_high_pct": -4.5,
+     "quote_volume_24h": 4032721,
+     "watch_only": true,
+     "outcomes": {},
+     "exit_plan": {
+      "take_profit_pct": 20.0,
+      "take_profit2_pct": 50.0,
+      "stop_loss_pct": 10.0,
+      "suggested_exit_h": 4,
+      "suggested_second_h": 12
+     },
+     "x_verdict": null,
+     "shill_flag": null
+    }
+   ]
   }
  ]
 }
