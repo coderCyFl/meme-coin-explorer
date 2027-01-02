@@ -1128,6 +1128,70 @@
      "shill_flag": null
     }
    ]
+  },
+  {
+   "batch": "gb-20270102-1539",
+   "picked_at": "2027-01-02T15:39:35+08:00",
+   "universe": 53,
+   "btc_24h_pct": -5.12,
+   "universe_all": 391,
+   "excluded_tokenized": 131,
+   "top20_24h": [
+    "AVNTUSDT",
+    "1000CHEEMSUSDT",
+    "BICOUSDT",
+    "MITOUSDT",
+    "TLMUSDT",
+    "FOGOUSDT",
+    "TUTUSDT",
+    "KAVAUSDT",
+    "DODOUSDT",
+    "QNTUSDT",
+    "HEMIUSDT",
+    "BTTCUSDT",
+    "KGSTUSDT",
+    "OPGUSDT",
+    "OGUSDT",
+    "BEAMXUSDT",
+    "JSTUSDT",
+    "PREDICTUSDT",
+    "MONUSDT",
+    "SKYUSDT"
+   ],
+   "entries": [
+    {
+     "symbol": "BICO",
+     "pair": "BICOUSDT",
+     "tier": "pump",
+     "picked_at": "2027-01-02T15:15:00+08:00",
+     "entry_price_usd": 0.00951,
+     "price_at_snapshot": 0.00917,
+     "trigger_via": "15m",
+     "change_15m_at_pick": 6.85,
+     "change_24h_at_pick": 15.55,
+     "rank_24h_at_pick": 3,
+     "batch": "gb-20270102-1539",
+     "score": 29.1,
+     "change_1h_at_pick": 7.09,
+     "change_4h_at_pick": 11.88,
+     "vol_x_avg": 0.65,
+     "vol_x_prev_hour": 0.39,
+     "range_24h_pct": null,
+     "from_24h_high_pct": -19.41,
+     "quote_volume_24h": 11413031,
+     "watch_only": false,
+     "outcomes": {},
+     "exit_plan": {
+      "take_profit_pct": 20.0,
+      "take_profit2_pct": 50.0,
+      "stop_loss_pct": 10.0,
+      "suggested_exit_h": 4,
+      "suggested_second_h": 12
+     },
+     "x_verdict": null,
+     "shill_flag": null
+    }
+   ]
   }
  ]
 }
