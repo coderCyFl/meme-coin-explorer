@@ -1432,6 +1432,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2027-01-01T19:35:18+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 17.24,
+       "max_drawdown_pct": -15.43,
+       "close_pct": -1.6,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2027-01-02T15:06:49+08:00"
       }
      },
      "exit_plan": {
@@ -1525,6 +1534,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2027-01-01T19:35:18+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 2.89,
+       "max_drawdown_pct": -18.86,
+       "close_pct": -15.5,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2027-01-02T15:06:49+08:00"
       }
      },
      "exit_plan": {
@@ -1567,6 +1585,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2027-01-01T19:35:18+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 0.46,
+       "max_drawdown_pct": -13.99,
+       "close_pct": -13.16,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2027-01-02T15:06:49+08:00"
       }
      },
      "exit_plan": {
@@ -1609,6 +1636,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2027-01-01T19:35:18+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 4.48,
+       "max_drawdown_pct": -8.05,
+       "close_pct": -7.71,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2027-01-02T15:06:49+08:00"
       }
      },
      "exit_plan": {
@@ -1651,6 +1687,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2027-01-01T19:35:18+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 28.76,
+       "max_drawdown_pct": -1.16,
+       "close_pct": 5.41,
+       "hit20": true,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2027-01-02T15:06:49+08:00"
       }
      },
      "exit_plan": {
@@ -1725,6 +1770,15 @@
        "hit50": false,
        "bars_1m": 240,
        "sealed_at": "2027-01-01T19:35:18+08:00"
+      },
+      "24h": {
+       "max_gain_pct": 6.21,
+       "max_drawdown_pct": -7.71,
+       "close_pct": -7.28,
+       "hit20": false,
+       "hit50": false,
+       "bars_1m": 1440,
+       "sealed_at": "2027-01-02T15:06:49+08:00"
       }
      },
      "exit_plan": {
