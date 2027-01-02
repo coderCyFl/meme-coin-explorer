@@ -32773,6 +32773,354 @@
      ]
     }
    ]
+  },
+  {
+   "id": "batch-077",
+   "created_at": "2027-01-03T00:53:36+08:00",
+   "x_window": null,
+   "method": "scripts/make_bn_setup_picks.mjs multi-angle OHLCV precursors (vol creep, compression, RS vs BTC, accumulation); rotation stopped + higher_lows ¼ (20261030g); excludes hard 24h pumps from primary",
+   "regime": {
+    "state": "weak",
+    "btc24h_pct": -4.78,
+    "breadth_up_pct": 0,
+    "sizing": "half",
+    "rule": "weak if BTC 24h < -2% or <30% of scanned coins green; weak => max 4 buys ranked by RS vs BTC, half size"
+   },
+   "setup_size_gate": {
+    "size": "full",
+    "rolling7d_sealed_ew_pct": 0.42,
+    "n": 28,
+    "seal_hours": {
+     "12h": 28
+    },
+    "rule": "setup picks ¼ size until rolling 7d avg sealed exit-aware return_pct (non-chase buys; seal = snapshot_outcomes first-horizon record, 12h sell_by for setup_20261030e, legacy 24h) > 0; 🚀 chase 唔受 ¼ gate 限 (細盤 24h vol < $3M 仍用 size:bonus)"
+   },
+   "setup_exit": {
+    "tp": 10,
+    "sl": 4,
+    "reviewH": 6,
+    "sellH": 12
+   },
+   "benchmarks": {
+    "BTC": {
+     "chain": "binance",
+     "address": "binance:BTCUSDT",
+     "pair_address": "BTCUSDT",
+     "price_usd": 46763.11
+    },
+    "SOL": {
+     "chain": "binance",
+     "address": "binance:SOLUSDT",
+     "pair_address": "SOLUSDT",
+     "price_usd": 56.78
+    }
+   },
+   "entries": [
+    {
+     "id": "20270103-077-LINK",
+     "batch": "batch-077",
+     "type": "buy",
+     "created_at": "2027-01-03T00:53:36+08:00",
+     "chain": "binance",
+     "token_address": "binance:LINKUSDT",
+     "pair_address": "LINKUSDT",
+     "dex": "binance-spot",
+     "symbol": "LINK",
+     "name": "LINK (Binance)",
+     "url": "https://www.binance.com/en/trade/LINK_USDT",
+     "entry_price_usd": 6.968,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 16841717.9641,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": -7.672,
+      "high24h": 7.641,
+      "low24h": 6.89,
+      "vol_creep": 1.792,
+      "rel_vs_btc_7d": -5.7,
+      "compression": 0.608,
+      "angle": "mean_reversion"
+     },
+     "model_score": 41,
+     "score_parts": {
+      "vol_creep": 22,
+      "compression": 0,
+      "relative": 10.264743924993581,
+      "higher_lows": 0,
+      "rotation": 0,
+      "accumulation": 0,
+      "breakout": 0,
+      "precursor_echo": 0,
+      "turnover": 9.03298298783472,
+      "chase_penalty": 0
+     },
+     "conviction": 41,
+     "rationale": "仍近區間中低位，量回暖 · 睇反彈多過追升（角度：mean_reversion。唔係因為 24h 已經升最多；用 1d+1h OHLCV 睇量能／壓縮／相對 BTC／輪動。）",
+     "tip": "仍近區間中低位，量回暖 · 睇反彈多過追升",
+     "angle": "mean_reversion",
+     "flags": [
+      "Binance USDT spot",
+      "multi-angle setup",
+      "not 24h gainer rank",
+      "angle:mean_reversion",
+      "regime:weak",
+      "size:half"
+     ],
+     "size": "half",
+     "exitRegime": "weak",
+     "exit_rule": "setup_20261030e",
+     "suggested_exit_h": 6,
+     "suggested_second_h": 12,
+     "take_profit_pct": 10,
+     "stop_loss_pct": 4,
+     "evidence": {
+      "source": "binance-klines-1d-1h",
+      "symbol": "LINKUSDT",
+      "note": "Setup scored from public OHLCV precursors; primary list excludes hard 24h pumps."
+     },
+     "horizons_h": [
+      12,
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 7.6648,
+     "stop_price_usd": 6.68928,
+     "review_at": "2027-01-03T06:53:36+08:00",
+     "sell_by": "2027-01-03T12:53:36+08:00",
+     "exit_plan": "目標 +10%（$7.6648）· 止蝕 −4%（$6.68928）· 6h 檢討 · 最遲 12h 沽"
+    },
+    {
+     "id": "20270103-077-APT",
+     "batch": "batch-077",
+     "type": "buy",
+     "created_at": "2027-01-03T00:53:36+08:00",
+     "chain": "binance",
+     "token_address": "binance:APTUSDT",
+     "pair_address": "APTUSDT",
+     "dex": "binance-spot",
+     "symbol": "APT",
+     "name": "APT (Binance)",
+     "url": "https://www.binance.com/en/trade/APT_USDT",
+     "entry_price_usd": 0.2976,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 2768187.55272,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": -9.544,
+      "high24h": 0.3313,
+      "low24h": 0.293,
+      "vol_creep": 1.44,
+      "rel_vs_btc_7d": -8.42,
+      "compression": 0.644,
+      "angle": "relative"
+     },
+     "model_score": 36,
+     "score_parts": {
+      "vol_creep": 12.319485186532132,
+      "compression": 0,
+      "relative": 15.157142091741429,
+      "higher_lows": 0,
+      "rotation": 0,
+      "accumulation": 0,
+      "breakout": 0,
+      "precursor_echo": 0,
+      "turnover": 8.052744389362385,
+      "chase_penalty": 0
+     },
+     "conviction": 36,
+     "rationale": "相對大盤偏弱後量能回 · 提早留意（角度：relative。唔係因為 24h 已經升最多；用 1d+1h OHLCV 睇量能／壓縮／相對 BTC／輪動。）",
+     "tip": "相對大盤偏弱後量能回 · 提早留意",
+     "angle": "relative",
+     "flags": [
+      "Binance USDT spot",
+      "multi-angle setup",
+      "not 24h gainer rank",
+      "angle:relative",
+      "regime:weak",
+      "size:half"
+     ],
+     "size": "half",
+     "exitRegime": "weak",
+     "exit_rule": "setup_20261030e",
+     "suggested_exit_h": 6,
+     "suggested_second_h": 12,
+     "take_profit_pct": 10,
+     "stop_loss_pct": 4,
+     "evidence": {
+      "source": "binance-klines-1d-1h",
+      "symbol": "APTUSDT",
+      "note": "Setup scored from public OHLCV precursors; primary list excludes hard 24h pumps."
+     },
+     "horizons_h": [
+      12,
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 0.32736,
+     "stop_price_usd": 0.285696,
+     "review_at": "2027-01-03T06:53:36+08:00",
+     "sell_by": "2027-01-03T12:53:36+08:00",
+     "exit_plan": "目標 +10%（$0.32736）· 止蝕 −4%（$0.285696）· 6h 檢討 · 最遲 12h 沽"
+    },
+    {
+     "id": "20270103-077-ENA",
+     "batch": "batch-077",
+     "type": "buy",
+     "created_at": "2027-01-03T00:53:36+08:00",
+     "chain": "binance",
+     "token_address": "binance:ENAUSDT",
+     "pair_address": "ENAUSDT",
+     "dex": "binance-spot",
+     "symbol": "ENA",
+     "name": "ENA (Binance)",
+     "url": "https://www.binance.com/en/trade/ENA_USDT",
+     "entry_price_usd": 0.1123,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 42330538.836353,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": -12.675,
+      "high24h": 0.1328,
+      "low24h": 0.1106,
+      "vol_creep": 1.801,
+      "rel_vs_btc_7d": -8.51,
+      "compression": 0.744,
+      "angle": "mean_reversion"
+     },
+     "model_score": 43,
+     "score_parts": {
+      "vol_creep": 22,
+      "compression": 0,
+      "relative": 15.31551881717903,
+      "higher_lows": 0,
+      "rotation": 0,
+      "accumulation": 0,
+      "breakout": 0,
+      "precursor_echo": 6,
+      "turnover": 9.533317245944668,
+      "chase_penalty": -10
+     },
+     "conviction": 43,
+     "rationale": "仍近區間中低位，量回暖 · 睇反彈多過追升（角度：mean_reversion。唔係因為 24h 已經升最多；用 1d+1h OHLCV 睇量能／壓縮／相對 BTC／輪動。）",
+     "tip": "仍近區間中低位，量回暖 · 睇反彈多過追升",
+     "angle": "mean_reversion",
+     "flags": [
+      "Binance USDT spot",
+      "multi-angle setup",
+      "not 24h gainer rank",
+      "angle:mean_reversion",
+      "regime:weak",
+      "size:half"
+     ],
+     "size": "half",
+     "exitRegime": "weak",
+     "exit_rule": "setup_20261030e",
+     "suggested_exit_h": 6,
+     "suggested_second_h": 12,
+     "take_profit_pct": 10,
+     "stop_loss_pct": 4,
+     "evidence": {
+      "source": "binance-klines-1d-1h",
+      "symbol": "ENAUSDT",
+      "note": "Setup scored from public OHLCV precursors; primary list excludes hard 24h pumps."
+     },
+     "horizons_h": [
+      12,
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 0.12353,
+     "stop_price_usd": 0.107808,
+     "review_at": "2027-01-03T06:53:36+08:00",
+     "sell_by": "2027-01-03T12:53:36+08:00",
+     "exit_plan": "目標 +10%（$0.12353）· 止蝕 −4%（$0.107808）· 6h 檢討 · 最遲 12h 沽"
+    },
+    {
+     "id": "20270103-077-ARB",
+     "batch": "batch-077",
+     "type": "buy",
+     "created_at": "2027-01-03T00:53:36+08:00",
+     "chain": "binance",
+     "token_address": "binance:ARBUSDT",
+     "pair_address": "ARBUSDT",
+     "dex": "binance-spot",
+     "symbol": "ARB",
+     "name": "ARB (Binance)",
+     "url": "https://www.binance.com/en/trade/ARB_USDT",
+     "entry_price_usd": 0.0869,
+     "entry_snapshot": {
+      "liquidity_usd": 1000000000000,
+      "volume24h_usd": 7112103.86369,
+      "market_cap_usd": null,
+      "fdv_usd": null,
+      "pair_age_h": null,
+      "chg24h_pct": -9.385,
+      "high24h": 0.0968,
+      "low24h": 0.0856,
+      "vol_creep": 1.371,
+      "rel_vs_btc_7d": -12.39,
+      "compression": 0.686,
+      "angle": "relative"
+     },
+     "model_score": 37,
+     "score_parts": {
+      "vol_creep": 10.383679047853398,
+      "compression": 0,
+      "relative": 18,
+      "higher_lows": 0,
+      "rotation": 0,
+      "accumulation": 0,
+      "breakout": 0,
+      "precursor_echo": 0,
+      "turnover": 8.56499761294378,
+      "chase_penalty": 0
+     },
+     "conviction": 37,
+     "rationale": "相對大盤偏弱後量能回 · 提早留意（角度：relative。唔係因為 24h 已經升最多；用 1d+1h OHLCV 睇量能／壓縮／相對 BTC／輪動。）",
+     "tip": "相對大盤偏弱後量能回 · 提早留意",
+     "angle": "relative",
+     "flags": [
+      "Binance USDT spot",
+      "multi-angle setup",
+      "not 24h gainer rank",
+      "angle:relative",
+      "regime:weak",
+      "size:half"
+     ],
+     "size": "half",
+     "exitRegime": "weak",
+     "exit_rule": "setup_20261030e",
+     "suggested_exit_h": 6,
+     "suggested_second_h": 12,
+     "take_profit_pct": 10,
+     "stop_loss_pct": 4,
+     "evidence": {
+      "source": "binance-klines-1d-1h",
+      "symbol": "ARBUSDT",
+      "note": "Setup scored from public OHLCV precursors; primary list excludes hard 24h pumps."
+     },
+     "horizons_h": [
+      12,
+      24,
+      72,
+      168
+     ],
+     "target_price_usd": 0.09559,
+     "stop_price_usd": 0.083424,
+     "review_at": "2027-01-03T06:53:36+08:00",
+     "sell_by": "2027-01-03T12:53:36+08:00",
+     "exit_plan": "目標 +10%（$0.09559）· 止蝕 −4%（$0.083424）· 6h 檢討 · 最遲 12h 沽"
+    }
+   ]
   }
  ]
 }
